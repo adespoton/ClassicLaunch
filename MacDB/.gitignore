@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Binaries / ROM images — metadata only, we do not distribute copyrighted ROMs
+*.bin
+*.rom
+*.img
+*.dsk
+*.dmg
+*.iso
+*.gz
+*.zip
+*.7z
+
+# Build / temporary
+*.log
+tmp/
+*.swp
+*~
+
+# Editor
+.vscode/
+.idea/
