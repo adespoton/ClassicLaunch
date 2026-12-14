@@ -1,0 +1,1539 @@
+[
+  {
+    "id": "macos-appledouble",
+    "name": ".AppleDouble",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "unknown",
+    "file_count": 1,
+    "total_size_bytes": 741,
+    "total_size_mb": 0.0,
+    "extensions": {
+      "(no ext)": 1
+    },
+    "sample_files": [
+      ".DS_Store"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/.AppleDouble",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1983-83-macintosh-system-betas",
+    "name": "1983-83 Macintosh System Betas",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1983",
+    "file_count": 6,
+    "total_size_bytes": 1230228,
+    "total_size_mb": 1.17,
+    "extensions": {
+      ".7z": 6
+    },
+    "sample_files": [
+      "1983.07.05 Mac Software (Beta) (Sony Test 6.9 with Flounder 4.4) (3.5-400k).7z",
+      "1983.08.08 Mac Software (Beta) (MacPaint, Finder 1.6) (400k MFS).7z",
+      "1983.08.08, 08.15 Mac Software (Beta) (Finder 1.6, 1.7) (Twiggy Pre-Releases with Patched Resources) (MacPaint-MacWrite) (3.5-400k MFS).7z",
+      "1983.08.08, 08.15 Mac Software (Beta) (Finder 1.6, 1.7) (Twiggy Pre-Releases) (5.25-Twiggy).7z",
+      "1983.08.15 Mac Software (Beta) (MacWrite, Finder 1.7) (400k MFS).7z",
+      "1983.10.04 Mac Software (Beta) (Sony Test 7.0 with Finder) (400k).7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1983-83 Macintosh System Betas",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1983-88-mac-system-software-pre-5-0",
+    "name": "1983-88 Mac System Software (Pre-5.0)",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1983",
+    "file_count": 32,
+    "total_size_bytes": 140381003,
+    "total_size_mb": 133.88,
+    "extensions": {
+      ".7z": 31,
+      ".zip": 1
+    },
+    "sample_files": [
+      "1983.12.04 Mac Software (System 0.85 patched) (Finder 1.0) (400k MFS).7z",
+      "1983.12.04 Mac Software (System 0.85) (Finder 1.0) (400k MFS).7z",
+      "1984.01.18 Mac Software (0.0) (System 0.97) (Finder 1.0) (400k MFS)(modified).7z",
+      "1984.01.18 Macintosh Software (0.0) (System 0.97 Finder 1.0 MacPaint MacWrite Tours) (400k MFS).7z",
+      "1984.04 Lisa MacIntosh System Disc 1.0 (System 1.1) (Finder 1.1g) (400k MFS).7z",
+      "1984.05 Mac Software (0.1) (System 1.1 Finder 1.1g) Manual (030-0687-B).7z",
+      "1984.05 Mac Software (0.1) (System 1.1) (Finder 1.1g) (400k MFS)(modified).7z",
+      "1984.05 Mac Software (0.1) (System 1.1) (Finder 1.1g) (400k MFS).7z",
+      "1984.09 Macintosh 128k Software (0.1) (System 1.1 Finder 1.1g, MacPaint, MacWrite, Tours) (400k MFS).7z",
+      "1985.02 Mac Software (0.2) (System 2.0) (Finder 1.1g) (400k MFS).7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1983-88 Mac System Software (Pre-5.0)",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1987-a-ux-0-7b",
+    "name": "1987 A-UX 0.7b",
+    "type": "subdirectory",
+    "os_type": "A/UX",
+    "date_range": "1987",
+    "file_count": 3,
+    "total_size_bytes": 27237987,
+    "total_size_mb": 25.98,
+    "extensions": {
+      ".7z": 1,
+      ".tgz": 1,
+      ".xz": 1
+    },
+    "sample_files": [
+      "1987.11 A-UX 0.7 (preinstalled image).7z",
+      "aux07bin.tgz",
+      "aux07rootfs.tar.xz"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1987 A-UX 0.7b",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1987-system-software-5-x",
+    "name": "1987 System Software 5.x",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1987",
+    "file_count": 2,
+    "total_size_bytes": 1167363,
+    "total_size_mb": 1.11,
+    "extensions": {
+      ".7z": 2
+    },
+    "sample_files": [
+      "1987.10 System Software 5.0 (System 4.2) (Finder 6.0) (HFS).7z",
+      "1987.12 System Software 5.1 (System 4.3) (Finder 6.0) (HFS).7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1987 System Software 5.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1988-nextstep-0-x",
+    "name": "1988 NeXTStep 0.x",
+    "type": "subdirectory",
+    "os_type": "NeXTSTEP/OPENSTEP",
+    "date_range": "1988",
+    "file_count": 2,
+    "total_size_bytes": 79204427,
+    "total_size_mb": 75.54,
+    "extensions": {
+      ".7z": 2
+    },
+    "sample_files": [
+      "1988 NeXTStep 0.8 (Photon) (2.2GB).dd.7z",
+      "1988 NeXTStep 0.94 (Kodak) (1GB).dd.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1988 NeXTStep 0.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1988-89-a-ux-1-x",
+    "name": "1988-89 A-UX 1.x",
+    "type": "subdirectory",
+    "os_type": "A/UX",
+    "date_range": "1988",
+    "file_count": 5,
+    "total_size_bytes": 79773120,
+    "total_size_mb": 76.08,
+    "extensions": {
+      ".zip": 2,
+      ".pdf": 1,
+      ".bz2": 1,
+      ".7z": 1
+    },
+    "sample_files": [
+      "AUX1.1.zip",
+      "AUX_1.1_Installation_Guide_draft_19890131.pdf",
+      "hdd0-clean.img_.bz2",
+      "1989.09 A-UX 1.1.1.7z",
+      "AUX1.1.1-partitioned-disk.zip"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1988-89 A-UX 1.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1988-92-system-software-6-x",
+    "name": "1988-92 System Software 6.x",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1988",
+    "file_count": 15,
+    "total_size_bytes": 15720906,
+    "total_size_mb": 14.99,
+    "extensions": {
+      ".7z": 15
+    },
+    "sample_files": [
+      "1988.04 System Software 6.0.0 (800K).7z",
+      "1988.08 System Software 6.0.1 (800K).7z",
+      "1988.09 System Software 6.0.2 (800K).7z",
+      "1988.12 System Software 6.0.3 (800K).7z",
+      "1989.09 System Software 6.0.4 (800K).7z",
+      "1990.03 System Software 6.0.5 (800K).7z",
+      "1990.09 System Software 6.0.6 (800K).7z",
+      "1990.10 System Software 6.0.7 (800K).7z",
+      "1990.10 System Software 6.0.7 + KanjiTalk (800K).7z",
+      "1991.02 System Software 6.0.7.1-GR2 (Greek) (800K).7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1988-92 System Software 6.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1989-nextstep-1",
+    "name": "1989 NeXTStep 1",
+    "type": "subdirectory",
+    "os_type": "NeXTSTEP/OPENSTEP",
+    "date_range": "1989",
+    "file_count": 2,
+    "total_size_bytes": 93428893,
+    "total_size_mb": 89.1,
+    "extensions": {
+      ".7z": 2
+    },
+    "sample_files": [
+      "1989.09 NeXTStep 1.0 (1GB).dd.7z",
+      "1989.12 NeXTStep 1.0a (1GB) V4.dd.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1989 NeXTStep 1",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1990-1-a-ux-2-x",
+    "name": "1990-1 A-UX 2.x",
+    "type": "subdirectory",
+    "os_type": "A/UX",
+    "date_range": "1990",
+    "file_count": 8,
+    "total_size_bytes": 1247988647,
+    "total_size_mb": 1190.17,
+    "extensions": {
+      ".7z": 5,
+      ".zip": 1,
+      ".iso": 1,
+      ".sit": 1
+    },
+    "sample_files": [
+      "1991.02 Apple A-UX Development Tools 1.0b1.7z",
+      "AUX2.x-partitioned-disk.zip",
+      "Apple_AUX_2.0_Reference_Archive_v0.96c_1.iso",
+      "1990 A-UX 2.0 Reference Archive v0.96c.7z",
+      "1990 A-UX 2.0 Tools Reference.sit",
+      "1990 A-UX 2.0.7z",
+      "1991 A-UX 2.0.1 (Update).7z",
+      "1991 A-UX 2.0.1.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1990-1 A-UX 2.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1990-1-nextstep-2",
+    "name": "1990-1 NeXTStep 2",
+    "type": "subdirectory",
+    "os_type": "NeXTSTEP/OPENSTEP",
+    "date_range": "1990",
+    "file_count": 4,
+    "total_size_bytes": 213387806,
+    "total_size_mb": 203.5,
+    "extensions": {
+      ".7z": 4
+    },
+    "sample_files": [
+      "1990.09 NeXTStep 2.0 (2GB).dd.7z",
+      "1991.03 NeXTStep 2.1 (2GB) V3.dd.7z",
+      "1992.02 NeXTStep 2.2 (2GB) V2.dd.7z",
+      "1992.02 NeXTStep 2.2 M68k Install.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1990-1 NeXTStep 2",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1991-3-system-software-7-0-x",
+    "name": "1991-3 System Software 7.0.x",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1991",
+    "file_count": 19,
+    "total_size_bytes": 213540549,
+    "total_size_mb": 203.65,
+    "extensions": {
+      ".7z": 9,
+      ".bin": 3,
+      "(no ext)": 2,
+      ".zip": 2,
+      ".hqx": 1,
+      ".sit": 1,
+      ".iso": 1
+    },
+    "sample_files": [
+      "1991.05 System Software 7.0.0 (800 and 1.44 + tuneup 1.1.1).7z",
+      "1991.05 System Software 7.0.0 [Golden Master] (CD).7z",
+      "1991.10 System Software 7.0.1 (1.44M).7z",
+      "1992.02 System Software 7.0.1.1\u2022 (International) (1.44M).7z",
+      "1992.03 System Software 7.0.1P Performa 400 (HD Image).7z",
+      "1992.03 System Software 7.0.1P Performa 400 Restore (1.44M).7z",
+      "1993.01 System Software 7.0.4-SV (Swedish) (1.44M).7z",
+      ".DS_Store",
+      "1992.01 System 7 Tune-Up 1.0.7z",
+      "System 7 Tune-Up (Alt) (Unknown) (Disk 1).zip"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1991-3 System Software 7.0.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1992-3-a-ux-3-0-x",
+    "name": "1992-3 A-UX 3.0.x",
+    "type": "subdirectory",
+    "os_type": "A/UX",
+    "date_range": "1992",
+    "file_count": 14,
+    "total_size_bytes": 299982954,
+    "total_size_mb": 286.09,
+    "extensions": {
+      ".7z": 9,
+      ".zip": 2,
+      ".hqx": 1,
+      ".bin": 1,
+      ".sit": 1
+    },
+    "sample_files": [
+      "1992.09 Apple A-UX 3.0.0 HFS.dmg.7z",
+      "1992.09 Apple A-UX 3.0.0 Install.7z",
+      "1993.03 Apple A-UX 3.0.1 (Preinstalled Q800).7z",
+      "1993.03 Apple A-UX 3.0.1 DB Server Install.7z",
+      "1993.03 Apple A-UX 3.0.1 File Server Install.7z",
+      "1993.03 Apple A-UX 3.0.1 Floppies.7z",
+      "1993.03 Apple A-UX 3.0.1 Install.7z",
+      "1993.09 Apple A-UX 3.0.2 Upgrade (AWS Tune-Up 1.0).zip",
+      "A-UX_Developer_Tools_1.1.7z",
+      "AUX3.x-partitioned-disk.zip"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1992-3 A-UX 3.0.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1992-4-system-software-7-1-x",
+    "name": "1992-4 System Software 7.1.x",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1992",
+    "file_count": 38,
+    "total_size_bytes": 1087899254,
+    "total_size_mb": 1037.5,
+    "extensions": {
+      ".7z": 29,
+      ".zip": 4,
+      "(no ext)": 3,
+      ".sit": 1,
+      ".txt": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      "1994.05 System Update 3.0 for System 7.1 (1.44M).7z",
+      "2003 HD10_512_Ultimate_System_7.1_Tools.zip",
+      "1993.09 Hardware System Update 2.0.1 for System 7.1 (1.44M).7z",
+      "1993.07 Hardware System Update 2.0 for System 7.1 (1.44M).7z",
+      "1992.08 System Software 7.1 Gold Master (CD).7z",
+      "1992.08 System Software 7.1 International (CD).7z",
+      "1992.08 System Software 7.1 Machine Specific (CD).7z",
+      "1994.05 System Software 7.1 [with update 3.0] (1.44M).7z",
+      "System Software 7.1 (Floppy).smi.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1992-4 System Software 7.1.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1992-5-nextstep-3",
+    "name": "1992-5 NeXTSTEP 3",
+    "type": "subdirectory",
+    "os_type": "NeXTSTEP/OPENSTEP",
+    "date_range": "1992",
+    "file_count": 12,
+    "total_size_bytes": 1602537703,
+    "total_size_mb": 1528.3,
+    "extensions": {
+      ".7z": 10,
+      ".pdf": 2
+    },
+    "sample_files": [
+      "1992.09 NeXTSTEP 3.0 (2GB).dd.7z",
+      "1992.09 NeXTSTEP 3.0 Install.7z",
+      "1993.05 NeXTSTEP 3.1 Install.7z",
+      "1993.05 NeXTSTEP 3.1 M68k (2GB).dd.7z",
+      "1993.08 NextStep Nebula 1.0 x86 (August) (ISO).7z",
+      "1993.10 NeXTSTEP 3.2 (2GB).dd.7z",
+      "1993.10 NeXTSTEP 3.2 Install.7z",
+      "NeXTSTEP_Quick_Start_1994.pdf",
+      "NeXTSTEP_User_Guide_1994.pdf",
+      "1995.02 NeXTSTEP 3.3 (2GB).dd.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1992-5 NeXTSTEP 3",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1993-4-a-ux-3-1-x",
+    "name": "1993-4 A-UX 3.1.x",
+    "type": "subdirectory",
+    "os_type": "A/UX",
+    "date_range": "1993",
+    "file_count": 11,
+    "total_size_bytes": 265101495,
+    "total_size_mb": 252.82,
+    "extensions": {
+      ".7z": 9,
+      ".zip": 1,
+      ".pdf": 1
+    },
+    "sample_files": [
+      "1993.03 A-UX 3.1 AWS Boot Disks.7z",
+      "1993.03 A-UX 3.1 Update (Update for 3.0.x).7z",
+      "1993.03 A-UX 3.1.7z",
+      "1993.03 AppleShare Pro 1.1 for A-UX 3.1 Install.7z",
+      "1994.02 A-UX 3.1 (Preinstalled Q800).7z",
+      "1994.04 A-UX 3.1.1 (Preinstalled Q800).7z",
+      "1994.04 A-UX 3.1.1 Update (AWS Tune-Up 2.0).zip",
+      "A-UX 3.x Boot Floppy HD Image.7z",
+      "A_UX_FAQ_updated_for_21st_century.pdf",
+      "APPLE_AUX_3.1.0_DB_SERVER_WGS95.ISO.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1993-4 A-UX 3.1.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1994-6-system-7-5-x",
+    "name": "1994-6 System 7.5.x",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1994",
+    "file_count": 26,
+    "total_size_bytes": 2158722442,
+    "total_size_mb": 2058.72,
+    "extensions": {
+      ".7z": 25,
+      "(no ext)": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      "1994 System Software 7.5.0 (1.44M).7z",
+      "1994 System Software 7.5.0 (CD).7z",
+      "1994 System Software 7.5.0 (PM 6100,7100,8100 Install) (1.44M).7z",
+      "1994 System Software 7.5.0 (Performa 500 Restore CD).7z",
+      "1994 System Software 7.5.0 (Performa 630 Plus Restore CD).7z",
+      "1994 System Software 7.5.0 (Performa 630 Restore CD).7z",
+      "1994 System Software 7.5.0 (Performa 630 w DOS Restore CD).7z",
+      "1994 System Software 7.5.0 (Performa 636 Restore CD).7z",
+      "1994 System Software 7.5.0 (PowerPC 601 CPU Upgrade) (1.44M).7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1994-6 System 7.5.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1995-6-project-copland-developer-previews",
+    "name": "1995-6 Project Copland Developer Previews",
+    "type": "subdirectory",
+    "os_type": "Copland",
+    "date_range": "1995",
+    "file_count": 12,
+    "total_size_bytes": 234361814,
+    "total_size_mb": 223.5,
+    "extensions": {
+      ".zip": 5,
+      ".7z": 4,
+      ".pdf": 2,
+      ".sit": 1
+    },
+    "sample_files": [
+      "1996 Mac OS 8 Copland D7E1 + D11E4 (Image).7z",
+      "Apple Mac OS 8.0 (''Copland'' 8.0.B5).7z",
+      "1996 Copland D11E4.7z",
+      "1995 Copland D7E1.7z",
+      "1995 Copland D1R0 (non-debug).sit",
+      "CoplandD9_ToolsEdition.zip",
+      "Installing-Copland.pdf",
+      "An_Introduction_to_Copland.pdf.zip",
+      "Copland_Technical_Overview.pdf.zip",
+      "Microkernel_White_Paper.pdf.zip"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1995-6 Project Copland Developer Previews",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1995-7-openstep-4",
+    "name": "1995-7 OPENSTEP 4",
+    "type": "subdirectory",
+    "os_type": "NeXTSTEP/OPENSTEP",
+    "date_range": "1995",
+    "file_count": 11,
+    "total_size_bytes": 2662930624,
+    "total_size_mb": 2539.57,
+    "extensions": {
+      ".7z": 7,
+      "(no ext)": 1,
+      ".dsk": 1,
+      ".iso": 1,
+      ".jpg": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      "1995.09 NEXTSTEP 4.0PR1 (2GB).dd.7z",
+      "1995.09 NEXTSTEP 4.0PR1 (beta) Install.7z",
+      "NeXTSTEP 4.0 HD.dsk",
+      "1996.07 OPENSTEP 4.0 (2GB).dd.7z",
+      "OPENSTEP 4.1 Enterprise Install (x86).7z",
+      "OpenStep 4.1 (User).iso",
+      "OpenStep 4.1 (User)_disc.jpg",
+      "1997.09 OPENSTEP 4.2PR2 (2GB) (ActionRetro).dd.7z",
+      "1997.09 OPENSTEP 4.2PR2 (2GB).dd.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1995-7 OPENSTEP 4",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1996-aix",
+    "name": "1996 AIX",
+    "type": "subdirectory",
+    "os_type": "AIX",
+    "date_range": "1996",
+    "file_count": 2,
+    "total_size_bytes": 805652556,
+    "total_size_mb": 768.33,
+    "extensions": {
+      ".7z": 2
+    },
+    "sample_files": [
+      "IBM AIX 4.1.5 (10-18-1996) (ISO) [PPC].7z",
+      "Motorola AIX 4.1.4.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1996 AIX",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1997-7-mac-os-7-6-x",
+    "name": "1997-7 Mac OS 7.6.x",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1997",
+    "file_count": 8,
+    "total_size_bytes": 838093931,
+    "total_size_mb": 799.27,
+    "extensions": {
+      ".7z": 8
+    },
+    "sample_files": [
+      "1997.01 Mac OS 7.6.0 (Retail).7z",
+      "1997.05.23 Apple MacOS 7.6 for CHRP.7z",
+      "1997.04 Mac OS 7.6.1 (Retail).7z",
+      "1997.04 Mac OS 7.6.1 Update.7z",
+      "1997.04 Mac OS 7.6.1 [6500 Series restore].7z",
+      "1997.04 Mac OS 7.6.1 [6500 Series].7z",
+      "1997.04 Mac OS 7.6.1 [Twentieth Anniversary Mac].7z",
+      "1997.04 Mac OS 7.6.1 [WGS 7350,9650].7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1997-7 Mac OS 7.6.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1997-8-mac-os-8-0-8-1",
+    "name": "1997-8 Mac OS 8.0-8.1",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1997",
+    "file_count": 11,
+    "total_size_bytes": 1909542435,
+    "total_size_mb": 1821.08,
+    "extensions": {
+      ".7z": 9,
+      ".hqx": 2
+    },
+    "sample_files": [
+      "1997.06 Mac OS 7.5.3-8.0 (Internal Edition).7z",
+      "1997.06 Mac OS 8.0 Retail (691-1600-A).7z",
+      "1997.06 Mac OS 8.0 [68k] (CD).7z",
+      "1997.08 Mac OS 8.0 Retail (691-1773-A).7z",
+      "1998.01 Mac OS 8.1 Retail (691-1912-A).7z",
+      "1998.01 Mac OS 8.1 Server G3 Restore v1.0 (691-1836-A).7z",
+      "1998.01 Mac OS 8.1 iMac 233MHz Restore (691-2044-A).7z",
+      "2002 Mac OS 8 030 patch.sit.hqx",
+      "1997.09.02 Mac OS 8.0 for CHRP.7z",
+      "Mac_OS_8.0_G3_770.hqx"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1997-8 Mac OS 8.0-8.1",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1997-8-mac-os-x-server-rhapsody-developer-releases",
+    "name": "1997-8 Mac OS X Server (Rhapsody) Developer Releases",
+    "type": "subdirectory",
+    "os_type": "NeXTSTEP/OPENSTEP",
+    "date_range": "1997",
+    "file_count": 27,
+    "total_size_bytes": 1395505875,
+    "total_size_mb": 1330.86,
+    "extensions": {
+      ".7z": 11,
+      ".gz": 11,
+      ".pdf": 3,
+      ".tar": 1,
+      ".compressed": 1
+    },
+    "sample_files": [
+      "1997 Rhapsody DR1 Blue Box.7z",
+      "1997 Rhapsody DR1 Bootdisks (5.0.24).7z",
+      "1997 Rhapsody DR1 Intel.7z",
+      "1997 Rhapsody DR1 PPC.7z",
+      "1997 Rhapsody Third Party Demos.7z",
+      "Discovering Rhapsody.pdf",
+      "Rhapsody DR1 Manual.pdf",
+      "1998 Rhapsody DR2 Boot Disks.7z",
+      "1998 Rhapsody DR2 Intel.7z",
+      "1998 Rhapsody DR2 PPC.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1997-8 Mac OS X Server (Rhapsody) Developer Releases",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1998-8-mac-os-8-2-beta",
+    "name": "1998-8 Mac OS 8.2 beta",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1998",
+    "file_count": 1,
+    "total_size_bytes": 46849538,
+    "total_size_mb": 44.68,
+    "extensions": {
+      ".7z": 1
+    },
+    "sample_files": [
+      "1998.01 Mac OS 8.2 (''Snowman'' 8.2.D8).7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1998-8 Mac OS 8.2 beta",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1998-9-mac-os-8-5-8-6",
+    "name": "1998-9 Mac OS 8.5-8.6",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1998",
+    "file_count": 10,
+    "total_size_bytes": 2977609791,
+    "total_size_mb": 2839.67,
+    "extensions": {
+      ".7z": 8,
+      ".zip": 1,
+      ".toast": 1
+    },
+    "sample_files": [
+      "0001-RealTek-Network-Drivers-8.5-8.6-8139(302).zip",
+      "1998.10 Mac OS 8.5.0 (Internal Edition).7z",
+      "1998.10 Mac OS 8.5.0 (Retail).7z",
+      "1998.12 Mac OS 8.5.1 (Retail).7z",
+      "1999.05 Mac OS 8.6 (Internal Edition).7z",
+      "1999.05 Mac OS 8.6 (Macintosh Server G3) (691-2378-A).7z",
+      "1999.05 Mac OS 8.6 (Retail).7z",
+      "1999.05 Mac OS 8.6 (SoftRAID for PMG3 and MSG3) (691-2329-A) (v2.1.6).7z",
+      "2003 Mac OS 8.6 (Unsupported G3 G4-iss2).7z",
+      "1999 Mac OS 8.6 (Unsupported G3 G4-iss2).toast"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1998-9 Mac OS 8.5-8.6",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1999-1999-mac-os-8-7-beta",
+    "name": "1999-1999 Mac OS 8.7 beta",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1999-1999",
+    "file_count": 1,
+    "total_size_bytes": 141569170,
+    "total_size_mb": 135.01,
+    "extensions": {
+      ".7z": 1
+    },
+    "sample_files": [
+      "1999.06 Mac OS 8.7b (Sara).7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1999-1999 Mac OS 8.7 beta",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1999-2000-mac-os-x-kodiak-developer-previews",
+    "name": "1999-2000 Mac OS X (Kodiak) Developer Previews",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1999-2000",
+    "file_count": 5,
+    "total_size_bytes": 1953646255,
+    "total_size_mb": 1863.14,
+    "extensions": {
+      ".7z": 5
+    },
+    "sample_files": [
+      "1999.04 Mac OS X Developer Preview 1.7z",
+      "1999.09 Mac OS X Developer Preview 2 (Kodiak) Post-Install BeigeG3 Image.7z",
+      "1999.09 Mac OS X Developer Preview 2.7z",
+      "2000.01 Mac OS X Developer Preview 3.7z",
+      "2000.05 Mac OS X Developer Preview 4.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1999-2000 Mac OS X (Kodiak) Developer Previews",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1999-2000-mac-os-x-server-rhapsody",
+    "name": "1999-2000 Mac OS X Server (Rhapsody)",
+    "type": "subdirectory",
+    "os_type": "NeXTSTEP/OPENSTEP",
+    "date_range": "1999-2000",
+    "file_count": 7,
+    "total_size_bytes": 3176618209,
+    "total_size_mb": 3029.46,
+    "extensions": {
+      ".7z": 6,
+      ".zip": 1
+    },
+    "sample_files": [
+      "1999.03 Mac OS X Server 1.0 (Hera1O9) (min install image).7z",
+      "1999.03, .04, .07 Mac OS X Server 1.0 (Hera1O9, Loki1A2, Loki2G1) (1.0, -1 and -2 updates, dev CD).7z",
+      "1999.07 Mac OS X Server 1.1 (Hera1O9) (4 CD 1.0 set labelled 1.1).7z",
+      "2000.01 Mac OS X Server 1.2 (Pele1Q10) (with Dev CD).7z",
+      "2000.10 Mac OS X Server 1.2v3 (Medusa1E3) (Post-Install Image for BeigeG3).7z",
+      "2000.10 Mac OS X Server 1.2v3 (Medusa1E3).7z",
+      "BootX_custom.dmg.zip"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1999-2000 Mac OS X Server (Rhapsody)",
+    "conflicts": []
+  },
+  {
+    "id": "macos-1999-2001-mac-os-9-x",
+    "name": "1999-2001 Mac OS 9.x",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "1999-2001",
+    "file_count": 32,
+    "total_size_bytes": 11045909947,
+    "total_size_mb": 10534.2,
+    "extensions": {
+      ".7z": 20,
+      ".sea": 3,
+      ".bin": 3,
+      ".zip": 2,
+      ".sit": 2,
+      ".img": 1,
+      ".iso": 1
+    },
+    "sample_files": [
+      "0001-RealTek-Network-Drivers-9.0-9.1-8139(302).zip",
+      "1999.10 Mac OS 9.0.0 (Internal Edition).7z",
+      "1999.10 Mac OS 9.0.0 (Retail CD).7z",
+      "1999.12 Mac OS 9.0.1f1 Update (DMG).7z",
+      "2000.02 Mac OS 9.0.2 (Power Mac G4).7z",
+      "2000.03 Mac OS 9.0.3 (iMac).7z",
+      "2000.03 Mac OS 9.0.3 Restore (iMac DV).7z",
+      "2000.04 Mac OS 9.0.4 (G4 Cube).7z",
+      "2000.04 Mac OS 9.0.4 (Internal Edition).7z",
+      "2000.04 Mac OS 9.0.4 (Retail CD).7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/1999-2001 Mac OS 9.x",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2000-mac-os-x-public-beta",
+    "name": "2000 Mac OS X Public Beta",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2000",
+    "file_count": 1,
+    "total_size_bytes": 374736586,
+    "total_size_mb": 357.38,
+    "extensions": {
+      ".7z": 1
+    },
+    "sample_files": [
+      "2000.09 OS X 10 Public Beta.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2000 Mac OS X Public Beta",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2001-mac-os-x-10-0",
+    "name": "2001 Mac OS X 10.0",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2001",
+    "file_count": 2,
+    "total_size_bytes": 801964365,
+    "total_size_mb": 764.81,
+    "extensions": {
+      ".7z": 2
+    },
+    "sample_files": [
+      "2001.06 Mac OS X 10.0.4 Cheetah.7z",
+      "2001.03 Mac OS X Server 10.0.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2001 Mac OS X 10.0",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2001-mac-os-x-10-1",
+    "name": "2001 Mac OS X 10.1",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2001",
+    "file_count": 14,
+    "total_size_bytes": 4326277911,
+    "total_size_mb": 4125.86,
+    "extensions": {
+      ".7z": 7,
+      ".bin": 5,
+      "(no ext)": 2
+    },
+    "sample_files": [
+      ".DS_Store",
+      ".DS_Store",
+      "2001.09 Mac OS X 10.1 (Developer Tools).7z",
+      "2001.09 Mac OS X 10.1 5G64 Puma.7z",
+      "2001.09 Mac OS X 10.1 Puma (Internal Edition).7z",
+      "2002.07.18 SecurityUpdate7-18-02.dmg.bin",
+      "2002.08 Mac OS X Combo Update 10.1.5.7z",
+      "Power Mac G4 9.2-10.1 Restore CDs.7z",
+      "AppleScriptUpdate1.8.3.dmg.bin",
+      "DiscRecording1.3.5.dmg.bin"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2001 Mac OS X 10.1",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2002-mac-os-x-10-2",
+    "name": "2002 Mac OS X 10.2",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2002",
+    "file_count": 17,
+    "total_size_bytes": 7449080555,
+    "total_size_mb": 7104.0,
+    "extensions": {
+      ".dmg": 10,
+      ".7z": 5,
+      "(no ext)": 2
+    },
+    "sample_files": [
+      ".DS_Store",
+      "2002.07 Mac OS X Developers Tools. Requires Mac OS X v10.2 or later (CD).toast.7z",
+      "2003.04 Mac OS X 10.2.5 Jaguar (Internal Edition).7z",
+      "2003.10 Mac OS X 10.2.8.7z",
+      "2003.08 Mac OS X 10.2.7 iMac Software Z691-4660-A.7z",
+      "EthernetUpdateJag.dmg",
+      "GraphicsDriverUpd.dmg",
+      "Jaguar DST Update.dmg",
+      "Java141Update1.dmg",
+      "iCal155.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2002 Mac OS X 10.2",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2003-mac-os-x-10-3",
+    "name": "2003 Mac OS X 10.3",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2003",
+    "file_count": 11,
+    "total_size_bytes": 20136632622,
+    "total_size_mb": 19203.79,
+    "extensions": {
+      ".7z": 6,
+      ".dmg": 3,
+      ".toast": 1,
+      ".pdf": 1
+    },
+    "sample_files": [
+      "2003.10 Mac OS X 10.3.0 & Mac OS 9.2 Power Mac G4 Restore CDs.7z",
+      "2003.10 Mac OS X 10.3.0 (3 CDs).7z",
+      "2003.10 Mac OS X 10.3.0 (Internal Edition).7z",
+      "2003.10 Xcode 1.0 (SDKs for 10.1-10.3).7z",
+      "2004.08 XCode Tools 1.5 (10.3+).dmg",
+      "2005.04 Mac OS X 10.3.9 Combo Update.dmg",
+      "2007 Mac OS X 10.3.n Updates.dmg",
+      "2005.01 Mac OS X 10.3.7 G4 Mini 691-5312-A 2Z.toast",
+      "2005.04 Mac OS X Server 10.3 Admin Tools (691-4682-A).7z",
+      "2005.04 Mac OS X Server 10.3.9.7z"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2003 Mac OS X 10.3",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2005-mac-os-x-10-4",
+    "name": "2005 Mac OS X 10.4",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2005",
+    "file_count": 22,
+    "total_size_bytes": 16124324812,
+    "total_size_mb": 15377.35,
+    "extensions": {
+      ".dmg": 10,
+      "(no ext)": 4,
+      ".7z": 2,
+      ".toast": 1,
+      ".zip": 1,
+      ".ova": 1,
+      ".command": 1,
+      ".png": 1,
+      ".pdf": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      ".DS_Store",
+      "2006.06 Mac OS 10.4.7 Intel.dmg",
+      "2007.11 Mac OS X 10.4.11 Intel Combo Update.dmg",
+      "Safari 4.1.3 Tiger.dmg",
+      "2005.04 Mac OS X 10.4.0 PPC Install DVD.7z",
+      "OS X 10.4.0 Install DVD.toast",
+      ".DS_Store",
+      "All-in-One TigerPPC Updater.dmg",
+      "Mac OS X 10.4.8 PPC Combo Update.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2005 Mac OS X 10.4",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2007-mac-os-x-10-5",
+    "name": "2007 Mac OS X 10.5",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2007",
+    "file_count": 33,
+    "total_size_bytes": 54190920805,
+    "total_size_mb": 51680.49,
+    "extensions": {
+      ".dmg": 20,
+      ".7z": 3,
+      ".pdf": 2,
+      ".jpg": 2,
+      ".iso": 2,
+      ".jpeg": 1,
+      ".rtf": 1,
+      ".txt": 1,
+      ".command": 1
+    },
+    "sample_files": [
+      "2009.08 Mac OS X 10.5.8 PPC ONLY README.pdf",
+      "2009.08 Mac OS X 10.5.8 PPC Only Restore Image V1.dmg",
+      "2007.10 Xcode 3.0.dmg",
+      "2009.08 Mac OS X 10.5.8 Combo Update.dmg",
+      "2007.10 Internal Use Software.dmg.7z",
+      "2007.10 Mac OS X Leopard 10.5.0 Install DVD - Internal Edition.cdr.7z",
+      "Mac OS X Leopard - Apple Internal Use Software.jpg",
+      "Mac OS X Leopard Version 10.5 Install DVD Apple Internal Edition.jpg",
+      "10-5-6-Installer-Disk-Image.jpeg",
+      "Mac OS X 10.5.6 DVD-DL.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2007 Mac OS X 10.5",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2009-mac-os-x-10-6",
+    "name": "2009 Mac OS X 10.6",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2009",
+    "file_count": 20,
+    "total_size_bytes": 31317619927,
+    "total_size_mb": 29866.81,
+    "extensions": {
+      ".dmg": 13,
+      ".zip": 2,
+      ".command": 2,
+      ".iso": 1,
+      ".7z": 1,
+      ".qcow2": 1
+    },
+    "sample_files": [
+      "MultiBeast-Snow-Leopard-Edition-3.10.1.zip",
+      "iBoot-Haswell.iso",
+      "2008.10 OS X 10.6DP 10A190 (PPC) - Restore.dmg",
+      "2009.08 Mac OS X 10.6.0 Install DVD.cdr.7z",
+      "2009.08 Xcode 3.2 10a432.dmg",
+      "2010.11 Xcode 3.2.5 and iOS SDK 4.2 final.dmg",
+      "2011.06 Mac OS X 10.6.8 Combo Update.dmg",
+      "2011.10 Xcode 4.2 for snow leopard.dmg",
+      "VBox 10.4-10.6 Config.command",
+      "sl_preinstall.qcow2"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2009 Mac OS X 10.6",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2011-mac-os-x-10-7",
+    "name": "2011 Mac OS X 10.7",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2011",
+    "file_count": 22,
+    "total_size_bytes": 13403402664,
+    "total_size_mb": 12782.48,
+    "extensions": {
+      ".dmg": 16,
+      ".iso": 1,
+      "(no ext)": 1,
+      ".zip": 1,
+      ".7z": 1,
+      ".pdf": 1,
+      ".rtf": 1
+    },
+    "sample_files": [
+      "2011.07 Mac OS X 10.7.5.iso",
+      "2012.05 Mac OS X 10.7.4 Combo Update.dmg",
+      "2012.09 Mac OS X 10.7.5 Update.dmg",
+      "2013.04 Xcode 4.6.2 Command-line Tools 10 76938260a.dmg",
+      "2013.06 Xcode 4.6.3.dmg",
+      "BashUpdateLion.dmg",
+      "JavaForOSX2013-003.dmg",
+      "Mac OS X 10.7.5 Supplemental Update.dmg",
+      "SecUpd2012-004.dmg",
+      "SecUpd2013-001(1).dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2011 Mac OS X 10.7",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2012-os-x-10-8",
+    "name": "2012 OS X 10.8",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2012",
+    "file_count": 15,
+    "total_size_bytes": 9276861379,
+    "total_size_mb": 8847.1,
+    "extensions": {
+      ".dmg": 13,
+      ".iso": 1,
+      ".rtf": 1
+    },
+    "sample_files": [
+      "2012.10 OS X 10.8.2 Mountain Lion.iso",
+      "2013.09 OS X 10.8.5 Combo Update.dmg",
+      "2014.04 OS X 10.8 Command Line Tools for Xcode.dmg",
+      "2014.04 Xcode 5.1.1.dmg",
+      "BashUpdateMountainLion.dmg",
+      "SecUpd2014-001.dmg",
+      "SecUpd2015-001MtLion.dmg",
+      "SecUpd2015-002MtLion.dmg",
+      "SecUpd2015-004MtLion.dmg",
+      "SecUpd2015-005MtLion.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2012 OS X 10.8",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2013-os-x-10-9",
+    "name": "2013 OS X 10.9",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2013",
+    "file_count": 18,
+    "total_size_bytes": 13938187713,
+    "total_size_mb": 13292.49,
+    "extensions": {
+      ".dmg": 17,
+      ".iso": 1
+    },
+    "sample_files": [
+      "2013.10 OS X 10.9.0 Mavericks.iso",
+      "2014.06 Command Line Tools for OS X Mavericks.dmg",
+      "2014.08 OS X 10.9.5 Combo Update.dmg",
+      "2015.03 Xcode 6.2 (10.9.4+).dmg",
+      "BashUpdateMavericks.dmg",
+      "SecUpd2015-001Mavericks.dmg",
+      "SecUpd2015-002Mavericks.dmg",
+      "SecUpd2015-004Mavericks.dmg",
+      "SecUpd2015-005Mavericks.dmg",
+      "SecUpd2015-006Mavericks.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2013 OS X 10.9",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2014-os-x-10-10",
+    "name": "2014 OS X 10.10",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2014",
+    "file_count": 15,
+    "total_size_bytes": 12436863870,
+    "total_size_mb": 11860.72,
+    "extensions": {
+      ".dmg": 14,
+      ".iso": 1
+    },
+    "sample_files": [
+      "2014.09 Command Line Tools for OS X 10.10.dmg",
+      "2015.03 Command Line Tools OS X 10.10 for Xcode 6.2.dmg",
+      "2015.08 OS X 10.10.5 Yosemite.iso",
+      "SecUpd2015-004Yosemite.dmg",
+      "SecUpd2015-006Yosemite.dmg",
+      "SecUpd2016-001Yosemite.dmg",
+      "SecUpd2016-002Yosemite.dmg",
+      "SecUpd2016-003Yosemite.dmg",
+      "SecUpd2016-004Yosemite.dmg",
+      "SecUpd2016-006Yosemite.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2014 OS X 10.10",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2015-os-x-10-11",
+    "name": "2015 OS X 10.11",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2015",
+    "file_count": 15,
+    "total_size_bytes": 16614143784,
+    "total_size_mb": 15844.48,
+    "extensions": {
+      ".dmg": 14,
+      ".iso": 1
+    },
+    "sample_files": [
+      "2016.07 OS X 10.11.6 El Capitan.iso",
+      "2016.12 Command Line Tools macOS 10.11 for Xcode 8.2.dmg",
+      "SecUpd2016-002ElCapitan.dmg",
+      "SecUpd2016-003ElCapitan.dmg",
+      "SecUpd2017-001ElCapitan.dmg",
+      "SecUpd2017-002ElCapitan.dmg",
+      "SecUpd2017-003ElCapitan.dmg",
+      "SecUpd2017-004ElCapitan.dmg",
+      "SecUpd2017-005ElCapitan.dmg",
+      "SecUpd2018-001ElCapitan.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2015 OS X 10.11",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2016-macos-10-12",
+    "name": "2016 macOS 10.12",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2016",
+    "file_count": 20,
+    "total_size_bytes": 18563829077,
+    "total_size_mb": 17703.85,
+    "extensions": {
+      ".dmg": 17,
+      "(no ext)": 1,
+      ".iso": 1,
+      ".7z": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      "2016.09 macOS 10.12.0 Sierra.iso",
+      "2017.07 macOS 10.12.6 Combo Update.dmg",
+      "2017.12 Command Line Tools macOS 10.12 for Xcode 9.2.dmg",
+      "JavaForOSX.dmg",
+      "SecUpd2017-002Sierra.dmg",
+      "SecUpd2018-001Sierra.dmg",
+      "SecUpd2018-002Sierra.dmg",
+      "SecUpd2018-002Sierra_2.dmg",
+      "SecUpd2018-003Sierra.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2016 macOS 10.12",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2017-macos-10-13",
+    "name": "2017 macOS 10.13",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2017",
+    "file_count": 21,
+    "total_size_bytes": 31471947819,
+    "total_size_mb": 30013.99,
+    "extensions": {
+      ".dmg": 19,
+      "(no ext)": 1,
+      ".iso": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      "2018.06 Command Line Tools macOS 10.13 for Xcode 9.4.1.dmg",
+      "2018.07 macOS 10.13.6 High Sierra.iso",
+      "SecUpd2018-003HighSierra.dmg",
+      "SecUpd2019-001HighSierra.dmg",
+      "SecUpd2019-002HighSierra.dmg",
+      "SecUpd2019-003HighSierra.dmg",
+      "SecUpd2019-005HighSierra.dmg",
+      "SecUpd2019-006HighSierra.dmg",
+      "SecUpd2019-007HighSierra.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2017 macOS 10.13",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2018-macos-10-14",
+    "name": "2018 macOS 10.14",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2018",
+    "file_count": 19,
+    "total_size_bytes": 29783020771,
+    "total_size_mb": 28403.3,
+    "extensions": {
+      ".dmg": 17,
+      "(no ext)": 1,
+      ".iso": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      "2018.09 macOS 10.14.6 Mojave.iso",
+      "2019.07 Command Line Tools macOS 10.14 for Xcode 10.3.dmg",
+      "SecUpd2019-001Mojave.dmg",
+      "SecUpd2019-002Mojave.dmg",
+      "SecUpd2020-001Mojave.dmg",
+      "SecUpd2020-002Mojave.dmg",
+      "SecUpd2020-003Mojave.dmg",
+      "SecUpd2020-004Mojave.dmg",
+      "SecUpd2020-005Mojave.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2018 macOS 10.14",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2019-macos-10-15",
+    "name": "2019 macOS 10.15",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2019",
+    "file_count": 15,
+    "total_size_bytes": 23495919207,
+    "total_size_mb": 22407.45,
+    "extensions": {
+      ".dmg": 12,
+      "(no ext)": 1,
+      ".iso": 1,
+      ".py": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      "2020.09 macOS 10.15.7 Catalina.iso",
+      "fetch-macOS-v2.py",
+      "SecUpd2021-002Catalina.dmg",
+      "SecUpd2021-003Catalina.dmg",
+      "SecUpd2021-004Catalina.dmg",
+      "SecUpd2021-005Catalina.dmg",
+      "SecUpd2021-007Catalina.dmg",
+      "SecUpd2021-008CatalinaManual.dmg",
+      "SecUpd2022-001Catalina.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2019 macOS 10.15",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2020-macos-11",
+    "name": "2020 macOS 11",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2020",
+    "file_count": 4,
+    "total_size_bytes": 13248804663,
+    "total_size_mb": 12635.04,
+    "extensions": {
+      "(no ext)": 2,
+      ".iso": 1,
+      ".dmg": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      ".smbdeleteAAAe5ee801c38da0bf0",
+      "2023.09 macOS 11.7.10 Big Sur.iso",
+      "2021.04 macOS Server 5.11.1.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2020 macOS 11",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2021-macos-12",
+    "name": "2021 macOS 12",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2021",
+    "file_count": 5,
+    "total_size_bytes": 12715929722,
+    "total_size_mb": 12126.86,
+    "extensions": {
+      ".dmg": 3,
+      "(no ext)": 1,
+      ".pkg": 1
+    },
+    "sample_files": [
+      ".DS_Store",
+      "2024.03 macOS Monterey 12.7.4 InstallAssistant.pkg",
+      "2021.12 macOS Server 5.12.dmg",
+      "2022.01 macOS Server 5.12.1.dmg",
+      "2022.04 macOS Server 5.12.2.dmg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2021 macOS 12",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2022-macos-13",
+    "name": "2022 macOS 13",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2022",
+    "file_count": 1,
+    "total_size_bytes": 13481543680,
+    "total_size_mb": 12857.0,
+    "extensions": {
+      ".iso": 1
+    },
+    "sample_files": [
+      "2024.03 macOS 13.6.6 Ventura.iso"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2022 macOS 13",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2023-macos-14",
+    "name": "2023 macOS 14",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2023",
+    "file_count": 1,
+    "total_size_bytes": 13617677748,
+    "total_size_mb": 12986.83,
+    "extensions": {
+      ".pkg": 1
+    },
+    "sample_files": [
+      "macOS Sonoma 14.4.1 InstallAssistant.pkg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2023 macOS 14",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2024-macos-15",
+    "name": "2024 macOS 15",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2024",
+    "file_count": 1,
+    "total_size_bytes": 14553556992,
+    "total_size_mb": 13879.35,
+    "extensions": {
+      ".pkg": 1
+    },
+    "sample_files": [
+      "macOS Sequoia 15.1.1 InstallAssistant.pkg"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2024 macOS 15",
+    "conflicts": []
+  },
+  {
+    "id": "macos-2025-macos-26",
+    "name": "2025 macOS 26",
+    "type": "subdirectory",
+    "os_type": "Mac OS",
+    "date_range": "2025",
+    "file_count": 0,
+    "total_size_bytes": 0,
+    "total_size_mb": 0.0,
+    "extensions": {},
+    "sample_files": [],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/2025 macOS 26",
+    "conflicts": []
+  },
+  {
+    "id": "macos-mac-os-chds-for-mame",
+    "name": "Mac OS CHDs for MAME",
+    "type": "subdirectory",
+    "os_type": "MAME CHD",
+    "date_range": "unknown",
+    "file_count": 5,
+    "total_size_bytes": 57936191,
+    "total_size_mb": 55.25,
+    "extensions": {
+      ".zip": 5
+    },
+    "sample_files": [
+      "mac608.zip",
+      "mac701.zip",
+      "mac711.zip",
+      "mac755.zip",
+      "mac761.zip"
+    ],
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/Mac OS CHDs for MAME",
+    "conflicts": []
+  },
+  {
+    "id": "macos-00swlist",
+    "name": "00SWList.txt",
+    "type": "compatibility-list",
+    "file_count": 74,
+    "preview": "\n\nEmulators:\nMini vMac: 128k through Mac II (beta-7.5.5) (color, but no sound in II)\nBasilisk II: Classic or LC or 030/040 except IIx/IIcx SE/30 and Powerbooks (7.0-8.1)\nQEMU-m68K: Quadra 800 (7.1-8.1)\nSheepShaver: PPC with PCI except 6100/7100/8100, LC series, PB5300/1400/2400, Macs newer than the Beige G3 (blue&white and later) plus Mac OS ROM from 8.6-9.0.4 (used for blue&white and later G3s).  Runs 7.5.2-9.0.4 (no 7.1.2-7.5.1)\nPearPC: G4+Altivec OS X 10.1p to OS X 10.4.11p\nQEMU-PPC: Beige G3 / Mac99 (9.0.4-10.5.9p)\nVirtualBox x86: OS X 10.4.4i to current\nQEMU-X86_64-TCG: Penryn (10.7 - current with OpenCore)* (should be able to get 10.4-10.6i working eventually)\nApple VM: (macOS 12 to current)\n\nOthers:\nMAME: 128k/512k/512ke/Plus/SE/Classic/Pippin + (best configured via AMPLE, PPC available soon)\nFusion PC: 68040 and 68LC040 (512kb ROM for 7.1-7.6.1, 1MB ROM for up to 8.1)\nSoftMac: 128k through Quadra 630 (0.95-8.1) (no sound or networking)\nExecutor: 7.0 and 6.0.7 compatability modes (colour) (no networking)\nPCE: 128k/512k/512ke/Plus/SE/Classic (horrid mouse handling via wine, better via WASM) (0.95-7.5.5)\nDingusPPC: PM6100 (7.1.2-7.5.1, 7.5.3-9.1), PM7500 (7.5.2-9.1)(still broken), Beige G3 (8.1 - 10.2.8) (still broken)\n\n1984 Mac System Software (0.95/1.0) - vMac 128k (1 SDF)\n1984 Mac System Software 0.1 (1.1/1.1g) - vMac 512k\n1985 Mac System Software 0.5 (2.0/4.1) - vMac 128k -- with Disk Write, Paint (2 SDF)\n1986 Mac System Software 0.7 (3.0/5.1) - vMac Plus 2MB\n1986 System Software 1.1 (3.2/5.3) - vMac 512k HD20\n\n1987 System Software 2.0.1a (4.0/5.4) - vMac 512ke (Plus at 512k)\n1987 System Software 2.0.1b (4.1/5.5) - vMac II 4MB 512x384 8-bit HD20\n1987-8 System Software 5.1 (4.3/6.0) - vMac Plus 4MB HD20\n\n1989 System Software 6.0.3 - vMac SE FDHD 4MB HD40\n1990 System Software 6.0.5 - vMac II 20MB 640x480 8-bit HD40\n1990 System Software 6.0.7 - vMac Classic 4MB HD40 (6.0.3 on coXO ROM) -- with WriteNow, Full Impact, RecordHolderPlus, SuperPaint 2.0\n1991 System",
+    "sources": [
+      "mac-os-archive"
+    ],
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS/00SWList.txt",
+    "conflicts": []
+  }
+]

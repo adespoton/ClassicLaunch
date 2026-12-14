@@ -7,13 +7,13 @@
  * the app, waits for it to finish, then exits. The parent (ls_interpose)
  * has already returned to Finder, so Finder doesn't wait.
  *
- * Backend selection (via CLASSATTA_BACKEND env var):
+ * Backend selection (via CLASSIC_BACKEND env var):
  *   "classetta"  — Python macrt (68K + PPC emulation)
  *   "systemless" — Rust HLE (native PPC slice on PPC hosts)
- *   "host"       — connect to CLASSATTA_BACKEND_HOST:PORT (remote emulator)
+ *   "host"       — connect to CLASSIC_BACKEND_HOST:PORT (remote emulator)
  *   auto         — prefer systemless if available, else classetta
  *
- * Desktopless mode (via CLASSATTA_DESKTOPLESS=1):
+ * Desktopless mode (via CLASSIC_DESKTOPLESS=1):
  *   Runs the emulator without a GUI window.
  *
  * Built with stock Leopard/Xcode tools (gcc, no C++ required).
@@ -31,8 +31,8 @@
 #include <netdb.h>
 #include <stdint.h>
 
-#define CLASSATTA_PYTHON "/opt/homebrew/opt/python@3.14/bin/python3.14"
-#define CLASSATTA_MODULE "macrt"
+#define CLASSIC_PYTHON "/opt/homebrew/opt/python@3.14/bin/python3.14"
+#define CLASSIC_MODULE "macrt"
 #define SYSTEMLESS_BIN   "/opt/homebrew/bin/systemless"
 #define DEFAULT_HOST     "127.0.0.1"
 #define DEFAULT_PORT     19842
@@ -49,9 +49,9 @@ static int backend_available(const char *bin) {
 static int run_classetta(const char *app_path, int desktopless) {
     const char *argv[8];
     int argc = 0;
-    argv[argc++] = CLASSATTA_PYTHON;
+    argv[argc++] = CLASSIC_PYTHON;
     argv[argc++] = "-m";
-    argv[argc++] = CLASSATTA_MODULE;
+    argv[argc++] = CLASSIC_MODULE;
     if (desktopless) {
         argv[argc++] = "--headless";
     }
@@ -62,7 +62,7 @@ static int run_classetta(const char *app_path, int desktopless) {
     pid_t pid = fork();
     if (pid == 0) {
         /* Child */
-        execv(CLASSATTA_PYTHON, (char * const *)argv);
+        execv(CLASSIC_PYTHON, (char * const *)argv);
         _exit(127);
     } else if (pid < 0) {
         fprintf(stderr, "classic_launcher: fork failed\n");
@@ -103,9 +103,9 @@ static int run_systemless(const char *app_path, int desktopless) {
 static int run_host(const char *app_path, int desktopless) {
     (void)desktopless;
 
-    const char *host = getenv("CLASSATTA_BACKEND_HOST");
-    const char *port_str = getenv("CLASSATTA_BACKEND_PORT");
-    const char *token = getenv("CLASSATTA_BACKEND_TOKEN");
+    const char *host = getenv("CLASSIC_BACKEND_HOST");
+    const char *port_str = getenv("CLASSIC_BACKEND_PORT");
+    const char *token = getenv("CLASSIC_BACKEND_TOKEN");
     if (!host) host = DEFAULT_HOST;
     if (!port_str) port_str = "19842";
     int port = atoi(port_str);
@@ -250,16 +250,16 @@ int main(int argc, char *argv[])
     }
 
     int desktopless = 0;
-    const char *dl = getenv("CLASSATTA_DESKTOPLESS");
+    const char *dl = getenv("CLASSIC_DESKTOPLESS");
     if (dl && (strcmp(dl, "1") == 0 || strcmp(dl, "true") == 0 ||
                strcmp(dl, "yes") == 0 || strcmp(dl, "on") == 0)) {
         desktopless = 1;
     }
 
-    backends[0].available = backend_available(CLASSATTA_PYTHON);
+    backends[0].available = backend_available(CLASSIC_PYTHON);
     backends[1].available = backend_available(SYSTEMLESS_BIN);
 
-    const char *backend_name = getenv("CLASSATTA_BACKEND");
+    const char *backend_name = getenv("CLASSIC_BACKEND");
     backend_t *chosen = NULL;
 
     if (backend_name) {

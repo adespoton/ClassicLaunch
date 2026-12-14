@@ -1,0 +1,1641 @@
+[
+  {
+    "id": "arple-arple-1989-05-internal-v1-0-1989-05-31",
+    "type": "archive",
+    "archive_name": "ARPLE 1989-05 Internal v1.0 (1989-05-31).7z",
+    "cd_date": "1989-05",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1989-05 Internal v1.0 (1989-05-31).iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1989-05 Internal v1.0 (1989-05-31).7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1989-05-reseller-v1-0-1989-05-31",
+    "type": "archive",
+    "archive_name": "ARPLE 1989-05 Reseller v1.0 (1989-05-31).7z",
+    "cd_date": "1989-05",
+    "variant": "Reseller",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1989-05 Reseller v1.0 (1989-05-31).iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1989-05 Reseller v1.0 (1989-05-31).7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1989-07-internal-v2-0",
+    "type": "archive",
+    "archive_name": "ARPLE 1989-07 Internal v2.0.7z",
+    "cd_date": "1989-07",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1989-07 Internal v2.0.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1989-07 Internal v2.0.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1989-09-internal-v3-0",
+    "type": "archive",
+    "archive_name": "ARPLE 1989-09 Internal v3.0.7z",
+    "cd_date": "1989-09",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1989-09 Internal v3.0.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1989-09 Internal v3.0.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1990-01-internal-v4-0",
+    "type": "archive",
+    "archive_name": "ARPLE 1990-01 Internal v4.0.7z",
+    "cd_date": "1990-01",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1990-01 Internal v4.0.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1990-01 Internal v4.0.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1990-05-internal-v5-0",
+    "type": "archive",
+    "archive_name": "ARPLE 1990-05 Internal v5.0.7z",
+    "cd_date": "1990-05",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1990-05 Internal v5.0.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1990-05 Internal v5.0.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1990-08-internal-v6-0",
+    "type": "archive",
+    "archive_name": "ARPLE 1990-08 Internal v6.0.7z",
+    "cd_date": "1990-08",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1990-08 Internal v6.0.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1990-08 Internal v6.0.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1991-01-internal-v7-0",
+    "type": "archive",
+    "archive_name": "ARPLE 1991-01 Internal v7.0.7z",
+    "cd_date": "1991-01",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1991-01 Internal v7.0.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1991-01 Internal v7.0.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1991-09-fall-internal",
+    "type": "archive",
+    "archive_name": "ARPLE 1991-09 (Fall) Internal.7z",
+    "cd_date": "1991-09",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1991-09 (Fall) Internal.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1991-09 (Fall) Internal.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1991-10-internal-v8-0",
+    "type": "archive",
+    "archive_name": "ARPLE 1991-10 Internal v8.0.7z",
+    "cd_date": "1991-10",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1991-10 Internal v8.0.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1991-10 Internal v8.0.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1992-01-winter-internal",
+    "type": "archive",
+    "archive_name": "ARPLE 1992-01 (Winter) Internal.7z",
+    "cd_date": "1992-01",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1992-01 (Winter) Internal.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1992-01 (Winter) Internal.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1992-04-spring-internal",
+    "type": "archive",
+    "archive_name": "ARPLE 1992-04 (Spring) Internal.7z",
+    "cd_date": "1992-04",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1992-04 (Spring) Internal.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1992-04 (Spring) Internal.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1992-09-fall-internal",
+    "type": "archive",
+    "archive_name": "ARPLE 1992-09 (Fall) Internal.7z",
+    "cd_date": "1992-09",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1992-09 (Fall) Internal.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1992-09 (Fall) Internal.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1993-01-winter-internal",
+    "type": "archive",
+    "archive_name": "ARPLE 1993-01 (Winter) Internal.7z",
+    "cd_date": "1993-01",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1993-01 (Winter) Internal.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1993-01 (Winter) Internal.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1993-04-spring-internal",
+    "type": "archive",
+    "archive_name": "ARPLE 1993-04 (Spring) Internal.7z",
+    "cd_date": "1993-04",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1993-04 (Spring) Internal.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1993-04 (Spring) Internal.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1993-06-summer-internal",
+    "type": "archive",
+    "archive_name": "ARPLE 1993-06 (Summer) Internal.7z",
+    "cd_date": "1993-06",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1993-06 (Summer) Internal.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1993-06 (Summer) Internal.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1993-07-summer-partner-supplement",
+    "type": "archive",
+    "archive_name": "ARPLE 1993-07 (Summer) Partner Supplement.7z",
+    "cd_date": "1993-07",
+    "variant": "Partner",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1993-07 (Summer) Partner Supplement.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1993-07 (Summer) Partner Supplement.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1993-09-fall-internal-supplement",
+    "type": "archive",
+    "archive_name": "ARPLE 1993-09 (Fall) Internal Supplement.7z",
+    "cd_date": "1993-09",
+    "variant": "Supplement",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1993-09 (Fall) Internal Supplement.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1993-09 (Fall) Internal Supplement.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1993-10-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1993-10 Internal CDs.7z",
+    "cd_date": "1993-10",
+    "variant": "Internal",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1993-10 Internal CDs",
+      "ARPLE 1993-10 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1993-10 Internal CDs",
+      "ARPLE 1993-10 Internal CDs/ARPLE 1993-10 Internal CD1.iso",
+      "1993-10 Internal CDs/ARPLE 1993-10 Internal CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1993-10 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1993-12-internal-supplement-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1993-12 Internal Supplement CD.7z",
+    "cd_date": "1993-12",
+    "variant": "Supplement",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1993-12 Internal Supplement CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1993-12 Internal Supplement CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1994-01-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1994-01 Internal CDs.7z",
+    "cd_date": "1994-01",
+    "variant": "Internal",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1994-01 Internal CDs",
+      "ARPLE 1994-01 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1994-01 Internal CDs",
+      "ARPLE 1994-01 Internal CDs/ARPLE 1994-01 Internal CD1.iso",
+      "1994-01 Internal CDs/ARPLE 1994-01 Internal CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1994-01 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1994-03-internal-supplement",
+    "type": "archive",
+    "archive_name": "ARPLE 1994-03 Internal - Supplement.7z",
+    "cd_date": "1994-03",
+    "variant": "Supplement",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1994-03 Internal - Supplement.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1994-03 Internal - Supplement.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1994-04-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1994-04 Internal CDs.7z",
+    "cd_date": "1994-04",
+    "variant": "Internal",
+    "file_count": 5,
+    "top_level_dirs": [
+      "1994-04 Internal CDs",
+      "ARPLE 1994-04 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1994-04 Internal CDs",
+      "ARPLE 1994-04 Internal CDs/ARPLE 1994-04 Internal CD1.iso",
+      "1994-04 Internal CDs/ARPLE 1994-04 Internal CD2.iso",
+      "1994-04 Internal CDs/ARPLE 1994-04 Internal CD3.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1994-04 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1994-04-internal",
+    "type": "archive",
+    "archive_name": "ARPLE 1994-04 Internal.7z",
+    "cd_date": "1994-04",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1994-04 Internal.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1994-04 Internal.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1994-05-internal-special-edition",
+    "type": "archive",
+    "archive_name": "ARPLE 1994-05 Internal - Special Edition.7z",
+    "cd_date": "1994-05",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1994-05 Internal - Special Edition.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1994-05 Internal - Special Edition.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1994-07-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1994-07 Internal CDs.7z",
+    "cd_date": "1994-07",
+    "variant": "Internal",
+    "file_count": 5,
+    "top_level_dirs": [
+      "1994-07 Internal CDs",
+      "ARPLE 1994-07 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1994-07 Internal CDs",
+      "ARPLE 1994-07 Internal CDs/ARPLE 1994-07 Internal CD1.iso",
+      "1994-07 Internal CDs/ARPLE 1994-07 Internal CD2.iso",
+      "1994-07 Internal CDs/ARPLE 1994-07 Internal CD3.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1994-07 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1994-07-partner-cd3",
+    "type": "archive",
+    "archive_name": "ARPLE 1994-07 Partner CD3.7z",
+    "cd_date": "1994-07",
+    "variant": "Partner",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1994-07 Partner CD3.toast",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1994-07 Partner CD3.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1994-10-partner-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1994-10 Partner CDs.7z",
+    "cd_date": "1994-10",
+    "variant": "Partner",
+    "file_count": 5,
+    "top_level_dirs": [
+      "1994-10 Partner CDs",
+      "ARPLE 1994-10 Partner CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1994-10 Partner CDs",
+      "ARPLE 1994-10 Partner CDs/ARPLE 1994-10 Partner CD1.toast",
+      "1994-10 Partner CDs/ARPLE 1994-10 Partner CD2.toast",
+      "1994-10 Partner CDs/ARPLE 1994-10 Partner CD3.toast",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1994-10 Partner CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1994-11-powerpc-special-edition-2-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1994-11 PowerPC Special Edition 2 CDs.7z",
+    "cd_date": "1994-11",
+    "variant": "PowerPC Special",
+    "file_count": 5,
+    "top_level_dirs": [
+      "1994-11 PowerPC Special Edition 2 CDs",
+      "ARPLE 1994-11 PowerPC Special Edition 2 CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1994-11 PowerPC Special Edition 2 CDs",
+      "ARPLE 1994-11 PowerPC Special Edition 2 CDs/ARPLE 1994-11 PowerPC Special Edition 2 - Learning-Comm & Coll.toast",
+      "1994-11 PowerPC Special Edition 2 CDs/ARPLE 1994-11 PowerPC Special Edition 2 - Publishing.toast",
+      "1994-11 PowerPC Special Edition 2 CDs/ARPLE 1994-11 PowerPC Special Edition 2 - Technical.toast",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1994-11 PowerPC Special Edition 2 CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-01-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-01 Internal CDs.7z",
+    "cd_date": "1995-01",
+    "variant": "Internal",
+    "file_count": 6,
+    "top_level_dirs": [
+      "1995-01 Internal CDs",
+      "ARPLE 1995-01 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1995-01 Internal CDs",
+      "ARPLE 1995-01 Internal CDs/ARPLE 1995-01 Internal CD1.iso",
+      "1995-01 Internal CDs/ARPLE 1995-01 Internal CD2.iso",
+      "1995-01 Internal CDs/ARPLE 1995-01 Internal CD3.iso",
+      "1995-01 Internal CDs/ARPLE 1995-01 Internal CD4.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-01 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-03-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-03 Internal CD.7z",
+    "cd_date": "1995-03",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1995-03 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-03 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-04-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-04 Internal CDs.7z",
+    "cd_date": "1995-04",
+    "variant": "Internal",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1995-04 Internal CDs",
+      "ARPLE 1995-04 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1995-04 Internal CDs",
+      "ARPLE 1995-04 Internal CDs/ARPLE 1995-04 Internal CD1.iso",
+      "1995-04 Internal CDs/ARPLE 1995-04 Internal CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-04 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-04-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-04 Provider CDs.7z",
+    "cd_date": "1995-04",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1995-04 Provider CDs",
+      "ARPLE 1995-04 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1995-04 Provider CDs",
+      "ARPLE 1995-04 Provider CDs/ARPLE 1995-04 PROVIDER CD1.ISO",
+      "1995-04 Provider CDs/ARPLE 1995-04 PROVIDER CD2.ISO",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-04 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-05-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-05 Internal CD.7z",
+    "cd_date": "1995-05",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1995-05 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-05 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-07-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-07 Internal CD.7z",
+    "cd_date": "1995-07",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1995-07 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-07 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-08-provider-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-08 Provider CD.7z",
+    "cd_date": "1995-08",
+    "variant": "Provider",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1995-08 Provider CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-08 Provider CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-09-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-09 Internal CD.7z",
+    "cd_date": "1995-09",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1995-09 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-09 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-10-reseller-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-10 Reseller CDs.7z",
+    "cd_date": "1995-10",
+    "variant": "Reseller",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1995-10 Reseller CDs",
+      "ARPLE 1995-10 Reseller CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1995-10 Reseller CDs",
+      "ARPLE 1995-10 Reseller CDs/ARPLE 1995-10 Reseller CD1.iso",
+      "1995-10 Reseller CDs/ARPLE 1995-10 Reseller CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-10 Reseller CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1995-11-reseller-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1995-11 Reseller CD.7z",
+    "cd_date": "1995-11",
+    "variant": "Reseller",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1995-11 Reseller CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1995-11 Reseller CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-01-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-01 Internal CDs.7z",
+    "cd_date": "1996-01",
+    "variant": "Internal",
+    "file_count": 5,
+    "top_level_dirs": [
+      "1996-01 Internal CDs",
+      "ARPLE 1996-01 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1996-01 Internal CDs",
+      "ARPLE 1996-01 Internal CDs/ARPLE 1996-01 Internal CD1.iso",
+      "1996-01 Internal CDs/ARPLE 1996-01 Internal CD2.iso",
+      "1996-01 Internal CDs/ARPLE 1996-01 Internal CD3.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-01 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-03-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-03 Internal CDs.7z",
+    "cd_date": "1996-03",
+    "variant": "Internal",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1996-03 Internal CDs",
+      "ARPLE 1996-03 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1996-03 Internal CDs",
+      "ARPLE 1996-03 Internal CDs/ARPLE 1996-03 Internal CD1.iso",
+      "1996-03 Internal CDs/ARPLE 1996-03 Internal CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-03 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-04-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-04 Internal CD.7z",
+    "cd_date": "1996-04",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1996-04 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-04 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-05-provider-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-05 Provider CD.7z",
+    "cd_date": "1996-05",
+    "variant": "Provider",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1996-05 Provider CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-05 Provider CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-06-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-06 Internal CDs.7z",
+    "cd_date": "1996-06",
+    "variant": "Internal",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1996-06 Internal CDs",
+      "ARPLE 1996-06 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1996-06 Internal CDs",
+      "ARPLE 1996-06 Internal CDs/ARPLE 1996-06 Internal CD1.iso",
+      "1996-06 Internal CDs/ARPLE 1996-06 Internal CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-06 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-07-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-07 Internal CDs.7z",
+    "cd_date": "1996-07",
+    "variant": "Internal",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1996-07 Internal CDs",
+      "ARPLE 1996-07 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1996-07 Internal CDs",
+      "ARPLE 1996-07 Internal CDs/ARPLE 1996-07 Internal CD1.iso",
+      "1996-07 Internal CDs/ARPLE 1996-07 Internal CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-07 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-08-09-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-08-09 Internal CDs.7z",
+    "cd_date": "1996-08",
+    "variant": "Internal",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1996-08-09 Internal CDs",
+      "ARPLE 1996-08-09 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1996-08-09 Internal CDs",
+      "ARPLE 1996-08-09 Internal CDs/ARPLE 1996-08-09 Internal CD1.iso",
+      "1996-08-09 Internal CDs/ARPLE 1996-08-09 Internal CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-08-09 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-09-quickstart-97",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-09 QuickStart 97.7z",
+    "cd_date": "1996-09",
+    "variant": "QuickStart",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1996-09 QuickStart 97.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-09 QuickStart 97.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-10-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-10 Internal CDs.7z",
+    "cd_date": "1996-10",
+    "variant": "Internal",
+    "file_count": 5,
+    "top_level_dirs": [
+      "1996-10 Internal CDs",
+      "ARPLE 1996-10 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1996-10 Internal CDs",
+      "ARPLE 1996-10 Internal CDs/ARPLE 1996-10 Internal CD1.iso",
+      "1996-10 Internal CDs/ARPLE 1996-10 Internal CD2.iso",
+      "1996-10 Internal CDs/ARPLE 1996-10 Internal CD3.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-10 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1996-11-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1996-11 Internal CD.7z",
+    "cd_date": "1996-11",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1996-11 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1996-11 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1997-01-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1997-01 Internal CDs.7z",
+    "cd_date": "1997-01",
+    "variant": "Internal",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1997-01 Internal CDs",
+      "ARPLE 1997-01 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1997-01 Internal CDs",
+      "ARPLE 1997-01 Internal CDs/ARPLE 1997-01 Internal CD1.iso",
+      "1997-01 Internal CDs/ARPLE 1997-01 Internal CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-01 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1997-02-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1997-02 Internal CD.7z",
+    "cd_date": "1997-02",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1997-02 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-02 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1997-03-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1997-03 Internal CD.7z",
+    "cd_date": "1997-03",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1997-03 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-03 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1997-04-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1997-04 Provider CDs.7z",
+    "cd_date": "1997-04",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1997-04 Provider CDs",
+      "ARPLE 1997-04 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1997-04 Provider CDs",
+      "ARPLE 1997-04 Provider CDs/ARPLE 1997-04 Provider CD1.iso",
+      "1997-04 Provider CDs/ARPLE 1997-04 Provider CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-04 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1997-06-provider-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1997-06 Provider CD.7z",
+    "cd_date": "1997-06",
+    "variant": "Provider",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1997-06 Provider CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-06 Provider CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1997-07-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1997-07 Provider CDs.7z",
+    "cd_date": "1997-07",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1997-07 Provider CDs",
+      "ARPLE 1997-07 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1997-07 Provider CDs",
+      "ARPLE 1997-07 Provider CDs/ARPLE 1997-07 Provider CD1.iso",
+      "1997-07 Provider CDs/ARPLE 1997-07 Provider CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-07 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1997-08-09-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1997-08-09 Provider CDs.7z",
+    "cd_date": "1997-08",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1997-08-09 Provider CDs",
+      "ARPLE 1997-08-09 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1997-08-09 Provider CDs",
+      "ARPLE 1997-08-09 Provider CDs/ARPLE 1997-08 Provider CD1.iso",
+      "1997-08-09 Provider CDs/ARPLE 1997-08 Provider CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-08-09 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1997-10-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1997-10 Provider CDs.7z",
+    "cd_date": "1997-10",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1997-10 Provider CDs",
+      "ARPLE 1997-10 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1997-10 Provider CDs",
+      "ARPLE 1997-10 Provider CDs/ARPLE 1997-10 Provider CD1.iso",
+      "1997-10 Provider CDs/ARPLE 1997-10 Provider CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-10 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1997-11-provider-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1997-11 Provider CD.7z",
+    "cd_date": "1997-11",
+    "variant": "Provider",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1997-11 Provider CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-11 Provider CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-iso-arple-1997-11-provider-cd",
+    "type": "iso",
+    "archive_name": "ARPLE 1997-11 Provider CD.iso",
+    "size_bytes": 364122112,
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1997-11 Provider CD.iso",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1998-01-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1998-01 Provider CDs.7z",
+    "cd_date": "1998-01",
+    "variant": "Provider",
+    "file_count": 5,
+    "top_level_dirs": [
+      "1998-01 Provider CDs",
+      "ARPLE 1998-01 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1998-01 Provider CDs",
+      "ARPLE 1998-01 Provider CDs/ARPLE 1998-01 Provider CD1.iso",
+      "1998-01 Provider CDs/ARPLE 1998-01 Provider CD2.iso",
+      "1998-01 Provider CDs/ARPLE 1998-01 Provider CD3.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1998-01 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1998-02-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1998-02 Internal CD.7z",
+    "cd_date": "1998-02",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1998-02 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1998-02 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1998-03-internal-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1998-03 Internal CD.7z",
+    "cd_date": "1998-03",
+    "variant": "Internal",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1998-03 Internal CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1998-03 Internal CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1998-05-provider-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1998-05 Provider CD.7z",
+    "cd_date": "1998-05",
+    "variant": "Provider",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1998-05 Provider CD.iso",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1998-05 Provider CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1998-06-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1998-06 Provider CDs.7z",
+    "cd_date": "1998-06",
+    "variant": "Provider",
+    "file_count": 5,
+    "top_level_dirs": [
+      "1998-06 Provider CDs",
+      "ARPLE 1998-06 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1998-06 Provider CDs",
+      "ARPLE 1998-06 Provider CDs/ARPLE 1998-06 Provider CD1.iso",
+      "1998-06 Provider CDs/ARPLE 1998-06 Provider CD2.iso",
+      "1998-06 Provider CDs/ARPLE 1998-06 Provider CD3.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1998-06 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1998-07-provider-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1998-07 Provider CD.7z",
+    "cd_date": "1998-07",
+    "variant": "Provider",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1998-07 Provider CD.toast",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1998-07 Provider CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1998-09-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1998-09 Provider CDs.7z",
+    "cd_date": "1998-09",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1998-09 Provider CDs",
+      "ARPLE 1998-09 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1998-09 Provider CDs",
+      "ARPLE 1998-09 Provider CDs/ARPLE 1998-09 Provider CD1.iso",
+      "1998-09 Provider CDs/ARPLE 1998-09 Provider CD2.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1998-09 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1998-10-internal-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1998-10 Internal CDs.7z",
+    "cd_date": "1998-10",
+    "variant": "Internal",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1998-10 Internal CDs",
+      "ARPLE 1998-10 Internal CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1998-10 Internal CDs",
+      "ARPLE 1998-10 Internal CDs/ARPLE 1998-10 Internal CD1.toast",
+      "1998-10 Internal CDs/ARPLE 1998-10 Internal CD2.toast",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1998-10 Internal CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1998-11-provider-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1998-11 Provider CD.7z",
+    "cd_date": "1998-11",
+    "variant": "Provider",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1998-11 Provider CD.toast",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1998-11 Provider CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1999-01-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1999-01 Provider CDs.7z",
+    "cd_date": "1999-01",
+    "variant": "Provider",
+    "file_count": 5,
+    "top_level_dirs": [
+      "1999-01 Provider CDs",
+      "ARPLE 1999-01 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1999-01 Provider CDs",
+      "ARPLE 1999-01 Provider CDs/ARPLE 1999-01 Provider CD1.iso",
+      "1999-01 Provider CDs/ARPLE 1999-01 Provider CD2.iso",
+      "1999-01 Provider CDs/ARPLE 1999-01 Provider PowerSales CD3.iso",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1999-01 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1999-02-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1999-02 Provider CDs.7z",
+    "cd_date": "1999-02",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1999-02 Provider CDs",
+      "ARPLE 1999-02 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1999-02 Provider CDs",
+      "ARPLE 1999-02 Provider CDs/ARPLE 1999-02 Provider CD1.toast",
+      "1999-02 Provider CDs/ARPLE 1999-02 Provider PowerSales CD2.toast",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1999-02 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1999-03-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1999-03 Provider CDs.7z",
+    "cd_date": "1999-03",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1999-03 Provider CDs",
+      "ARPLE 1999-03 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1999-03 Provider CDs",
+      "ARPLE 1999-03 Provider CDs/ARPLE 1999-03 Provider CD1.toast",
+      "1999-03 Provider CDs/ARPLE 1999-03 Provider PowerSales CD2.toast",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1999-03 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1999-04-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1999-04 Provider CDs.7z",
+    "cd_date": "1999-04",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1999-04 Provider CDs",
+      "ARPLE 1999-04 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1999-04 Provider CDs",
+      "ARPLE 1999-04 Provider CDs/ARPLE 1999-04 Provider CD1.toast",
+      "1999-04 Provider CDs/ARPLE 1999-04 Provider CD2.toast",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1999-04 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1999-05-provider-cds",
+    "type": "archive",
+    "archive_name": "ARPLE 1999-05 Provider CDs.7z",
+    "cd_date": "1999-05",
+    "variant": "Provider",
+    "file_count": 4,
+    "top_level_dirs": [
+      "1999-05 Provider CDs",
+      "ARPLE 1999-05 Provider CDs"
+    ],
+    "sample_files": [
+      "ARPLE 1999-05 Provider CDs",
+      "ARPLE 1999-05 Provider CDs/ARPLE 1999-05 Provider CD1.toast",
+      "1999-05 Provider CDs/ARPLE 1999-05 Provider CD2.toast",
+      "files, 1 folders"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1999-05 Provider CDs.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1999-07-provider-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1999-07 Provider CD.7z",
+    "cd_date": "1999-07",
+    "variant": "Provider",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1999-07 Provider CD.toast",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1999-07 Provider CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-arple-1999-08-provider-cd",
+    "type": "archive",
+    "archive_name": "ARPLE 1999-08 Provider CD.7z",
+    "cd_date": "1999-08",
+    "variant": "Provider",
+    "file_count": 2,
+    "top_level_dirs": [],
+    "sample_files": [
+      "ARPLE 1999-08 Provider CD.toast",
+      "files"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE 1999-08 Provider CD.7z",
+    "conflicts": []
+  },
+  {
+    "id": "arple-catalog-arple-dcmd",
+    "type": "catalog-binary",
+    "archive_name": "ARPLE.dcmd",
+    "size_bytes": 16384,
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE.dcmd",
+    "conflicts": []
+  },
+  {
+    "id": "arple-catalog-arple-dtc",
+    "type": "catalog-binary",
+    "archive_name": "ARPLE.dtc",
+    "size_bytes": 16388720,
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE.dtc",
+    "conflicts": []
+  },
+  {
+    "id": "arple-catalog-txt",
+    "type": "catalog",
+    "archive_name": "ARPLE.txt",
+    "file_count": 287966,
+    "entries": [
+      "Name\tSize\tKind\tCreated Date\tModified Date\tType\tCreator\tFree\tScanned Date\tItems\tSerial\tLocked\tPath\tFinder Label\tDisk Label\tItem Note\tVersion\tComment",
+      "Apple Ref. & Pres. Lib.v3.0\t571,146,240 bytes\tdisk image\tTue, Dec 12, 1989, 12:45 PM\tTue, Dec 12, 1989, 3:10 PM\t\t\t103,799,808 bytes\tMon, Mar 18, 2024, 10:24 AM\t7 items\t1\t\tApple Ref. & Pres. Lib.v3.0\t-\tCD 01\t\t\t",
+      " 1-Reference\t26,363,904 bytes\tfolder\tMon, Jun 19, 1989, 3:49 PM\tFri, Dec 8, 1989, 6:24 PM\t\t\t\t\t5 items\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference\t-\t\t\t\t",
+      "  Apple Electronic Forms\t215,040 bytes\tfolder\tTue, Sep 19, 1989, 12:53 PM\tMon, Nov 20, 1989, 11:58 AM\t\t\t\t\t2 items\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms\t-\t\t\t\t",
+      "   Acct. Dev. Strategy Forms\t182,784 bytes\tfolder\tThu, Sep 7, 1989, 12:34 PM\tTue, Dec 12, 1989, 12:50 PM\t\t\t\t\t8 items\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Acct. Dev. Strategy Forms\t-\t\t\t\t",
+      "    1 Acct Background Worksheet\t21,504 bytes\tDocument\tTue, Sep 19, 1989, 2:55 PM\tWed, Nov 29, 1989, 1:35 PM\tSTCK\tKCFM\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Acct. Dev. Strategy Forms:1 Acct Background Worksheet\t-\t\t\t-\t",
+      "    2 Acct Needs Worksheet\t21,504 bytes\tDocument\tTue, Sep 19, 1989, 2:55 PM\tMon, Nov 27, 1989, 10:45 PM\tSTCK\tKCFM\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Acct. Dev. Strategy Forms:2 Acct Needs Worksheet\t-\t\t\t-\t",
+      "    3 Acct Qualifying Worksheet\t21,504 bytes\tDocument\tTue, Sep 19, 1989, 2:56 PM\tMon, Nov 27, 1989, 10:46 PM\tSTCK\tKCFM\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Acct. Dev. Strategy Forms:3 Acct Qualifying Worksheet\t-\t\t\t-\t",
+      "    4 Acct Business Issues\t21,504 bytes\tDocument\tTue, Sep 19, 1989, 2:54 PM\tMon, Nov 27, 1989, 10:48 PM\tSTCK\tKCFM\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Acct. Dev. Strategy Forms:4 Acct Business Issues\t-\t\t\t-\t",
+      "    5 Acct Goals Worksheet\t21,504 bytes\tDocument\tTue, Sep 19, 1989, 2:56 PM\tMon, Nov 27, 1989, 10:49 PM\tSTCK\tKCFM\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Acct. Dev. Strategy Forms:5 Acct Goals Worksheet\t-\t\t\t-\t",
+      "    6 Acct Strategy Worksheet\t21,504 bytes\tDocument\tTue, Sep 19, 1989, 2:57 PM\tMon, Nov 27, 1989, 10:50 PM\tSTCK\tKCFM\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Acct. Dev. Strategy Forms:6 Acct Strategy Worksheet\t-\t\t\t-\t",
+      "    7 Acct Plan Worksheet\t32,256 bytes\tDocument\tTue, Sep 19, 1989, 2:57 PM\tMon, Nov 27, 1989, 10:51 PM\tSTCK\tKCFM\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Acct. Dev. Strategy Forms:7 Acct Plan Worksheet\t-\t\t\t-\t",
+      "    8 Acct Follow Up Worksheet\t21,504 bytes\tDocument\tTue, Sep 19, 1989, 2:57 PM\tTue, Sep 19, 1989, 2:57 PM\tSTCK\tKCFM\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Acct. Dev. Strategy Forms:8 Acct Follow Up Worksheet\t-\t\t\t-\t",
+      "   Information Guide\t32,256 bytes\tDocument\tMon, Nov 20, 1989, 11:51 AM\tWed, Nov 29, 1989, 11:26 AM\tMW2D\tMWII\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Electronic Forms:Information Guide\t-\t\t\t-\t",
+      "  Apple Literature Guide\t18,203,136 bytes\tfolder\tMon, Jun 19, 1989, 4:02 PM\tTue, Dec 12, 1989, 12:49 PM\t\t\t\t\t3 items\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide\t-\t\t\t\t",
+      "   Apple Literature Guide 3.0\t666,624 bytes\tDocument\tMon, Jul 10, 1989, 12:31 AM\tMon, Dec 11, 1989, 5:05 PM\tSTAK\tWILD\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Apple Literature Guide 3.0\t-\t\t\t-\t",
+      "   Literature Guide Order Form\t96,768 bytes\tDocument\tMon, Dec 4, 1989, 10:14 AM\tMon, Dec 11, 1989, 5:15 PM\tSTAK\tWILD\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Literature Guide Order Form\t-\t\t\t-\t",
+      "   Product Data Sheets\t17,439,744 bytes\tfolder\tMon, Oct 16, 1989, 7:53 AM\tTue, Dec 12, 1989, 12:53 PM\t\t\t\t\t94 items\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets\t-\t\t\t\t",
+      "    A0040LL/A\t182,784 bytes\tDocument\tThu, Dec 7, 1989, 6:45 PM\tFri, Dec 8, 1989, 10:00 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A0040LL/A\t-\t\t\t-\t",
+      "    A0068LL/C\t161,280 bytes\tDocument\tThu, Dec 7, 1989, 6:47 PM\tFri, Dec 8, 1989, 10:01 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A0068LL/C\t-\t\t\t-\t",
+      "    A2F0147/A\t193,536 bytes\tDocument\tFri, Dec 8, 1989, 10:02 AM\tFri, Dec 8, 1989, 10:02 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A2F0147/A\t-\t\t\t-\t",
+      "    A2F0158/A\t139,776 bytes\tDocument\tFri, Dec 8, 1989, 10:04 AM\tFri, Dec 8, 1989, 10:04 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A2F0158/A\t-\t\t\t-\t",
+      "    A2F2018\t172,032 bytes\tDocument\tFri, Dec 8, 1989, 10:04 AM\tFri, Dec 8, 1989, 10:05 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A2F2018\t-\t\t\t-\t",
+      "    A2F2020\t96,768 bytes\tDocument\tFri, Dec 8, 1989, 10:05 AM\tFri, Dec 8, 1989, 10:06 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A2F2020\t-\t\t\t-\t",
+      "    A2F2025\t172,032 bytes\tDocument\tFri, Dec 8, 1989, 10:06 AM\tFri, Dec 8, 1989, 10:07 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A2F2025\t-\t\t\t-\t",
+      "    A2F2220/A\t172,032 bytes\tDocument\tFri, Dec 8, 1989, 10:09 AM\tFri, Dec 8, 1989, 10:09 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A2F2220/A\t-\t\t\t-\t",
+      "    A2F2221/A\t182,784 bytes\tDocument\tFri, Dec 8, 1989, 10:10 AM\tFri, Dec 8, 1989, 10:10 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A2F2221/A\t-\t\t\t-\t",
+      "    A2F4020\t193,536 bytes\tDocument\tFri, Dec 8, 1989, 10:11 AM\tFri, Dec 8, 1989, 10:11 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A2F4020\t-\t\t\t-\t",
+      "    A7F0031/A\t204,288 bytes\tDocument\tFri, Dec 8, 1989, 10:12 AM\tFri, Dec 8, 1989, 10:12 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A7F0031/A\t-\t\t\t-\t",
+      "    A7F0074\t118,272 bytes\tDocument\tFri, Dec 8, 1989, 10:13 AM\tFri, Dec 8, 1989, 10:13 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A7F0074\t-\t\t\t-\t",
+      "    A7F0081/A\t193,536 bytes\tDocument\tFri, Dec 8, 1989, 10:16 AM\tFri, Dec 8, 1989, 10:16 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A7F0081/A\t-\t\t\t-\t",
+      "    A9F0005\t150,528 bytes\tDocument\tFri, Dec 8, 1989, 10:17 AM\tFri, Dec 8, 1989, 10:17 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:A9F0005\t-\t\t\t-\t",
+      "    C0089LL/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 10:20 AM\tMon, Dec 11, 1989, 12:16 PM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:C0089LL/A\t-\t\t\t-\t",
+      "    M0032LL/B\t354,816 bytes\tDocument\tFri, Dec 8, 1989, 10:21 AM\tFri, Dec 8, 1989, 10:21 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0032LL/B\t-\t\t\t-\t",
+      "    M0039LL/A\t215,040 bytes\tDocument\tFri, Dec 8, 1989, 10:23 AM\tFri, Dec 8, 1989, 10:23 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0039LL/A\t-\t\t\t-\t",
+      "    M0056LL/A\t193,536 bytes\tDocument\tFri, Dec 8, 1989, 10:24 AM\tFri, Dec 8, 1989, 10:24 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0056LL/A\t-\t\t\t-\t",
+      "    M0062LL/A\t225,792 bytes\tDocument\tFri, Dec 8, 1989, 10:26 AM\tFri, Dec 8, 1989, 10:26 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0062LL/A\t-\t\t\t-\t",
+      "    M0063LL/A\t150,528 bytes\tDocument\tFri, Dec 8, 1989, 10:27 AM\tMon, Dec 11, 1989, 4:53 PM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0063LL/A\t-\t\t\t-\t",
+      "    M0064LL/A\t139,776 bytes\tDocument\tFri, Dec 8, 1989, 10:28 AM\tFri, Dec 8, 1989, 10:28 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0064LL/A\t-\t\t\t-\t",
+      "    M0065LL/A\t204,288 bytes\tDocument\tFri, Dec 8, 1989, 10:29 AM\tFri, Dec 8, 1989, 10:29 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0065LL/A\t-\t\t\t-\t",
+      "    M0066LL/B\t333,312 bytes\tDocument\tFri, Dec 8, 1989, 10:31 AM\tFri, Dec 8, 1989, 10:31 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0066LL/B\t-\t\t\t-\t",
+      "    M0068LL/A\t182,784 bytes\tDocument\tFri, Dec 8, 1989, 10:32 AM\tFri, Dec 8, 1989, 10:32 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0068LL/A\t-\t\t\t-\t",
+      "    M0070LL/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 10:33 AM\tFri, Dec 8, 1989, 10:34 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0070LL/A\t-\t\t\t-\t",
+      "    M0071LL/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 10:35 AM\tFri, Dec 8, 1989, 10:35 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0071LL/A\t-\t\t\t-\t",
+      "    M0072LL/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 10:36 AM\tFri, Dec 8, 1989, 10:37 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0072LL/A\t-\t\t\t-\t",
+      "    M0073LL/A\t139,776 bytes\tDocument\tFri, Dec 8, 1989, 10:37 AM\tFri, Dec 8, 1989, 10:38 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0073LL/A\t-\t\t\t-\t",
+      "    M0074LL/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 10:39 AM\tFri, Dec 8, 1989, 10:39 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0074LL/A\t-\t\t\t-\t",
+      "    M0116LL/A\t193,536 bytes\tDocument\tFri, Dec 8, 1989, 10:40 AM\tFri, Dec 8, 1989, 10:40 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0116LL/A\t-\t\t\t-\t",
+      "    M0117LL/A\t365,568 bytes\tDocument\tFri, Dec 8, 1989, 10:41 AM\tFri, Dec 8, 1989, 10:41 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0117LL/A\t-\t\t\t-\t",
+      "    M0118LL/A\t290,304 bytes\tDocument\tFri, Dec 8, 1989, 10:42 AM\tFri, Dec 8, 1989, 10:42 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0118LL/A\t-\t\t\t-\t",
+      "    M0142LL/A\t193,536 bytes\tDocument\tFri, Dec 8, 1989, 10:43 AM\tFri, Dec 8, 1989, 10:43 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0142LL/A\t-\t\t\t-\t",
+      "    M0238LL/A\t193,536 bytes\tDocument\tFri, Dec 8, 1989, 11:56 AM\tFri, Dec 8, 1989, 11:56 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0238LL/A\t-\t\t\t-\t",
+      "    M0239LL/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 10:45 AM\tFri, Dec 8, 1989, 10:45 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0239LL/A\t-\t\t\t-\t",
+      "    M0246LL/A\t182,784 bytes\tDocument\tFri, Dec 8, 1989, 10:46 AM\tFri, Dec 8, 1989, 10:46 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0246LL/A\t-\t\t\t-\t",
+      "    M0247LL/A\t193,536 bytes\tDocument\tFri, Dec 8, 1989, 10:47 AM\tFri, Dec 8, 1989, 10:47 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0247LL/A\t-\t\t\t-\t",
+      "    M0248LL/A\t268,800 bytes\tDocument\tFri, Dec 8, 1989, 10:49 AM\tFri, Dec 8, 1989, 10:49 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0248LL/A\t-\t\t\t-\t",
+      "    M0249LL/A\t182,784 bytes\tDocument\tFri, Dec 8, 1989, 10:50 AM\tFri, Dec 8, 1989, 10:50 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0249LL/A\t-\t\t\t-\t",
+      "    M0251LL/A\t182,784 bytes\tDocument\tFri, Dec 8, 1989, 10:51 AM\tFri, Dec 8, 1989, 10:51 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0251LL/A\t-\t\t\t-\t",
+      "    M0335LL/A\t311,808 bytes\tDocument\tFri, Dec 8, 1989, 10:53 AM\tFri, Dec 8, 1989, 10:53 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0335LL/A\t-\t\t\t-\t",
+      "    M0336LL/A\t172,032 bytes\tDocument\tFri, Dec 8, 1989, 10:54 AM\tFri, Dec 8, 1989, 10:54 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0336LL/A\t-\t\t\t-\t",
+      "    M0337LL/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 10:55 AM\tFri, Dec 8, 1989, 10:55 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0337LL/A\t-\t\t\t-\t",
+      "    M0338LL/A\t279,552 bytes\tDocument\tFri, Dec 8, 1989, 10:57 AM\tFri, Dec 8, 1989, 10:57 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0338LL/A\t-\t\t\t-\t",
+      "    M0340LL/A\t182,784 bytes\tDocument\tFri, Dec 8, 1989, 10:58 AM\tFri, Dec 8, 1989, 10:59 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0340LL/A\t-\t\t\t-\t",
+      "    M0344LL/A\t172,032 bytes\tDocument\tFri, Dec 8, 1989, 11:00 AM\tFri, Dec 8, 1989, 11:00 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0344LL/A\t-\t\t\t-\t",
+      "    M0345LL/A\t139,776 bytes\tDocument\tFri, Dec 8, 1989, 11:01 AM\tFri, Dec 8, 1989, 11:01 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M0345LL/A\t-\t\t\t-\t",
+      "    M2225/A\t268,800 bytes\tDocument\tFri, Dec 8, 1989, 11:02 AM\tFri, Dec 8, 1989, 11:02 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2225/A\t-\t\t\t-\t",
+      "    M2226/D\t322,560 bytes\tDocument\tFri, Dec 8, 1989, 11:03 AM\tFri, Dec 8, 1989, 11:03 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2226/D\t-\t\t\t-\t",
+      "    M2227/C\t258,048 bytes\tDocument\tFri, Dec 8, 1989, 11:05 AM\tFri, Dec 8, 1989, 11:05 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2227/C\t-\t\t\t-\t",
+      "    M2228\t139,776 bytes\tDocument\tFri, Dec 8, 1989, 11:06 AM\tFri, Dec 8, 1989, 11:06 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2228\t-\t\t\t-\t",
+      "    M2229/A\t182,784 bytes\tDocument\tFri, Dec 8, 1989, 11:06 AM\tMon, Dec 11, 1989, 11:15 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2229/A\t-\t\t\t-\t",
+      "    M2230/A\t182,784 bytes\tDocument\tFri, Dec 8, 1989, 11:08 AM\tFri, Dec 8, 1989, 11:08 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2230/A\t-\t\t\t-\t",
+      "    M2231/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 11:09 AM\tFri, Dec 8, 1989, 11:09 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2231/A\t-\t\t\t-\t",
+      "    M2232\t107,520 bytes\tDocument\tFri, Dec 8, 1989, 11:10 AM\tFri, Dec 8, 1989, 11:10 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2232\t-\t\t\t-\t",
+      "    M2233/A\t258,048 bytes\tDocument\tFri, Dec 8, 1989, 11:11 AM\tFri, Dec 8, 1989, 11:11 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2233/A\t-\t\t\t-\t",
+      "    M2234/A\t268,800 bytes\tDocument\tFri, Dec 8, 1989, 11:12 AM\tMon, Dec 11, 1989, 11:29 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2234/A\t-\t\t\t-\t",
+      "    M2235\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 11:13 AM\tFri, Dec 8, 1989, 11:14 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2235\t-\t\t\t-\t",
+      "    M2236/B\t150,528 bytes\tDocument\tFri, Dec 8, 1989, 11:14 AM\tFri, Dec 8, 1989, 11:15 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2236/B\t-\t\t\t-\t",
+      "    M2237\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 11:15 AM\tFri, Dec 8, 1989, 11:16 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2237\t-\t\t\t-\t",
+      "    M2238/B\t172,032 bytes\tDocument\tFri, Dec 8, 1989, 11:16 AM\tFri, Dec 8, 1989, 11:17 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2238/B\t-\t\t\t-\t",
+      "    M2240/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 11:18 AM\tFri, Dec 8, 1989, 11:18 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2240/A\t-\t\t\t-\t",
+      "    M2241/A\t204,288 bytes\tDocument\tFri, Dec 8, 1989, 11:19 AM\tFri, Dec 8, 1989, 11:19 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2241/A\t-\t\t\t-\t",
+      "    M2242/A\t150,528 bytes\tDocument\tFri, Dec 8, 1989, 11:20 AM\tFri, Dec 8, 1989, 11:20 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2242/A\t-\t\t\t-\t",
+      "    M2244\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 11:21 AM\tMon, Dec 11, 1989, 3:19 PM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2244\t-\t\t\t-\t",
+      "    M2245/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 11:22 AM\tFri, Dec 8, 1989, 11:22 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2245/A\t-\t\t\t-\t",
+      "    M2247/A\t172,032 bytes\tDocument\tFri, Dec 8, 1989, 11:23 AM\tFri, Dec 8, 1989, 11:23 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2247/A\t-\t\t\t-\t",
+      "    M2248/A\t118,272 bytes\tDocument\tFri, Dec 8, 1989, 11:24 AM\tFri, Dec 8, 1989, 11:24 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2248/A\t-\t\t\t-\t",
+      "    M2249\t129,024 bytes\tDocument\tFri, Dec 8, 1989, 11:25 AM\tFri, Dec 8, 1989, 11:25 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2249\t-\t\t\t-\t",
+      "    M2250\t118,272 bytes\tDocument\tFri, Dec 8, 1989, 11:26 AM\tFri, Dec 8, 1989, 11:26 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2250\t-\t\t\t-\t",
+      "    M2251\t107,520 bytes\tDocument\tFri, Dec 8, 1989, 11:27 AM\tFri, Dec 8, 1989, 11:27 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2251\t-\t\t\t-\t",
+      "    M2261\t129,024 bytes\tDocument\tFri, Dec 8, 1989, 11:28 AM\tFri, Dec 8, 1989, 11:28 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2261\t-\t\t\t-\t",
+      "    M2266/A\t204,288 bytes\tDocument\tFri, Dec 8, 1989, 11:29 AM\tFri, Dec 8, 1989, 11:29 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2266/A\t-\t\t\t-\t",
+      "    M2277/A\t139,776 bytes\tDocument\tFri, Dec 8, 1989, 11:30 AM\tFri, Dec 8, 1989, 11:30 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2277/A\t-\t\t\t-\t",
+      "    M2286/A\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 11:31 AM\tFri, Dec 8, 1989, 11:31 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2286/A\t-\t\t\t-\t",
+      "    M2291\t129,024 bytes\tDocument\tFri, Dec 8, 1989, 11:32 AM\tFri, Dec 8, 1989, 11:32 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2291\t-\t\t\t-\t",
+      "    M2295\t161,280 bytes\tDocument\tFri, Dec 8, 1989, 11:33 AM\tFri, Dec 8, 1989, 11:33 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2295\t-\t\t\t-\t",
+      "    M2296/B\t150,528 bytes\tDocument\tFri, Dec 8, 1989, 11:34 AM\tFri, Dec 8, 1989, 11:34 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2296/B\t-\t\t\t-\t",
+      "    M2300/B\t172,032 bytes\tDocument\tFri, Dec 8, 1989, 11:36 AM\tMon, Dec 11, 1989, 1:18 PM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2300/B\t-\t\t\t-\t",
+      "    M2302/B\t182,784 bytes\tDocument\tFri, Dec 8, 1989, 11:37 AM\tFri, Dec 8, 1989, 11:37 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2302/B\t-\t\t\t-\t",
+      "    M2305/A\t139,776 bytes\tDocument\tFri, Dec 8, 1989, 11:38 AM\tFri, Dec 8, 1989, 11:38 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2305/A\t-\t\t\t-\t",
+      "    M2310/A\t139,776 bytes\tDocument\tFri, Dec 8, 1989, 11:39 AM\tMon, Dec 11, 1989, 11:11 AM\tALB3\tALD3\t\t\t\t1\t\tApple Ref. & Pres. Lib.v3.0:1-Reference:Apple Literature Guide:Product Data Sheets:M2310/A\t-\t\t\t-\t"
+    ],
+    "sources": [
+      "arple-cds"
+    ],
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs/ARPLE.txt",
+    "conflicts": []
+  }
+]

@@ -15,8 +15,8 @@ Protocol (all multi-byte integers big-endian):
     4. Server replies: "OK\0" or "ERR\0"
 
 Security:
-    Set CLASSATTA_HOST_TOKEN environment variable to a shared secret.
-    Clients must send CLASSATTA_BACKEND_TOKEN with the same value.
+    Set CLASSIC_HOST_TOKEN environment variable to a shared secret.
+    Clients must send CLASSIC_BACKEND_TOKEN with the same value.
     If no token is set on the server, all connections are rejected.
 
 Usage: python classic_launcher_host.py [--host HOST] [--port PORT]
@@ -98,9 +98,9 @@ def launch_app(app_path):
 
 def main():
     # Security: require a shared token
-    server_token = os.environ.get("CLASSATTA_HOST_TOKEN", "")
+    server_token = os.environ.get("CLASSIC_HOST_TOKEN", "")
     if not server_token:
-        log("WARNING: CLASSATTA_HOST_TOKEN not set — rejecting all connections")
+        log("WARNING: CLASSIC_HOST_TOKEN not set — rejecting all connections")
 
     log("Classic launcher host listening on %s:%d (Tiger backend)" % (
         host, port))

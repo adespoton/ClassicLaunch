@@ -1,0 +1,19 @@
+[
+  {
+    "id": "parts-list-1984-pdf",
+    "name": "1984 Apple Parts Lists",
+    "type": "pdf",
+    "archive_name": "1984 Apple Parts Lists.pdf",
+    "size_bytes": 15316425,
+    "size_mb": 14.61,
+    "pdf_version": "1.6",
+    "encoding": "zip deflate",
+    "year": 1984,
+    "sources": [
+      "apple-parts-lists-1984"
+    ],
+    "location": "/Volumes/Emulation/Apple/1984 Apple Parts Lists.pdf",
+    "notes": "PDF text extraction not available locally \u2014 deeper content analysis pending.",
+    "conflicts": []
+  }
+]

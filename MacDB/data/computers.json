@@ -1,0 +1,3300 @@
+[
+  {
+    "id": "comp-apple-lisa",
+    "name": "Apple Lisa",
+    "family": "lisa",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "Yes",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-apple-lisa-2",
+    "name": "Apple Lisa 2",
+    "family": "lisa",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "Yes",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-128k",
+    "name": "Mac 128K",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "Yes",
+      "PCE/macplus": "Yes",
+      "Clock Signal": "Yes",
+      "MAME": "Yes",
+      "Snow": "Yes",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-512k",
+    "name": "Mac 512K",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "Yes",
+      "Clock Signal": "Yes",
+      "MAME": "Yes",
+      "Snow": "Yes",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-512ke",
+    "name": "Mac 512KE",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "Yes",
+      "PCE/macplus": "Yes",
+      "Clock Signal": "Yes",
+      "MAME": "Yes",
+      "Snow": "Yes",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-plus",
+    "name": "Mac Plus",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "Yes",
+      "PCE/macplus": "Yes",
+      "Clock Signal": "Yes",
+      "MAME": "Yes",
+      "Snow": "Yes",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-xl",
+    "name": "Macintosh XL",
+    "family": "macintosh",
+    "date_released": "1985-01-01",
+    "emulator_compatibility": {
+      "LisaEm": "Yes",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": [],
+    "first_bundled_os": "System 1.1",
+    "best_supported_os": "System 6.0.3",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "The XL was really a Lisa 2 bundled with MacWorks XL, and needed an upgrade to MacWorks Plus II PRO (along with hardware upgrades) to boot into later OS versions.  Since it was a Lisa 2, it could also boot into Lisa Office System and Lisa Workshop as well as the Mac OS."
+  },
+  {
+    "id": "comp-mac-se",
+    "name": "Mac SE",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "Yes",
+      "PCE/macplus": "Yes",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "Yes",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-se-fdhd",
+    "name": "Mac SE FDHD",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "Yes",
+      "PCE/macplus": "Yes",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "Yes",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-classic",
+    "name": "Mac Classic",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "Yes",
+      "PCE/macplus": "Yes",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "Yes",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-ii-800k",
+    "name": "Mac II (800k)",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "Yes",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "Yes",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-ii-fdhd-iix-iicx-se-30",
+    "name": "Mac II (FDHD) / IIx / IIcx / SE/30",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "Yes",
+      "ShoeBill": "Yes",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-classic-ii-mac-iivi",
+    "name": "Mac Classic II / Mac IIvi",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-iici",
+    "name": "Mac IIci",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "Yes",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "Yes",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-iisi",
+    "name": "Mac IIsi",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "Yes",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-iifx",
+    "name": "Mac IIfx",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-lc",
+    "name": "Mac LC",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-lc-ii",
+    "name": "LC II",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-color-classic",
+    "name": "Mac Color Classic",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-iivx",
+    "name": "Mac IIvx",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-lc-iii-iii-performa-460",
+    "name": "Mac LC III / III+/ Performa 460",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-portable-pb-100",
+    "name": "Mac Portable / PB 100",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Unknown",
+      "SoftMac XP (via WINE)": "Unknown",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-1xx",
+    "name": "Powerbook 1xx",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-duo",
+    "name": "Powerbook Duo",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Unknown",
+      "SoftMac XP (via WINE)": "Unknown",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-lc-performa-475-quadra-605",
+    "name": "LC/Performa 475 / Quadra 605",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-lc-performa-520",
+    "name": "LC/Performa 520",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-lc-performa-550",
+    "name": "LC/Performa 550",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-lc-performa-575",
+    "name": "LC/Performa 575",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-centris-quadra-610",
+    "name": "Centris/Quadra 610",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-centris-quadra-650",
+    "name": "Centris/Quadra 650",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "Yes",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-quadra-800",
+    "name": "Quadra 800",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "Yes",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-quadra-700-900",
+    "name": "Quadra 700 / 900",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-quadra-950",
+    "name": "Quadra 950",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "Yes",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-quadra-660-840-av",
+    "name": "Quadra 660/840 AV",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "Yes",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powermac-6100",
+    "name": "PowerMac 6100",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "Yes",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powermac-7100",
+    "name": "PowerMac 7100",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "Yes",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powermac-7200",
+    "name": "PowerMac 7200",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "Yes",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powermac-7300",
+    "name": "PowerMac 7300",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "Yes",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powermac-7500-7600",
+    "name": "PowerMac 7500/7600",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "Yes",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powermac-8500-8600",
+    "name": "PowerMac 8500/8600",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "Yes",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powermac-9500-9600",
+    "name": "PowerMac 9500/9600",
+    "family": "macintosh",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "Yes",
+      "DingusPPC": "Yes",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerpc-g3-old-world",
+    "name": "PowerPC G3 Old World",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "No",
+      "DingusPPC": "Yes Beige PMG3",
+      "PearPC": "No",
+      "QEMU-PPC": "Yes Beige PMG3"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerpc-g3-new-world",
+    "name": "PowerPC G3 New World",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "Yes, no PMMU",
+      "DingusPPC": "No B&W G3",
+      "PearPC": "Yes, no PMMU",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerpc-g4-new-world",
+    "name": "PowerPC G4 New World",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "No",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "No",
+      "Previous": "No",
+      "SheepShaver": "Yes, no PMMU",
+      "DingusPPC": "No",
+      "PearPC": "Yes, no PMMU",
+      "QEMU-PPC": "Yes Sawtooth G4"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-next-computer",
+    "name": "NeXT Computer",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "Yes",
+      "Previous": "Yes",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-nextcube",
+    "name": "NeXTcube",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "Yes",
+      "Previous": "Yes",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-nextstation",
+    "name": "NeXTstation",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "Yes",
+      "Previous": "Yes",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-nextstation-turbo-color",
+    "name": "NeXTstation Turbo Color",
+    "family": "other",
+    "date_released": null,
+    "emulator_compatibility": {
+      "LisaEm": "No",
+      "Mini vMac": "No",
+      "PCE/macplus": "No",
+      "Clock Signal": "No",
+      "MAME": "Yes",
+      "Snow": "No",
+      "ShoeBill": "No",
+      "Basilisk II": "No",
+      "Fusion PC (Via DOSBox)": "No",
+      "SoftMac XP (via WINE)": "No",
+      "QEMU-M68k": "Yes",
+      "Previous": "Yes",
+      "SheepShaver": "No",
+      "DingusPPC": "No",
+      "PearPC": "No",
+      "QEMU-PPC": "No"
+    },
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-128k",
+    "name": "Macintosh (128k)",
+    "family": "macintosh",
+    "date_released": "1984-01-24",
+    "first_bundled_os": "System 0.85",
+    "best_supported_os": "System 2.0",
+    "last_supported_os": "System 3.2",
+    "notes": "The 128k was bundled with System 0.97, but the Tour floppy bundled with it had 0.85.  System 3.2 was the last official update.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-512k",
+    "name": "Macintosh 512k",
+    "family": "macintosh",
+    "date_released": "1984-09-10",
+    "first_bundled_os": "System 1.1",
+    "best_supported_os": "System 3.2/3.3",
+    "last_supported_os": "System 4.1",
+    "notes": "A 128K upgraded to 512K of RAM and an improved ROM",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-plus",
+    "name": "Macintosh Plus",
+    "family": "macintosh",
+    "date_released": "1986-01-16",
+    "first_bundled_os": "System 3.0",
+    "best_supported_os": "System 6.0.8/7.1U3",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-512ke",
+    "name": "Macintosh 512ke",
+    "family": "macintosh",
+    "date_released": "1986-04-14",
+    "first_bundled_os": "System 3.0",
+    "best_supported_os": "System 6.0.8",
+    "last_supported_os": "System 6.0.8",
+    "notes": "A 512k with a DD drive upgrade and a Macintosh Plus ROM",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-ii",
+    "name": "Macintosh II",
+    "family": "macintosh",
+    "date_released": "1987-04-02",
+    "first_bundled_os": "System 4.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-se",
+    "name": "Macintosh SE",
+    "family": "macintosh",
+    "date_released": "1987-03-02",
+    "first_bundled_os": "System 4.0",
+    "best_supported_os": "System 6.0.8",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-iix",
+    "name": "Macintosh IIx",
+    "family": "macintosh",
+    "date_released": "1988-09-18",
+    "first_bundled_os": "System 6.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "\"Expanded\" Macintosh II",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-se-30",
+    "name": "Macintosh SE/30",
+    "family": "macintosh",
+    "date_released": "1989-01-19",
+    "first_bundled_os": "System 6.0.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Macintosh IIx with PDS instead of NuBus in a compact case",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-iicx",
+    "name": "Macintosh IIcx",
+    "family": "macintosh",
+    "date_released": "1989-03-07",
+    "first_bundled_os": "System 6.0.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "\"Compact\" IIx",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-se-fdhd",
+    "name": "Macintosh SE FDHD",
+    "family": "macintosh",
+    "date_released": "1989-08-01",
+    "first_bundled_os": "System 4.0",
+    "best_supported_os": "System 6.0.8",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Mac SE with a 1.44MB floppy drive",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-iici",
+    "name": "Macintosh IIci",
+    "family": "macintosh",
+    "date_released": "1989-09-20",
+    "first_bundled_os": "System 6.0.4",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "\"Improved\" IIcx",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-portable",
+    "name": "Macintosh Portable",
+    "family": "macintosh",
+    "date_released": "1989-09-20",
+    "first_bundled_os": "System 6.0.4",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "First \"portable\" Mac with integrated screen, drives, keyboard and track ball",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-iifx",
+    "name": "Macintosh IIfx",
+    "family": "macintosh",
+    "date_released": "1990-03-09",
+    "first_bundled_os": "System 6.0.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-classic",
+    "name": "Macintosh Classic",
+    "family": "macintosh",
+    "date_released": "1990-10-15",
+    "first_bundled_os": "System 6.0.7",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Re-packaged Macintosh SE.  Came with System 6.0.3 in ROM (could boot by holding down CMD, OPT,  X and O keys)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-iisi",
+    "name": "Macintosh IIsi",
+    "family": "macintosh",
+    "date_released": "1990-10-15",
+    "first_bundled_os": "System 6.0.7",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "\"Stripped Down\" IIci",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc",
+    "name": "Macintosh LC",
+    "family": "macintosh",
+    "date_released": "1990-10-15",
+    "first_bundled_os": "System 6.0.7",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "First of the \"Low Cost\" series.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-portable-backlit",
+    "name": "Macintosh Portable (Backlit)",
+    "family": "macintosh",
+    "date_released": "1991-02-11",
+    "first_bundled_os": "System 6.0.8",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Portable with improved hardware (including a backlit display).",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-classic-ii",
+    "name": "Macintosh Classic II",
+    "family": "macintosh",
+    "date_released": "1991-10-21",
+    "first_bundled_os": "System 6.0.8L",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Compact version of the LC",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-100",
+    "name": "PowerBook 100",
+    "family": "other",
+    "date_released": "1991-10-21",
+    "first_bundled_os": "System 6.0.8L",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-140-170",
+    "name": "PowerBook 140 / 170",
+    "family": "other",
+    "date_released": "1991-10-21",
+    "first_bundled_os": "System 7.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc-ii",
+    "name": "Macintosh LC II",
+    "family": "macintosh",
+    "date_released": "1992-03-23",
+    "first_bundled_os": "System 6.0.8",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-quadra-950",
+    "name": "Macintosh Quadra 950",
+    "family": "macintosh",
+    "date_released": "1992-05-18",
+    "first_bundled_os": "System 7.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-145",
+    "name": "PowerBook 145",
+    "family": "other",
+    "date_released": "1992-08-03",
+    "first_bundled_os": "System 7.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-200",
+    "name": "Performa 200",
+    "family": "other",
+    "date_released": "1992-09-14",
+    "first_bundled_os": "System 7.0.1P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded Classic II with bundled software (Apple Backup, At Ease 1.0, ClarisWorks v1.02, Quicken v3.0, Reader Rabbit v3.0, Microsoft Flight Simulator 4.0)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-400",
+    "name": "Performa 400",
+    "family": "other",
+    "date_released": "1992-09-14",
+    "first_bundled_os": "System 7.0.1P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC II with bundled software (At Ease 1.0, Apple Backup, ClarisWorks 1.02, Quicken v3.0, Reader Rabbit v3.0, Where in the World is Carmen Sandiego? Deluxe Edition, Microsoft Flight Simulator 4.0)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-iivi-iivx",
+    "name": "Macintosh IIvi / IIvx",
+    "family": "macintosh",
+    "date_released": "1992-10-19",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-600-cd",
+    "name": "Performa 600 (CD)",
+    "family": "other",
+    "date_released": "1992-10-19",
+    "first_bundled_os": "System 7.1P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded IIvx with bundled software (At Ease 1.1, QuickTime 1.5, Apple CD-ROM, Sound Manager, ClarisWorks v1.03, Quicken v3.0, Reader Rabbit v3.0, Where in the World is Carmen Sandiego? Deluxe Edition, Microsoft Flight Simulator 4.0, CD titles: Living Books - Just Grandma and Me, The Software Toolworks Encyclopedia, The Software Toolworks World Atlas, From Alice to Ocean)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-160-180",
+    "name": "PowerBook 160 / 180",
+    "family": "other",
+    "date_released": "1992-10-19",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-duo-210-230",
+    "name": "PowerBook Duo 210 / 230",
+    "family": "other",
+    "date_released": "1992-10-19",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-quadra-800",
+    "name": "Macintosh Quadra 800",
+    "family": "macintosh",
+    "date_released": "1993-02-09",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-centris-610",
+    "name": "Macintosh Centris 610",
+    "family": "macintosh",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "LC version of Quadra 610",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-centris-650",
+    "name": "Macintosh Centris 650",
+    "family": "macintosh",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "LC version of Quadra 650",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-color-classic",
+    "name": "Macintosh Color Classic",
+    "family": "macintosh",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "An all-in-one LC II",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc-iii",
+    "name": "Macintosh LC III",
+    "family": "macintosh",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-165c",
+    "name": "PowerBook 165c",
+    "family": "other",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "First color PowerBook, color version of the PowerBook 160",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-workgroup-server-80",
+    "name": "WorkGroup Server 80",
+    "family": "other",
+    "date_released": "1993-03-22",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Networking-focused Quadra 800 with bundled AppleShare 4.0 Server",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-workgroup-server-95",
+    "name": "WorkGroup Server 95",
+    "family": "other",
+    "date_released": "1993-03-22",
+    "first_bundled_os": "A/UX 3.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "A/UX 3.1.1",
+    "notes": "Can be \"pre-tuned\" with either the File or DB version of A/UX.  Also runs System 7.1-8.1 just fine.  Souped up Quadra 900.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-250",
+    "name": "Performa 250",
+    "family": "other",
+    "date_released": "1993-04-01",
+    "first_bundled_os": "System 7.1P2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded Color Classic with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-405",
+    "name": "Performa 405",
+    "family": "other",
+    "date_released": "1993-04-12",
+    "first_bundled_os": "System 7.1P2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A stripped down version of the Performa 400 with a 12\" monitor.  Bundled software: At Ease 1.0, QuickTime 1.5, Apple Backup, ClarisWorks 1.04, Quicken 3.0 Reader Rabbit 3.0, Where in the World is Carmen San Diego Deluxe Edition, American Heritage Dictionary, Scrabble Deluxe, Spectre Challenger",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-450",
+    "name": "Performa 450",
+    "family": "other",
+    "date_released": "1993-04-12",
+    "first_bundled_os": "System 7.1P2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC III with bundled software (QuickTime 1.5, At Ease 1.1, Apple Backup, WordPerfect Works 1.2, Quicken 3.0, America Online 2.0, Spectre Challenger, Scrabble, American Heritage Dictionary, Macintosh PC Exchange",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-145b",
+    "name": "PowerBook 145b",
+    "family": "other",
+    "date_released": "1993-06-07",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Streamlined refresh of PowerBook 145",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-180c",
+    "name": "PowerBook 180c",
+    "family": "other",
+    "date_released": "1993-06-07",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Color version of the PowerBook 180",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc-520",
+    "name": "Macintosh LC 520",
+    "family": "macintosh",
+    "date_released": "1993-06-28",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-520",
+    "name": "Performa 520",
+    "family": "other",
+    "date_released": "1993-06-28",
+    "first_bundled_os": "KanjiTalk 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC 520 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-workgroup-server-60",
+    "name": "WorkGroup Server 60",
+    "family": "other",
+    "date_released": "1993-07-01",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Networking-focused Quadra 610 with bundled AppleShare 4.0 Server",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-centris-660av",
+    "name": "Macintosh Centris 660AV",
+    "family": "macintosh",
+    "date_released": "1993-07-29",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "LC version of Quadra 660AV",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-quadra-840av",
+    "name": "Macintosh Quadra 840AV",
+    "family": "macintosh",
+    "date_released": "1993-07-29",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Fastest 68k Mac",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-165",
+    "name": "PowerBook 165",
+    "family": "other",
+    "date_released": "1993-08-16",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Streamlined refresh of PowerBook 160",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-color-classic-ii",
+    "name": "Macintosh Color Classic II",
+    "family": "macintosh",
+    "date_released": "1993-10-01",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "An all-in-one LC 550",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-275",
+    "name": "Performa 275",
+    "family": "other",
+    "date_released": "1993-10-01",
+    "first_bundled_os": "KanjiTalk 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded Color Classic II with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc-iii",
+    "name": "Macintosh LC III+",
+    "family": "macintosh",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "An improved LC III",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-410",
+    "name": "Performa 410",
+    "family": "other",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "The Performa 400 with a 12\" monitor.  Bundled software: At Ease 2.0, QuickTime 1.6.1, Apple Backup, ClarisWorks 2.0, America Online 2.0, American Heritage Dictionary, Mario Teaches Typing, Quicken 4.0, Spectre Challenger, Super Munchers, Macintosh PC Exchange",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-430",
+    "name": "Performa 430",
+    "family": "other",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "The Performa 405 with a larger HDD.  Bundled software: At Ease 1.1, QuickTime 1.5, Apple Backup, ClarisWorks 1.02, America Online 2.0, American Heritage Dictionary, Scrabble, Spectre Challenger, Macintosh PC Exchange",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-460-466",
+    "name": "Performa 460 / 466",
+    "family": "other",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC III+ with bundled software (QuickTime 1.6.1, At Ease 2.0, Apple Backup, ClarisWorks 2.0, America Online 2.01, Spectre Challenger, American Heritage Dictionary, Mario Teaches Typing, Quicken 4.0, Super Munchers, Macintosh PC Exchange)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-467",
+    "name": "Performa 467",
+    "family": "other",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Performa 460 with \"business software\" bundle.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-475-476",
+    "name": "Performa 475 / 476",
+    "family": "other",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC 475 with bundled software (At Ease 2.0, QuickTime 1.6.1, Sound Manager, American Heritage Dictionary, America Online 2.01, ClarisWorks 2.0, Mario Teaches Typing, Quicken 4.0, Spectre Challenger, Super Munchers, After Dark, and Apple CD-ROM, Grolier's Multimedia Encyclopedia, Apple Multimedia Starter CD, Software Dispatch CD)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-550",
+    "name": "Performa 550",
+    "family": "other",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC 520 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc-475",
+    "name": "Macintosh LC 475",
+    "family": "macintosh",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Quadra 605 with a cheaper socketed 68LC040 CPU",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-quadra-605",
+    "name": "Macintosh Quadra 605",
+    "family": "macintosh",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "A beefier LC 475 (no 68040 chip).",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-quadra-610-pc",
+    "name": "Macintosh Quadra 610 (PC)",
+    "family": "macintosh",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-quadra-650",
+    "name": "Macintosh Quadra 650",
+    "family": "macintosh",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-quadra-660av",
+    "name": "Macintosh Quadra 660AV",
+    "family": "macintosh",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-duo-250",
+    "name": "PowerBook Duo 250",
+    "family": "other",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Duo 230 with an improved screen",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-duo-270c",
+    "name": "PowerBook Duo 270c",
+    "family": "other",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "First color Duo",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-tv",
+    "name": "Macintosh TV",
+    "family": "macintosh",
+    "date_released": "1993-10-25",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A black LC 520 (with TV tuner)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-560",
+    "name": "Performa 560",
+    "family": "other",
+    "date_released": "1994-01-01",
+    "first_bundled_os": "System 7.1P5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Performa 550 with a \"business software\" bundle",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-575-577-578",
+    "name": "Performa 575 / 577 / 578",
+    "family": "other",
+    "date_released": "1994-02-01",
+    "first_bundled_os": "System 7.1P6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "A re-branded LC 575 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc-550",
+    "name": "Macintosh LC 550",
+    "family": "macintosh",
+    "date_released": "1994-02-02",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "An improved LC 520",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc-575",
+    "name": "Macintosh LC 575",
+    "family": "macintosh",
+    "date_released": "1994-02-02",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-6100-piltdown-man",
+    "name": "Power Macintosh 6100 \"Piltdown Man\"",
+    "family": "macintosh",
+    "date_released": "1994-03-14",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-7100-carl-sagan",
+    "name": "Power Macintosh 7100 \"Carl Sagan\"",
+    "family": "macintosh",
+    "date_released": "1994-03-14",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-8100-cold-fusion",
+    "name": "Power Macintosh 8100 \"Cold Fusion\"",
+    "family": "macintosh",
+    "date_released": "1994-03-14",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-workgroup-server-6150",
+    "name": "WorkGroup Server 6150",
+    "family": "other",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of Power Macintosh 6100",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-workgroup-server-8150",
+    "name": "WorkGroup Server 8150",
+    "family": "other",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of Power Macintosh 8100",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-workgroup-server-9150",
+    "name": "WorkGroup Server 9150",
+    "family": "other",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-5xx",
+    "name": "PowerBook 5xx",
+    "family": "other",
+    "date_released": "1994-05-16",
+    "first_bundled_os": "System 7.1.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Trackpad and dual bays",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-duo-280-280c",
+    "name": "PowerBook Duo 280 / 280c",
+    "family": "other",
+    "date_released": "1994-05-16",
+    "first_bundled_os": "System 7.1.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Improved Duo 250 / 270c",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-quadra-630-pc",
+    "name": "Macintosh Quadra 630 (PC)",
+    "family": "macintosh",
+    "date_released": "1994-07-15",
+    "first_bundled_os": "System 7.1.2P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "First IDE-based Macintosh",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc-630-pc",
+    "name": "Macintosh LC 630 (PC)",
+    "family": "macintosh",
+    "date_released": "1994-07-18",
+    "first_bundled_os": "System 7.1.2P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Low Cost version of the Quadra 630",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-63x-cd-pc",
+    "name": "Performa 63x (CD) (PC)",
+    "family": "other",
+    "date_released": "1994-07-18",
+    "first_bundled_os": "System 7.1.2P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "A re-branded LC 630 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-150",
+    "name": "PowerBook 150",
+    "family": "other",
+    "date_released": "1994-07-18",
+    "first_bundled_os": "System 7.1.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Modified Duo 230",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-611xcd",
+    "name": "Performa 611xCD",
+    "family": "other",
+    "date_released": "1994-11-01",
+    "first_bundled_os": "System 7.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6100 with bundled software (At Ease 2.0.3, ClarisWorks 2.1, Quicken 4.0, American Heritage Dictionary, eWorld 1.0, Spin Doctor Challenger, Spectre Challenger, The New Grolier Multimedia Encyclopedia, 3D Atlas 1.1, The Family Doctor 3rd Ed, Around te World in 80 Days: A Story Painting Adventure, Club KidSoft CD)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-macintosh-lc-580",
+    "name": "Macintosh LC 580",
+    "family": "macintosh",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-5200",
+    "name": "Power Macintosh 5200",
+    "family": "macintosh",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-52xxcd",
+    "name": "Performa 52xxCD",
+    "family": "other",
+    "date_released": "1995-05-01",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 5200 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-58xcd",
+    "name": "Performa 58xCD",
+    "family": "other",
+    "date_released": "1995-05-01",
+    "first_bundled_os": "System 7.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "A re-branded LC 580 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-640cd",
+    "name": "Performa 640CD",
+    "family": "other",
+    "date_released": "1995-05-14",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-6200",
+    "name": "Power Macintosh 6200",
+    "family": "macintosh",
+    "date_released": "1995-05-28",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-95xx-tsunami",
+    "name": "Power Macintosh 95xx \"Tsunami\"",
+    "family": "macintosh",
+    "date_released": "1995-06-19",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-62xxcd",
+    "name": "Performa 62xxCD",
+    "family": "other",
+    "date_released": "1995-07-11",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6200 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-61xxcd",
+    "name": "Performa 61xxCD",
+    "family": "other",
+    "date_released": "1995-07-17",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6100 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-7200-catalyst",
+    "name": "Power Macintosh 7200 \"Catalyst\"",
+    "family": "macintosh",
+    "date_released": "1995-08-07",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-7500-tnt",
+    "name": "Power Macintosh 7500 \"TNT\"",
+    "family": "macintosh",
+    "date_released": "1995-08-07",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-8500-nitro",
+    "name": "Power Macintosh 8500 \"Nitro\"",
+    "family": "macintosh",
+    "date_released": "1995-08-07",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-5300",
+    "name": "Power Macintosh 5300",
+    "family": "macintosh",
+    "date_released": "1995-08-28",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-190",
+    "name": "PowerBook 190",
+    "family": "other",
+    "date_released": "1995-08-28",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-5300",
+    "name": "PowerBook 5300",
+    "family": "other",
+    "date_released": "1995-08-28",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "First PPC PowerBook",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-duo-2300",
+    "name": "PowerBook Duo 2300",
+    "family": "other",
+    "date_released": "1995-08-28",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Last Duo",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-63xx",
+    "name": "Performa 63xx",
+    "family": "other",
+    "date_released": "1996-01-27",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6300 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-network-server-500",
+    "name": "Network Server 500",
+    "family": "other",
+    "date_released": "1996-02-15",
+    "first_bundled_os": "AIX 4.1.4",
+    "best_supported_os": "AIX 4.1.5",
+    "last_supported_os": "AIX 4.1.5",
+    "notes": "IBM Server; isn't a Mac, but runs AppleShare services for Mac clients, sold by Apple.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-network-server-700",
+    "name": "Network Server 700",
+    "family": "other",
+    "date_released": "1996-02-15",
+    "first_bundled_os": "AIX 4.1.4",
+    "best_supported_os": "AIX 4.1.5",
+    "last_supported_os": "AIX 4.1.5",
+    "notes": "IBM Server; isn't a Mac, but runs AppleShare services for Mac clients, sold by Apple.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-workgroup-server-7550",
+    "name": "WorkGroup Server 7550",
+    "family": "other",
+    "date_released": "1996-02-26",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of Power Macintosh 7500",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-workgroup-server-8550",
+    "name": "WorkGroup Server 8550",
+    "family": "other",
+    "date_released": "1996-02-26",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of Power Macintosh 8500",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-52xx",
+    "name": "Power Macintosh 52xx",
+    "family": "macintosh",
+    "date_released": "1996-03-10",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-54xx-alchemy",
+    "name": "Power Macintosh 54xx \"Alchemy\"",
+    "family": "macintosh",
+    "date_released": "1996-04-13",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-52xx",
+    "name": "Performa 52xx",
+    "family": "other",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 5200 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-54xx",
+    "name": "Performa 54xx",
+    "family": "other",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 5400 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-7600-tnt",
+    "name": "Power Macintosh 7600 \"TNT\"",
+    "family": "macintosh",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-8200-catalyst",
+    "name": "Power Macintosh 8200 \"Catalyst\"",
+    "family": "macintosh",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-9500-tsunami",
+    "name": "Power Macintosh 9500 \"Tsunami\"",
+    "family": "macintosh",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-62xx",
+    "name": "Performa 62xx",
+    "family": "other",
+    "date_released": "1996-06-19",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6200 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-63xx",
+    "name": "Power Macintosh 63xx",
+    "family": "macintosh",
+    "date_released": "1996-06-27",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-performa-64xx",
+    "name": "Performa 64xx",
+    "family": "other",
+    "date_released": "1996-08-07",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6400 with bundled software.",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-6400",
+    "name": "Power Macintosh 6400",
+    "family": "macintosh",
+    "date_released": "1996-10-23",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-4400-tanzania",
+    "name": "Power Macintosh 4400 \"Tanzania\"",
+    "family": "macintosh",
+    "date_released": "1996-11-15",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-1400",
+    "name": "PowerBook 1400",
+    "family": "other",
+    "date_released": "1996-11-20",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-g3-gossamer",
+    "name": "Power Macintosh G3 \"Gossamer\"",
+    "family": "macintosh",
+    "date_released": "1997-11-10",
+    "first_bundled_os": "Mac OS 8.0",
+    "best_supported_os": "Mac OS 9.2.2",
+    "last_supported_os": "Mac OS X 10.2.8",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-g3-kanga",
+    "name": "PowerBook G3 \"Kanga\"",
+    "family": "other",
+    "date_released": "1997-11-10",
+    "first_bundled_os": "Mac OS 8.0",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-server-g3-gossamer",
+    "name": "Mac Server G3 \"Gossamer\"",
+    "family": "macintosh",
+    "date_released": "1998-03-02",
+    "first_bundled_os": "Mac OS 8.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.2.8",
+    "notes": "Server version of the Power Macintosh G3 \"Gossamer\"",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-imac-g3-rev-a-b",
+    "name": "iMac G3 (Rev A / B)",
+    "family": "macintosh",
+    "date_released": "1998-05-06",
+    "first_bundled_os": "Mac OS 8.1, 8.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.3.9",
+    "notes": "First iMac",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-g3-wallstreet",
+    "name": "PowerBook G3 \"Wallstreet\"",
+    "family": "other",
+    "date_released": "1998-05-06",
+    "first_bundled_os": "Mac OS 8.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.2.8",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-g3-pdq",
+    "name": "PowerBook G3 \"PDQ\"",
+    "family": "other",
+    "date_released": "1998-09-01",
+    "first_bundled_os": "Mac OS 8.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.2.8",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-imac-g3-fruit",
+    "name": "iMac G3 (Fruit)",
+    "family": "macintosh",
+    "date_released": "1999-01-05",
+    "first_bundled_os": "Mac OS 8.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.3.9",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-server-g3-blue-white",
+    "name": "Mac Server G3 (Blue & White)",
+    "family": "macintosh",
+    "date_released": "1999-01-05",
+    "first_bundled_os": "Mac OS 8.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "Server version of the Power Macintosh G3 (Blue & White)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-powerbook-g3-lombard",
+    "name": "PowerBook G3 \"Lombard\"",
+    "family": "other",
+    "date_released": "1999-05-10",
+    "first_bundled_os": "Mac OS 8.6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.3.9",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-g3-blue-white",
+    "name": "Power Macintosh G3 (Blue & White)",
+    "family": "macintosh",
+    "date_released": "1999-06-01",
+    "first_bundled_os": "Mac OS 8.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-ibook-g3",
+    "name": "iBook G3",
+    "family": "other",
+    "date_released": "1999-07-21",
+    "first_bundled_os": "Mac OS 8.6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.3.9",
+    "notes": "First iBook",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-power-macintosh-g4-pci",
+    "name": "Power Macintosh G4 (PCI)",
+    "family": "macintosh",
+    "date_released": "1999-08-31",
+    "first_bundled_os": "Mac OS 8.6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-imac-g3-slot-loading",
+    "name": "iMac G3 (Slot Loading)",
+    "family": "macintosh",
+    "date_released": "1999-10-05",
+    "first_bundled_os": "Mac OS 8.6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "comp-mac-server-g4-agp",
+    "name": "Mac Server G4 (AGP)",
+    "family": "macintosh",
+    "date_released": "1999-12-02",
+    "first_bundled_os": "Mac OS 8.6 / OS X Server 1.0",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "Server version of the Power Macintosh G4 (AGP)",
+    "emulator_compatibility": {},
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  }
+]

@@ -7,14 +7,14 @@
  * the app, waits for it to finish, then exits. The parent (ls_interpose)
  * has already returned to Finder, so Finder doesn't wait.
  *
- * Backend selection (via CLASSATTA_BACKEND env var):
+ * Backend selection (via CLASSIC_BACKEND env var):
  *   "classetta"   — Python macrt (68K + PPC emulation)
  *   "systemless"  — Rust HLE (native PPC slice on PPC hosts)
- *   "host"        — connect to CLASSATTA_BACKEND_HOST:PORT (remote emulator)
+ *   "host"        — connect to CLASSIC_BACKEND_HOST:PORT (remote emulator)
  *   "sheepshaver" — launch via SheepShaver (copy app to shared folder, open SS)
  *   auto          — prefer systemless if available, else classetta, else sheepshaver
  *
- * Desktopless mode (via CLASSATTA_DESKTOPLESS=1):
+ * Desktopless mode (via CLASSIC_DESKTOPLESS=1):
  *   Runs the emulator without a GUI window.
  *
  * Built with stock Leopard/Xcode tools (gcc, no C++ required).
@@ -32,8 +32,8 @@
 #include <netdb.h>
 #include <stdint.h>
 
-#define CLASSATTA_PYTHON   "/opt/homebrew/opt/python@3.14/bin/python3.14"
-#define CLASSATTA_MODULE   "macrt"
+#define CLASSIC_PYTHON   "/opt/homebrew/opt/python@3.14/bin/python3.14"
+#define CLASSIC_MODULE   "macrt"
 #define SYSTEMLESS_BIN     "/opt/homebrew/bin/systemless"
 #define SHEEPSHAVER_APP    "/Applications/Emulation/Apple/Macintosh/SheepShaver/SheepShaver.app"
 #define SHEEPSHAVER_SHARED "/Users/Shared"
@@ -53,9 +53,9 @@ static int run_classetta(const char *app_path, int desktopless) {
     /* Build argv: python3.14 -m macrt [--headless] --single <app> */
     const char *argv[8];
     int argc = 0;
-    argv[argc++] = CLASSATTA_PYTHON;
+    argv[argc++] = CLASSIC_PYTHON;
     argv[argc++] = "-m";
-    argv[argc++] = CLASSATTA_MODULE;
+    argv[argc++] = CLASSIC_MODULE;
     if (desktopless) {
         argv[argc++] = "--headless";
     }
@@ -64,7 +64,7 @@ static int run_classetta(const char *app_path, int desktopless) {
     argv[argc] = NULL;
 
     pid_t pid;
-    int status = posix_spawn(&pid, CLASSATTA_PYTHON, NULL, NULL,
+    int status = posix_spawn(&pid, CLASSIC_PYTHON, NULL, NULL,
                              (char * const *)argv, NULL);
     if (status != 0) {
         fprintf(stderr, "classic_launcher: posix_spawn classetta failed: %d\n", status);
@@ -169,9 +169,9 @@ static int run_sheepshaver(const char *app_path, int desktopless) {
 static int run_host(const char *app_path, int desktopless) {
     (void)desktopless;  /* host backend is inherently desktopless (TCP) */
 
-    const char *host = getenv("CLASSATTA_BACKEND_HOST");
-    const char *port_str = getenv("CLASSATTA_BACKEND_PORT");
-    const char *token = getenv("CLASSATTA_BACKEND_TOKEN");
+    const char *host = getenv("CLASSIC_BACKEND_HOST");
+    const char *port_str = getenv("CLASSIC_BACKEND_PORT");
+    const char *token = getenv("CLASSIC_BACKEND_TOKEN");
     if (!host) host = DEFAULT_HOST;
     if (!port_str) port_str = "19842";
     int port = atoi(port_str);
@@ -319,18 +319,18 @@ int main(int argc, char *argv[])
 
     /* Detect desktopless mode */
     int desktopless = 0;
-    const char *dl = getenv("CLASSATTA_DESKTOPLESS");
+    const char *dl = getenv("CLASSIC_DESKTOPLESS");
     if (dl && (strcmp(dl, "1") == 0 || strcmp(dl, "true") == 0 ||
                strcmp(dl, "yes") == 0 || strcmp(dl, "on") == 0)) {
         desktopless = 1;
     }
 
     /* Probe backend availability */
-    backends[0].available = backend_available(CLASSATTA_PYTHON);
+    backends[0].available = backend_available(CLASSIC_PYTHON);
     backends[1].available = backend_available(SYSTEMLESS_BIN);
     backends[2].available = backend_available(SHEEPSHAVER_APP);
 
-    const char *backend_name = getenv("CLASSATTA_BACKEND");
+    const char *backend_name = getenv("CLASSIC_BACKEND");
     backend_t *chosen = NULL;
 
     if (backend_name) {

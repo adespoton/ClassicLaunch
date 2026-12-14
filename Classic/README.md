@@ -40,7 +40,7 @@ classic_launcher ── TCP → classic_launcher_host (on modern macOS host)
 ```
 
 On Leopard PPC, neither Classetta (Python 3.14+PyQt6) nor Systemless (Rust)
-can run natively. Instead, `classic_launcher` with `CLASSATTA_BACKEND=host`
+can run natively. Instead, `classic_launcher` with `CLASSIC_BACKEND=host`
 connects to a host listener running `classic_launcher_host.py`, transfers the
 app file over TCP, and the host launches it via Systemless or Classetta.
 
@@ -60,9 +60,9 @@ Classetta.
 
 Set on Leopard:
 ```bash
-export CLASSATTA_BACKEND=host
-export CLASSATTA_BACKEND_HOST=<your-host-ip>
-export CLASSATTA_BACKEND_PORT=19842
+export CLASSIC_BACKEND=host
+export CLASSIC_BACKEND_HOST=<your-host-ip>
+export CLASSIC_BACKEND_PORT=19842
 ```
 
 ### Modern macOS (Golden Gate / Tahoe / Sonoma / Ventura) — Local + Network
@@ -73,10 +73,10 @@ Leopard guests.
 
 ### Backend selection (universal)
 
-Set `CLASSATTA_BACKEND` environment variable (works on all platforms):
+Set `CLASSIC_BACKEND` environment variable (works on all platforms):
 - `classetta` — Python macrt local backend
 - `systemless` — Rust systemless local backend (native PPC on PPC hosts)
-- `host` — connect to `CLASSATTA_BACKEND_HOST:CLASSATTA_BACKEND_PORT`
+- `host` — connect to `CLASSIC_BACKEND_HOST:CLASSIC_BACKEND_PORT`
 - `auto` (default) — prefers Systemless if available, else Classetta
 
 ## Components
@@ -94,17 +94,17 @@ Set `CLASSATTA_BACKEND` environment variable (works on all platforms):
 
 ## Backend selection
 
-Set `CLASSATTA_BACKEND` environment variable:
+Set `CLASSIC_BACKEND` environment variable:
 
 - `classetta` — Python macrt (works on any macOS, 68K + PPC)
 - `systemless` — Rust systemless (native PPC on PPC hosts, faster)
-- `host` — connect to `CLASSATTA_BACKEND_HOST:CLASSATTA_BACKEND_PORT`
+- `host` — connect to `CLASSIC_BACKEND_HOST:CLASSIC_BACKEND_PORT`
 - `auto` (default) — prefers Systemless if available, else Classetta
 
 For network backend (Leopard → host):
-- `CLASSATTA_BACKEND=host`
-- `CLASSATTA_BACKEND_HOST=<host-ip>` (default: 127.0.0.1)
-- `CLASSATTA_BACKEND_PORT=19842` (default: 19842)
+- `CLASSIC_BACKEND=host`
+- `CLASSIC_BACKEND_HOST=<host-ip>` (default: 127.0.0.1)
+- `CLASSIC_BACKEND_PORT=19842` (default: 19842)
 
 ## Build
 
@@ -147,9 +147,9 @@ DYLD_FORCE_FLAT_NAMESPACE=1 DYLD_INSERT_LIBRARIES="$HOME/lib/ls_interpose.dylib"
 
 On Leopard, set the network backend environment variables:
 ```bash
-export CLASSATTA_BACKEND=host
-export CLASSATTA_BACKEND_HOST=<host-ip>
-export CLASSATTA_BACKEND_PORT=19842
+export CLASSIC_BACKEND=host
+export CLASSIC_BACKEND_HOST=<host-ip>
+export CLASSIC_BACKEND_PORT=19842
 ```
 
 ## Activate Finder integration (host)
@@ -176,11 +176,11 @@ To manually test a Classic app launch:
 
 ```bash
 # Local backend
-CLASSATTA_BACKEND=classetta ./classic_launcher /path/to/ClassicApp.bin
-CLASSATTA_BACKEND=systemless ./classic_launcher /path/to/ClassicApp.bin
+CLASSIC_BACKEND=classetta ./classic_launcher /path/to/ClassicApp.bin
+CLASSIC_BACKEND=systemless ./classic_launcher /path/to/ClassicApp.bin
 
 # Network backend (Leopard → host)
-CLASSATTA_BACKEND=host CLASSATTA_BACKEND_HOST=<host-ip> ./classic_launcher /path/to/ClassicApp.bin
+CLASSIC_BACKEND=host CLASSIC_BACKEND_HOST=<host-ip> ./classic_launcher /path/to/ClassicApp.bin
 ```
 
 ## How the (/) overlay is suppressed

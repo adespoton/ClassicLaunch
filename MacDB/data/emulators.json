@@ -1,0 +1,519 @@
+[
+  {
+    "id": "emu-lisaem",
+    "name": "LisaEm",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-mini-vmac",
+    "name": "Mini vMac",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-pce-macplus",
+    "name": "PCE/macplus",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-clock-signal",
+    "name": "Clock Signal",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-mame",
+    "name": "MAME",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-snow",
+    "name": "Snow",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-shoebill",
+    "name": "ShoeBill",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-basilisk-ii",
+    "name": "Basilisk II",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-fusion-pc-via-dosbox",
+    "name": "Fusion PC (Via DOSBox)",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-softmac-xp-via-wine",
+    "name": "SoftMac XP (via WINE)",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-m68k",
+    "name": "QEMU-M68k",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-previous",
+    "name": "Previous",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-sheepshaver",
+    "name": "SheepShaver",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-dingusppc",
+    "name": "DingusPPC",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-pearpc",
+    "name": "PearPC",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-ppc",
+    "name": "QEMU-PPC",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-m68k-utm",
+    "name": "QEMU-m68k / UTM",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-ppc-utm",
+    "name": "QEMU-PPC / UTM",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-qemu-x86-utm",
+    "name": "Qemu x86 / UTM",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-virtualpc-7-ppc",
+    "name": "VirtualPC 7 (PPC)",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-pcem",
+    "name": "PCem",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-86box",
+    "name": "86Box",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-virtualbox",
+    "name": "VirtualBox",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-vmware-fusion",
+    "name": "VMWare Fusion",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-vmware-player",
+    "name": "VMWare Player",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-parallels-desktop",
+    "name": "Parallels Desktop",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-utm-apple-virtualization-framework",
+    "name": "UTM / Apple Virtualization.framework",
+    "category": "emulator",
+    "license": null,
+    "platforms": [],
+    "apple_systems_emulated": [],
+    "notes": null,
+    "sources": [
+      "mac_emulation_matrix"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-ample",
+    "name": "AMPLE",
+    "category": "emulator",
+    "description": "Apple Emulator Frontend for MAME \u2014 a user-friendly front-end for using MAME as an Apple II emulator. Includes a custom MAME build focused on Apple II/Macintosh emulation.",
+    "license": null,
+    "platforms": [
+      "macOS (10.14+)",
+      "Windows",
+      "Linux"
+    ],
+    "apple_systems_emulated": [
+      "Apple II",
+      "Macintosh"
+    ],
+    "url": "https://github.com/ksherlock/ample",
+    "author": "ksherlock",
+    "stars": 129,
+    "forks": 8,
+    "commits": 539,
+    "notes": "Requires Mac OS X 10.14+. Custom MAME build includes Uthernet II support for Apple II. Variants: Ample (macOS), AmpleWin (Windows), AmpleLinux (Linux).",
+    "sources": [
+      "github-ksherlock-ample"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-macvmac-mini-vmac",
+    "name": "Macs OS Mini vMac",
+    "category": "emulator",
+    "description": "Mini vMac-based emulator bundles for Apple system software from /Volumes/Macs OS.",
+    "license": null,
+    "platforms": [
+      "macOS"
+    ],
+    "apple_systems_emulated": [
+      "Twiggy Mac"
+    ],
+    "bundle_id": "bundle-twiggy-mac-1983",
+    "notes": "Emulator app bundles from /Volumes/Macs OS. Executable: minivmac.",
+    "sources": [
+      "macs-os-volume"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-macvmac-qemu-ppc-launch-wrapper",
+    "name": "Macs OS QEMU-PPC (launch wrapper)",
+    "category": "emulator",
+    "description": "QEMU-PPC (launch wrapper)-based emulator bundles for Apple system software from /Volumes/Macs OS.",
+    "license": null,
+    "platforms": [
+      "macOS"
+    ],
+    "apple_systems_emulated": [
+      "A:UX 0.7"
+    ],
+    "bundle_id": "bundle-a-ux-0-7-1987",
+    "notes": "Emulator app bundles from /Volumes/Macs OS. Executable: launch.",
+    "sources": [
+      "macs-os-volume"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-macvmac-unknown",
+    "name": "Macs OS Unknown",
+    "category": "emulator",
+    "description": "Unknown-based emulator bundles for Apple system software from /Volumes/Macs OS.",
+    "license": null,
+    "platforms": [
+      "macOS"
+    ],
+    "apple_systems_emulated": [
+      "Macintosh System 7.0.0 \u2022"
+    ],
+    "bundle_id": "bundle-macintosh-system-7-0-0-1991",
+    "notes": "Emulator app bundles from /Volumes/Macs OS. Executable: launchb2.",
+    "sources": [
+      "macs-os-volume"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-macvmac-qemu-ppc",
+    "name": "Macs OS QEMU-PPC",
+    "category": "emulator",
+    "description": "QEMU-PPC-based emulator bundles for Apple system software from /Volumes/Macs OS.",
+    "license": null,
+    "platforms": [
+      "macOS"
+    ],
+    "apple_systems_emulated": [
+      "Mac OS X Server 1.2v3"
+    ],
+    "bundle_id": "bundle-mac-os-x-server-1-2v3-1999",
+    "notes": "Emulator app bundles from /Volumes/Macs OS. Executable: launch.",
+    "sources": [
+      "macs-os-volume"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-macvmac-basilisk-ii",
+    "name": "Macs OS Basilisk II",
+    "category": "emulator",
+    "description": "Basilisk II-based emulator bundles for Apple system software from /Volumes/Macs OS.",
+    "license": null,
+    "platforms": [
+      "macOS"
+    ],
+    "apple_systems_emulated": [
+      "Macintosh System 7.0.0 \u2022"
+    ],
+    "bundle_id": "bundle-macintosh-system-7-0-0-1991",
+    "notes": "Emulator app bundles from /Volumes/Macs OS. Executable: launchb2.",
+    "sources": [
+      "macs-os-volume"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-macvmac-sheepshaver",
+    "name": "Macs OS SheepShaver",
+    "category": "emulator",
+    "description": "SheepShaver-based emulator bundles for Apple system software from /Volumes/Macs OS.",
+    "license": null,
+    "platforms": [
+      "macOS"
+    ],
+    "apple_systems_emulated": [
+      "Mac OS 7.5.2"
+    ],
+    "bundle_id": "bundle-mac-os-7-5-2-1995",
+    "notes": "Emulator app bundles from /Volumes/Macs OS. Executable: launchss.",
+    "sources": [
+      "macs-os-volume"
+    ],
+    "conflicts": []
+  },
+  {
+    "id": "emu-ample",
+    "name": "AMPLE",
+    "category": "emulator",
+    "description": "Apple Emulator Frontend for MAME \u2014 a user-friendly front-end for using MAME as an Apple II emulator. Includes a custom MAME build focused on Apple II/Macintosh emulation.",
+    "license": null,
+    "platforms": [
+      "macOS (10.14+)",
+      "Windows",
+      "Linux"
+    ],
+    "apple_systems_emulated": [
+      "Apple II",
+      "Macintosh"
+    ],
+    "url": "https://github.com/ksherlock/ample",
+    "author": "ksherlock",
+    "stars": 129,
+    "forks": 8,
+    "commits": 539,
+    "notes": "Requires Mac OS X 10.14+. Custom MAME build includes Uthernet II support for Apple II. Variants: Ample (macOS), AmpleWin (Windows), AmpleLinux (Linux).",
+    "sources": [
+      "github-ksherlock-ample"
+    ],
+    "conflicts": []
+  }
+]

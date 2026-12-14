@@ -1,0 +1,1208 @@
+[
+  {
+    "computer": "Macintosh (128k)",
+    "date_released": "1984-01-24",
+    "first_bundled_os": "System 0.85",
+    "best_supported_os": "System 2.0",
+    "last_supported_os": "System 3.2",
+    "notes": "The 128k was bundled with System 0.97, but the Tour floppy bundled with it had 0.85.  System 3.2 was the last official update.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh 512k",
+    "date_released": "1984-09-10",
+    "first_bundled_os": "System 1.1",
+    "best_supported_os": "System 3.2/3.3",
+    "last_supported_os": "System 4.1",
+    "notes": "A 128K upgraded to 512K of RAM and an improved ROM",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh XL",
+    "date_released": "1985-01-01",
+    "first_bundled_os": "System 1.1",
+    "best_supported_os": "System 6.0.3",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "The XL was really a Lisa 2 bundled with MacWorks XL, and needed an upgrade to MacWorks Plus II PRO (along with hardware upgrades) to boot into later OS versions.  Since it was a Lisa 2, it could also boot into Lisa Office System and Lisa Workshop as well as the Mac OS.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Plus",
+    "date_released": "1986-01-16",
+    "first_bundled_os": "System 3.0",
+    "best_supported_os": "System 6.0.8/7.1U3",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh 512ke",
+    "date_released": "1986-04-14",
+    "first_bundled_os": "System 3.0",
+    "best_supported_os": "System 6.0.8",
+    "last_supported_os": "System 6.0.8",
+    "notes": "A 512k with a DD drive upgrade and a Macintosh Plus ROM",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh II",
+    "date_released": "1987-04-02",
+    "first_bundled_os": "System 4.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh SE",
+    "date_released": "1987-03-02",
+    "first_bundled_os": "System 4.0",
+    "best_supported_os": "System 6.0.8",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh IIx",
+    "date_released": "1988-09-18",
+    "first_bundled_os": "System 6.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "\"Expanded\" Macintosh II",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh SE/30",
+    "date_released": "1989-01-19",
+    "first_bundled_os": "System 6.0.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Macintosh IIx with PDS instead of NuBus in a compact case",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh IIcx",
+    "date_released": "1989-03-07",
+    "first_bundled_os": "System 6.0.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "\"Compact\" IIx",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh SE FDHD",
+    "date_released": "1989-08-01",
+    "first_bundled_os": "System 4.0",
+    "best_supported_os": "System 6.0.8",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Mac SE with a 1.44MB floppy drive",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh IIci",
+    "date_released": "1989-09-20",
+    "first_bundled_os": "System 6.0.4",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "\"Improved\" IIcx",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Portable",
+    "date_released": "1989-09-20",
+    "first_bundled_os": "System 6.0.4",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "First \"portable\" Mac with integrated screen, drives, keyboard and track ball",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh IIfx",
+    "date_released": "1990-03-09",
+    "first_bundled_os": "System 6.0.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Classic",
+    "date_released": "1990-10-15",
+    "first_bundled_os": "System 6.0.7",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Re-packaged Macintosh SE.  Came with System 6.0.3 in ROM (could boot by holding down CMD, OPT,  X and O keys)",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh IIsi",
+    "date_released": "1990-10-15",
+    "first_bundled_os": "System 6.0.7",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "\"Stripped Down\" IIci",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC",
+    "date_released": "1990-10-15",
+    "first_bundled_os": "System 6.0.7",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "First of the \"Low Cost\" series.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Portable (Backlit)",
+    "date_released": "1991-02-11",
+    "first_bundled_os": "System 6.0.8",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Portable with improved hardware (including a backlit display).",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Classic II",
+    "date_released": "1991-10-21",
+    "first_bundled_os": "System 6.0.8L",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Compact version of the LC",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 100",
+    "date_released": "1991-10-21",
+    "first_bundled_os": "System 6.0.8L",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 140 / 170",
+    "date_released": "1991-10-21",
+    "first_bundled_os": "System 7.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC II",
+    "date_released": "1992-03-23",
+    "first_bundled_os": "System 6.0.8",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Quadra 950",
+    "date_released": "1992-05-18",
+    "first_bundled_os": "System 7.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 145",
+    "date_released": "1992-08-03",
+    "first_bundled_os": "System 7.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 200",
+    "date_released": "1992-09-14",
+    "first_bundled_os": "System 7.0.1P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded Classic II with bundled software (Apple Backup, At Ease 1.0, ClarisWorks v1.02, Quicken v3.0, Reader Rabbit v3.0, Microsoft Flight Simulator 4.0)",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 400",
+    "date_released": "1992-09-14",
+    "first_bundled_os": "System 7.0.1P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC II with bundled software (At Ease 1.0, Apple Backup, ClarisWorks 1.02, Quicken v3.0, Reader Rabbit v3.0, Where in the World is Carmen Sandiego? Deluxe Edition, Microsoft Flight Simulator 4.0)",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh IIvi / IIvx",
+    "date_released": "1992-10-19",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 600 (CD)",
+    "date_released": "1992-10-19",
+    "first_bundled_os": "System 7.1P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded IIvx with bundled software (At Ease 1.1, QuickTime 1.5, Apple CD-ROM, Sound Manager, ClarisWorks v1.03, Quicken v3.0, Reader Rabbit v3.0, Where in the World is Carmen Sandiego? Deluxe Edition, Microsoft Flight Simulator 4.0, CD titles: Living Books - Just Grandma and Me, The Software Toolworks Encyclopedia, The Software Toolworks World Atlas, From Alice to Ocean)",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 160 / 180",
+    "date_released": "1992-10-19",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook Duo 210 / 230",
+    "date_released": "1992-10-19",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Quadra 800",
+    "date_released": "1993-02-09",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Centris 610",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "LC version of Quadra 610",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Centris 650",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "LC version of Quadra 650",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Color Classic",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "An all-in-one LC II",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC III",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 165c",
+    "date_released": "1993-02-10",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "First color PowerBook, color version of the PowerBook 160",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 80",
+    "date_released": "1993-03-22",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Networking-focused Quadra 800 with bundled AppleShare 4.0 Server",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 95",
+    "date_released": "1993-03-22",
+    "first_bundled_os": "A/UX 3.0.1",
+    "best_supported_os": "",
+    "last_supported_os": "A/UX 3.1.1",
+    "notes": "Can be \"pre-tuned\" with either the File or DB version of A/UX.  Also runs System 7.1-8.1 just fine.  Souped up Quadra 900.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 250",
+    "date_released": "1993-04-01",
+    "first_bundled_os": "System 7.1P2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded Color Classic with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 405",
+    "date_released": "1993-04-12",
+    "first_bundled_os": "System 7.1P2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A stripped down version of the Performa 400 with a 12\" monitor.  Bundled software: At Ease 1.0, QuickTime 1.5, Apple Backup, ClarisWorks 1.04, Quicken 3.0 Reader Rabbit 3.0, Where in the World is Carmen San Diego Deluxe Edition, American Heritage Dictionary, Scrabble Deluxe, Spectre Challenger",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 450",
+    "date_released": "1993-04-12",
+    "first_bundled_os": "System 7.1P2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC III with bundled software (QuickTime 1.5, At Ease 1.1, Apple Backup, WordPerfect Works 1.2, Quicken 3.0, America Online 2.0, Spectre Challenger, Scrabble, American Heritage Dictionary, Macintosh PC Exchange",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 145b",
+    "date_released": "1993-06-07",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.5.5",
+    "notes": "Streamlined refresh of PowerBook 145",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 180c",
+    "date_released": "1993-06-07",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Color version of the PowerBook 180",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC 520",
+    "date_released": "1993-06-28",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 520",
+    "date_released": "1993-06-28",
+    "first_bundled_os": "KanjiTalk 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC 520 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 60",
+    "date_released": "1993-07-01",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Networking-focused Quadra 610 with bundled AppleShare 4.0 Server",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Centris 660AV",
+    "date_released": "1993-07-29",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "LC version of Quadra 660AV",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Quadra 840AV",
+    "date_released": "1993-07-29",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Fastest 68k Mac",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 165",
+    "date_released": "1993-08-16",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Streamlined refresh of PowerBook 160",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Color Classic II",
+    "date_released": "1993-10-01",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "An all-in-one LC 550",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 275",
+    "date_released": "1993-10-01",
+    "first_bundled_os": "KanjiTalk 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded Color Classic II with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC III+",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "An improved LC III",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 410",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "The Performa 400 with a 12\" monitor.  Bundled software: At Ease 2.0, QuickTime 1.6.1, Apple Backup, ClarisWorks 2.0, America Online 2.0, American Heritage Dictionary, Mario Teaches Typing, Quicken 4.0, Spectre Challenger, Super Munchers, Macintosh PC Exchange",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 430",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "The Performa 405 with a larger HDD.  Bundled software: At Ease 1.1, QuickTime 1.5, Apple Backup, ClarisWorks 1.02, America Online 2.0, American Heritage Dictionary, Scrabble, Spectre Challenger, Macintosh PC Exchange",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 460 / 466",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC III+ with bundled software (QuickTime 1.6.1, At Ease 2.0, Apple Backup, ClarisWorks 2.0, America Online 2.01, Spectre Challenger, American Heritage Dictionary, Mario Teaches Typing, Quicken 4.0, Super Munchers, Macintosh PC Exchange)",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 467",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Performa 460 with \"business software\" bundle.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 475 / 476",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC 475 with bundled software (At Ease 2.0, QuickTime 1.6.1, Sound Manager, American Heritage Dictionary, America Online 2.01, ClarisWorks 2.0, Mario Teaches Typing, Quicken 4.0, Spectre Challenger, Super Munchers, After Dark, and Apple CD-ROM, Grolier's Multimedia Encyclopedia, Apple Multimedia Starter CD, Software Dispatch CD)",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 550",
+    "date_released": "1993-10-18",
+    "first_bundled_os": "System 7.1P3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A re-branded LC 520 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC 475",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Quadra 605 with a cheaper socketed 68LC040 CPU",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Quadra 605",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "A beefier LC 475 (no 68040 chip).",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Quadra 610 (PC)",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Quadra 650",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Quadra 660AV",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook Duo 250",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Duo 230 with an improved screen",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook Duo 270c",
+    "date_released": "1993-10-21",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "First color Duo",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh TV",
+    "date_released": "1993-10-25",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "A black LC 520 (with TV tuner)",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 560",
+    "date_released": "1994-01-01",
+    "first_bundled_os": "System 7.1P5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Performa 550 with a \"business software\" bundle",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 575 / 577 / 578",
+    "date_released": "1994-02-01",
+    "first_bundled_os": "System 7.1P6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "A re-branded LC 575 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC 550",
+    "date_released": "1994-02-02",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "An improved LC 520",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC 575",
+    "date_released": "1994-02-02",
+    "first_bundled_os": "System 7.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 6100 \"Piltdown Man\"",
+    "date_released": "1994-03-14",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 7100 \"Carl Sagan\"",
+    "date_released": "1994-03-14",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 8100 \"Cold Fusion\"",
+    "date_released": "1994-03-14",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 6150",
+    "date_released": "1994-04-25",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of the Power Macintosh 6100",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 8150",
+    "date_released": "1994-04-25",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of the Power Macintosh 8100",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 9150",
+    "date_released": "1994-04-25",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 5xx",
+    "date_released": "1994-05-16",
+    "first_bundled_os": "System 7.1.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Trackpad and dual bays",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook Duo 280 / 280c",
+    "date_released": "1994-05-16",
+    "first_bundled_os": "System 7.1.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Improved Duo 250 / 270c",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh Quadra 630 (PC)",
+    "date_released": "1994-07-15",
+    "first_bundled_os": "System 7.1.2P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "First IDE-based Macintosh",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC 630 (PC)",
+    "date_released": "1994-07-18",
+    "first_bundled_os": "System 7.1.2P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "Low Cost version of the Quadra 630",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 63x (CD) (PC)",
+    "date_released": "1994-07-18",
+    "first_bundled_os": "System 7.1.2P",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "A re-branded LC 630 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 150",
+    "date_released": "1994-07-18",
+    "first_bundled_os": "System 7.1.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 7.6.1",
+    "notes": "Modified Duo 230",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 611xCD",
+    "date_released": "1994-11-01",
+    "first_bundled_os": "System 7.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6100 with bundled software (At Ease 2.0.3, ClarisWorks 2.1, Quicken 4.0, American Heritage Dictionary, eWorld 1.0, Spin Doctor Challenger, Spectre Challenger, The New Grolier Multimedia Encyclopedia, 3D Atlas 1.1, The Family Doctor 3rd Ed, Around te World in 80 Days: A Story Painting Adventure, Club KidSoft CD)",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Macintosh LC 580",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 5200",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 6150",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of Power Macintosh 6100",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 8150",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of Power Macintosh 8100",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 9150",
+    "date_released": "1995-04-03",
+    "first_bundled_os": "System 7.1.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 52xxCD",
+    "date_released": "1995-05-01",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 5200 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 58xCD",
+    "date_released": "1995-05-01",
+    "first_bundled_os": "System 7.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "A re-branded LC 580 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 640CD",
+    "date_released": "1995-05-14",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 6200",
+    "date_released": "1995-05-28",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 95xx \"Tsunami\"",
+    "date_released": "1995-06-19",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 62xxCD",
+    "date_released": "1995-07-11",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6200 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 61xxCD",
+    "date_released": "1995-07-17",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6100 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 7200 \"Catalyst\"",
+    "date_released": "1995-08-07",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 7500 \"TNT\"",
+    "date_released": "1995-08-07",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 8500 \"Nitro\"",
+    "date_released": "1995-08-07",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 5300",
+    "date_released": "1995-08-28",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 190",
+    "date_released": "1995-08-28",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 8.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 5300",
+    "date_released": "1995-08-28",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "First PPC PowerBook",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook Duo 2300",
+    "date_released": "1995-08-28",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Last Duo",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 63xx",
+    "date_released": "1996-01-27",
+    "first_bundled_os": "System 7.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6300 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Network Server 500",
+    "date_released": "1996-02-15",
+    "first_bundled_os": "AIX 4.1.4",
+    "best_supported_os": "AIX 4.1.5",
+    "last_supported_os": "AIX 4.1.5",
+    "notes": "IBM Server; isn't a Mac, but runs AppleShare services for Mac clients, sold by Apple.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Network Server 700",
+    "date_released": "1996-02-15",
+    "first_bundled_os": "AIX 4.1.4",
+    "best_supported_os": "AIX 4.1.5",
+    "last_supported_os": "AIX 4.1.5",
+    "notes": "IBM Server; isn't a Mac, but runs AppleShare services for Mac clients, sold by Apple.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 7550",
+    "date_released": "1996-02-26",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of Power Macintosh 7500",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "WorkGroup Server 8550",
+    "date_released": "1996-02-26",
+    "first_bundled_os": "Mac OS 7.5.2",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "Server version of Power Macintosh 8500",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 52xx",
+    "date_released": "1996-03-10",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 54xx \"Alchemy\"",
+    "date_released": "1996-04-13",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 52xx",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 5200 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 54xx",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 5400 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 7600 \"TNT\"",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 8200 \"Catalyst\"",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 9500 \"Tsunami\"",
+    "date_released": "1996-04-22",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 62xx",
+    "date_released": "1996-06-19",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6200 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 63xx",
+    "date_released": "1996-06-27",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Performa 64xx",
+    "date_released": "1996-08-07",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "A re-branded Power Macintosh 6400 with bundled software.",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 6400",
+    "date_released": "1996-10-23",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh 4400 \"Tanzania\"",
+    "date_released": "1996-11-15",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook 1400",
+    "date_released": "1996-11-20",
+    "first_bundled_os": "Mac OS 7.5.3",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh G3 \"Gossamer\"",
+    "date_released": "1997-11-10",
+    "first_bundled_os": "Mac OS 8.0",
+    "best_supported_os": "Mac OS 9.2.2",
+    "last_supported_os": "Mac OS X 10.2.8",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook G3 \"Kanga\"",
+    "date_released": "1997-11-10",
+    "first_bundled_os": "Mac OS 8.0",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS 9.1",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Mac Server G3 \"Gossamer\"",
+    "date_released": "1998-03-02",
+    "first_bundled_os": "Mac OS 8.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.2.8",
+    "notes": "Server version of the Power Macintosh G3 \"Gossamer\"",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "iMac G3 (Rev A / B)",
+    "date_released": "1998-05-06",
+    "first_bundled_os": "Mac OS 8.1, 8.5",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.3.9",
+    "notes": "First iMac",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook G3 \"Wallstreet\"",
+    "date_released": "1998-05-06",
+    "first_bundled_os": "Mac OS 8.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.2.8",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook G3 \"PDQ\"",
+    "date_released": "1998-09-01",
+    "first_bundled_os": "Mac OS 8.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.2.8",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "iMac G3 (Fruit)",
+    "date_released": "1999-01-05",
+    "first_bundled_os": "Mac OS 8.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.3.9",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Mac Server G3 (Blue & White)",
+    "date_released": "1999-01-05",
+    "first_bundled_os": "Mac OS 8.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "Server version of the Power Macintosh G3 (Blue & White)",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "PowerBook G3 \"Lombard\"",
+    "date_released": "1999-05-10",
+    "first_bundled_os": "Mac OS 8.6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.3.9",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh G3 (Blue & White)",
+    "date_released": "1999-06-01",
+    "first_bundled_os": "Mac OS 8.5.1",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "iBook G3",
+    "date_released": "1999-07-21",
+    "first_bundled_os": "Mac OS 8.6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.3.9",
+    "notes": "First iBook",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Power Macintosh G4 (PCI)",
+    "date_released": "1999-08-31",
+    "first_bundled_os": "Mac OS 8.6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "iMac G3 (Slot Loading)",
+    "date_released": "1999-10-05",
+    "first_bundled_os": "Mac OS 8.6",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "",
+    "source": "mac_emulation_matrix"
+  },
+  {
+    "computer": "Mac Server G4 (AGP)",
+    "date_released": "1999-12-02",
+    "first_bundled_os": "Mac OS 8.6 / OS X Server 1.0",
+    "best_supported_os": "",
+    "last_supported_os": "Mac OS X 10.4.11",
+    "notes": "Server version of the Power Macintosh G4 (AGP)",
+    "source": "mac_emulation_matrix"
+  }
+]

@@ -14,8 +14,8 @@ Protocol (all multi-byte integers big-endian):
     4. Server replies: "OK\0" or "ERR\0"
 
 Security:
-    Set CLASSATTA_HOST_TOKEN environment variable to a shared secret.
-    Clients must send CLASSATTA_BACKEND_TOKEN with the same value.
+    Set CLASSIC_HOST_TOKEN environment variable to a shared secret.
+    Clients must send CLASSIC_BACKEND_TOKEN with the same value.
     If no token is set on the server, all connections are rejected.
 
 Usage: python classic_launcher_host.py [--host HOST] [--port PORT]
@@ -34,8 +34,8 @@ import argparse
 import tempfile
 
 DEFAULT_PORT = 19842
-CLASSATTA_PYTHON = "/opt/homebrew/opt/python@3.14/bin/python3.14"
-CLASSATTA_MODULE = "macrt"
+CLASSIC_PYTHON = "/opt/homebrew/opt/python@3.14/bin/python3.14"
+CLASSIC_MODULE = "macrt"
 SYSTEMLESS_BIN = "/opt/homebrew/bin/systemless"
 
 
@@ -69,7 +69,7 @@ def launch_app(app_path, backend, desktopless=False):
             cmd.append("--headless")
         cmd.append(app_path)
     else:
-        cmd = [CLASSATTA_PYTHON, "-m", CLASSATTA_MODULE]
+        cmd = [CLASSIC_PYTHON, "-m", CLASSIC_MODULE]
         if desktopless:
             cmd.append("--headless")
         cmd.extend(["--single", app_path])
@@ -110,9 +110,9 @@ def main():
         backend = "systemless" if os.access(SYSTEMLESS_BIN, os.X_OK) else "classetta"
 
     # Security: require a shared token
-    server_token = os.environ.get("CLASSATTA_HOST_TOKEN", "")
+    server_token = os.environ.get("CLASSIC_HOST_TOKEN", "")
     if not server_token:
-        print("WARNING: CLASSATTA_HOST_TOKEN not set — rejecting all connections",
+        print("WARNING: CLASSIC_HOST_TOKEN not set — rejecting all connections",
               file=sys.stderr, flush=True)
 
     print("Classic launcher host listening on %s:%d, backend=%s, desktopless=%s" % (

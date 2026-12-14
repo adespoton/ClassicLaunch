@@ -1,0 +1,146 @@
+{
+  "mac_emulation_matrix": {
+    "title": "Mac Emulation Matrix",
+    "description": "Zipped HTML spreadsheet collection covering Apple ROMs, computer/OS emulator compatibility, configuration bundles, original media, and game emulation matrix.",
+    "format": "HTML (exported from spreadsheet), zipped",
+    "location": "sources/mac-emulation-matrix.md",
+    "notes": "Contains Apple ROMs.html (162 ROM entries), By Computer.html, By OS.html, OS by Computer.html (973 rows), Configuration Bundles.html, Apple Original Media.html, Game Matrix.html."
+  },
+  "macroman": {
+    "title": "MacROMan",
+    "author": "joevt (forked from sentient06)",
+    "url": "https://github.com/joevt/MacROMan",
+    "description": "Macintosh ROM file reader \u2014 source code and test ROM image filenames with metadata (date, checksum, models, OS range, memory range).",
+    "license": "See repository",
+    "notes": "Only filename metadata extracted; no ROM binaries copied into MacDB."
+  },
+  "mactracker": {
+    "title": "Mactracker",
+    "location": "/Applications/Mactracker.app",
+    "description": "Apple product database application. Contains CoreHistory.data (XML plist with historical notes), CoreCollection.data, mdcache.data, and 2,992 product images.",
+    "notes": "CoreCollection.data is encrypted/opaque binary; CoreHistory.data XML plist parsed for historical notes. Images not copied."
+  },
+  "everymac": {
+    "title": "EveryMac.com",
+    "url": "https://everymac.com/",
+    "description": "Comprehensive Apple hardware specs site (Mac, iPod, iPhone, iPad, Apple Watch, Apple TV). Established 1996.",
+    "license": "All Rights Reserved \u00a9 Kyle Media LLC \u2014 copying/scraping not permitted; links welcomed.",
+    "notes": "Used as a reference/link source only. No content scraped per site Terms of Use."
+  },
+  "apple_fandom": {
+    "title": "Apple Wiki (Fandom)",
+    "url": "https://apple.fandom.com/wiki/Main_Screen",
+    "description": "Community encyclopedia for Apple \u2014 4,708 articles covering hardware, software, company, and history.",
+    "license": "CC-BY-SA",
+    "notes": "Reference source. Adespoton is listed as an administrator."
+  },
+  "wikipedia-apple-inc": {
+    "title": "Apple Inc.",
+    "author": "Wikipedia contributors",
+    "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "description": "Company overview article covering Apple Inc. history, products, leadership, and finances.",
+    "license": "CC-BY-SA",
+    "notes": "Used as company/entity reference.",
+    "type": "reference"
+  },
+  "github-ksherlock-ample": {
+    "title": "AMPLE",
+    "author": "ksherlock",
+    "url": "https://github.com/ksherlock/ample",
+    "description": "Apple Emulator Frontend for MAME \u2014 GitHub repository with source code, builds for macOS/Windows/Linux.",
+    "license": "See repository",
+    "notes": "539 commits, 129 stars, 8 forks. Topics: apple-ii, mame, mame-frontend, mame-launcher.",
+    "type": "software"
+  },
+  "macs-os-volume": {
+    "title": "Macs OS volume (/Volumes/Macs OS)",
+    "location": "/Volumes/Macs OS",
+    "description": "Collection of 113 emulator application bundles for Apple system software versions, each containing an emulator (Mini vMac or QEMU-PPC), disk images, and ROMs.",
+    "license": "See individual bundles",
+    "notes": "Covers 1983-2018 (System 0.97 through macOS 10.13.6) plus NeXTSTEP, OPENSTEP, A/UX, and Custom folders. Also contains Custom/ folder with Ernest (Basilisk II), GSplus (Apple IIgs), GS Dark Castle, ROM files, blank disk images, and 00SWList.txt emulator compatibility guide.",
+    "type": "emulator-collection"
+  },
+  "emulation-apple-volume": {
+    "title": "Emulation/Apple volume (/Volumes/Emulation/Apple)",
+    "location": "/Volumes/Emulation/Apple",
+    "description": "Massive tertiary collection of Apple software, firmware, documentation, and emulation resources. Contains Apple Developer CDs, ARPLE CDs, Tech Info CDs, complete Mac OS archive, ROM images, parts lists, compatibility charts, drivers, system enablers, startup chimes, and MAME configs.",
+    "license": "See individual items",
+    "notes": "Estimated hundreds of GB. ARPLE CDs alone are ~15GB of .7z files. This is a tertiary/reference collection \u2014 content indexed but not extracted into MacDB. ROM metadata from Mac_ROMs.zip parsed below (checksums only, no binaries copied).",
+    "type": "collection",
+    "remaining_items_cataloged": 31,
+    "remaining_total_files": 28601,
+    "remaining_total_size_gb": 552.54
+  },
+  "mac-roms-zip": {
+    "title": "Mac_ROMs.zip",
+    "location": "/Volumes/Emulation/Apple/BIOSes/Mac_ROMs.zip",
+    "description": "Collection of 329 Apple Macintosh ROM images (68k and PowerPC) with descriptive filenames containing date, checksum, and model information.",
+    "license": "See individual items \u2014 Apple copyrighted ROMs, metadata only",
+    "notes": "209 ROM files. Metadata (date, checksum, model, size) extracted from filenames. No binary ROM images copied into MacDB.",
+    "type": "firmware-collection"
+  },
+  "gestalt-ids-rtf": {
+    "title": "Gestalt IDs.rtf",
+    "location": "/Volumes/Emulation/Apple/BIOSes/Gestalt IDs.rtf",
+    "description": "List of Macintosh gestaltMachineType response values mapping gestalt constants to numeric IDs and model names.",
+    "license": "See individual items",
+    "notes": "93 gestalt machine type IDs parsed from RTF.",
+    "type": "reference"
+  },
+  "apple-developer-cds": {
+    "title": "Apple Developer CDs (1989-2001)",
+    "location": "/Volumes/Emulation/Apple/1989-2001 Apple Developer CDs",
+    "description": "Apple Developer Connection (ADC) developer tool CDs organized by year and month, 1989-2001. Includes SDKs, system software, tools, documentation, and technical notes.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "Covers 13 years (1989-2001). Each year has monthly Dev CDs plus catalogs. Also includes MacTech CD volumes 1-17.",
+    "type": "software-distribution",
+    "cd_count": 337,
+    "detailed_cds": 322,
+    "errors": 0
+  },
+  "arple-cds": {
+    "title": "ARPLE CDs (1989-1999)",
+    "location": "/Volumes/Emulation/Apple/1989-1999 ARPLE CDs",
+    "description": "Apple reseller/partner price list and event CDs (ARPLE = Apple Reseller Price List Event), 1989-1999. Contains pricing, product info, partner materials.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "78 CDs spanning May 1989 through 1999. Internal, Reseller, Provider, and Partner variants.",
+    "type": "software-distribution",
+    "cd_count": 78
+  },
+  "apple-tech-info-cds": {
+    "title": "Apple Technical Information Source CDs (1990-1992)",
+    "location": "/Volumes/Emulation/Apple/1990-1992 Apple Tech Info CDs",
+    "description": "Apple Technical Information Source (TIS) CDs, 1990-1992. Technical reference material for developers and service providers.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "6 CDs from 1990-1992 plus Error Codes files. Versions 1.0, 1.3, 2.1, 3.0 plus Network & Communications 1.3.",
+    "type": "technical-reference",
+    "cd_count": 10
+  },
+  "mac-os-archive": {
+    "title": "Mac OS Archive (1983-Present)",
+    "location": "/Volumes/Emulation/Apple/1983-Present Mac OS",
+    "description": "Complete Mac OS / macOS system software archive, 1983-Present. Organized by version/year. Contains disk images (.7z, .dmg, .img) for each system release.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "43 subdirectories from System Betas (1983) through macOS 26 (2025). Also includes NeXSTEP, OPENSTEP, A/UX, Rhapsody, Copland, and Mac OS CHDs for MAME.",
+    "type": "software-distribution",
+    "subdir_count": 54
+  },
+  "apple-parts-lists-1984": {
+    "title": "1984 Apple Parts Lists",
+    "location": "/Volumes/Emulation/Apple/1984 Apple Parts Lists.pdf",
+    "description": "1984 Apple Parts Lists PDF \u2014 Apple part numbers and component listings for Apple products from 1984.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "15.3 MB PDF (version 1.6, zip deflate encoded). PDF text extraction tools not available locally \u2014 deeper content analysis pending. Contains Apple part numbers for 1984-era products.",
+    "type": "parts-reference",
+    "item_count": 1
+  },
+  "mac-compatibility-chart-1992": {
+    "title": "Mac Compatibility Chart (1992)",
+    "location": "/Volumes/Emulation/Apple/1992 Mac Compatibility Chart",
+    "description": "1992 Apple Macintosh compatibility charts \u2014 which system software versions run on which Macintosh models.",
+    "license": "Apple copyrighted - metadata only",
+    "notes": "4 files: 2 ODF (spreadsheet) and 2 ODG (graphic/drawing) versions of compatibility charts #1 and #2. OpenDocument format \u2014 deeper content analysis pending.",
+    "type": "compatibility-reference",
+    "item_count": 5
+  }
+}

@@ -40,7 +40,7 @@ classic_launcher ── TCP → classic_launcher_host (on modern macOS host)
 ```
 
 On PPC macOS, neither Classetta (Python 3.14+PyQt6) nor Systemless (Rust)
-can run natively. Instead, `classic_launcher` with `CLASSATTA_BACKEND=host`
+can run natively. Instead, `classic_launcher` with `CLASSIC_BACKEND=host`
 connects over TCP to a host running `classic_launcher_host`, transfers the
 Classic app file, and the host launches it via Systemless, Classetta, or
 `/usr/bin/open` (on Tiger).
@@ -69,30 +69,30 @@ Classic app file, and the host launches it via Systemless, Classetta, or
 
 ## Backend selection
 
-Set `CLASSATTA_BACKEND` environment variable (works on all platforms):
+Set `CLASSIC_BACKEND` environment variable (works on all platforms):
 
 - `classetta` — Python macrt local backend (modern macOS only)
 - `systemless` — Rust systemless local backend (modern macOS only)
-- `host` — connect to `CLASSATTA_BACKEND_HOST:CLASSATTA_BACKEND_PORT`
+- `host` — connect to `CLASSIC_BACKEND_HOST:CLASSIC_BACKEND_PORT`
 - `auto` (default) — prefers systemless if available, else classetta, else host
 
 For network backend (Leopard/Tiger PPC → host):
 ```bash
-export CLASSATTA_BACKEND=host
-export CLASSATTA_BACKEND_HOST=<host-ip>
-export CLASSATTA_BACKEND_PORT=19842
-export CLASSATTA_BACKEND_TOKEN=<shared-secret>
+export CLASSIC_BACKEND=host
+export CLASSIC_BACKEND_HOST=<host-ip>
+export CLASSIC_BACKEND_PORT=19842
+export CLASSIC_BACKEND_TOKEN=<shared-secret>
 ```
 
 ## Security
 
 The host listener requires a shared token. Set on the host:
 ```bash
-export CLASSATTA_HOST_TOKEN=<your-secret>
+export CLASSIC_HOST_TOKEN=<your-secret>
 ```
 Set on each client:
 ```bash
-export CLASSATTA_BACKEND_TOKEN=<same-secret>
+export CLASSIC_BACKEND_TOKEN=<same-secret>
 ```
 Connections without a valid token are rejected.
 
@@ -150,11 +150,11 @@ To manually test a Classic app launch:
 
 ```bash
 # Local backend (modern macOS)
-CLASSATTA_BACKEND=classetta ~/bin/classic_launcher /path/to/ClassicApp.bin
-CLASSATTA_BACKEND=systemless ~/bin/classic_launcher /path/to/ClassicApp.bin
+CLASSIC_BACKEND=classetta ~/bin/classic_launcher /path/to/ClassicApp.bin
+CLASSIC_BACKEND=systemless ~/bin/classic_launcher /path/to/ClassicApp.bin
 
 # Network backend (Leopard/Tiger → host)
-CLASSATTA_BACKEND=host CLASSATTA_BACKEND_HOST=<host-ip> CLASSATTA_BACKEND_PORT=19842 CLASSATTA_BACKEND_TOKEN=<secret> ~/bin/classic_launcher /path/to/ClassicApp.bin
+CLASSIC_BACKEND=host CLASSIC_BACKEND_HOST=<host-ip> CLASSIC_BACKEND_PORT=19842 CLASSIC_BACKEND_TOKEN=<secret> ~/bin/classic_launcher /path/to/ClassicApp.bin
 ```
 
 ## How the (/) overlay is suppressed

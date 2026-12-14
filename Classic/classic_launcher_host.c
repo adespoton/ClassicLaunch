@@ -13,8 +13,8 @@
  *    4. Server replies: "OK\0" or "ERR\0"
  *
  * Security:
- *    Set CLASSATTA_HOST_TOKEN environment variable to a shared secret.
- *    Clients must send CLASSATTA_BACKEND_TOKEN with the same value.
+ *    Set CLASSIC_HOST_TOKEN environment variable to a shared secret.
+ *    Clients must send CLASSIC_BACKEND_TOKEN with the same value.
  *    If no token is set on the server, all connections are rejected.
  *
  * Build:
@@ -120,9 +120,9 @@ int main(int argc, char *argv[]) {
         }
     }
 
-    server_token = getenv("CLASSATTA_HOST_TOKEN");
+    server_token = getenv("CLASSIC_HOST_TOKEN");
     if (!server_token) {
-        fprintf(stderr, "WARNING: CLASSATTA_HOST_TOKEN not set — rejecting all\n"
+        fprintf(stderr, "WARNING: CLASSIC_HOST_TOKEN not set — rejecting all\n"
                         "             connections\n");
     }
 

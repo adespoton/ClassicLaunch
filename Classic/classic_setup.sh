@@ -8,7 +8,7 @@
 #
 # Usage: sudo ./classic_setup.sh [install|uninstall|test]
 #
-# Backend selection: set CLASSATTA_BACKEND=systemless|classetta|auto
+# Backend selection: set CLASSIC_BACKEND=systemless|classetta|auto
 #   (default: auto — prefers Systemless for native PPC on PPC hosts)
 
 set -e
@@ -47,7 +47,7 @@ case "${1:-install}" in
         echo "Or load the launchd agent:"
         echo "  launchctl load $LAUNCHD_DIR/com.classetta.classicfinder.plist"
         echo ""
-        echo "Backend: $BACKEND_DEFAULT (override with CLASSATTA_BACKEND=systemless|classetta)"
+        echo "Backend: $BACKEND_DEFAULT (override with CLASSIC_BACKEND=systemless|classetta)"
         ;;
         
     uninstall)

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "compat-chart-mac-compatibility-chart-1",
+    "name": "Mac Compatibility Chart #1.odf",
+    "type": "spreadsheet",
+    "archive_name": "Mac Compatibility Chart #1.odf",
+    "size_bytes": 24072,
+    "size_mb": 0.02,
+    "year": 1992,
+    "sources": [
+      "mac-compatibility-chart-1992"
+    ],
+    "location": "/Volumes/Emulation/Apple/1992 Mac Compatibility Chart/Mac Compatibility Chart #1.odf",
+    "conflicts": []
+  },
+  {
+    "id": "compat-chart-mac-compatibility-chart-1",
+    "name": "Mac Compatibility Chart #1.odg",
+    "type": "drawing",
+    "archive_name": "Mac Compatibility Chart #1.odg",
+    "size_bytes": 91348,
+    "size_mb": 0.09,
+    "year": 1992,
+    "sources": [
+      "mac-compatibility-chart-1992"
+    ],
+    "location": "/Volumes/Emulation/Apple/1992 Mac Compatibility Chart/Mac Compatibility Chart #1.odg",
+    "conflicts": []
+  },
+  {
+    "id": "compat-chart-mac-compatibility-chart-2",
+    "name": "Mac Compatibility Chart #2.odf",
+    "type": "spreadsheet",
+    "archive_name": "Mac Compatibility Chart #2.odf",
+    "size_bytes": 15451,
+    "size_mb": 0.01,
+    "year": 1992,
+    "sources": [
+      "mac-compatibility-chart-1992"
+    ],
+    "location": "/Volumes/Emulation/Apple/1992 Mac Compatibility Chart/Mac Compatibility Chart #2.odf",
+    "conflicts": []
+  },
+  {
+    "id": "compat-chart-mac-compatibility-chart-2",
+    "name": "Mac Compatibility Chart #2.odg",
+    "type": "drawing",
+    "archive_name": "Mac Compatibility Chart #2.odg",
+    "size_bytes": 66247,
+    "size_mb": 0.06,
+    "year": 1992,
+    "sources": [
+      "mac-compatibility-chart-1992"
+    ],
+    "location": "/Volumes/Emulation/Apple/1992 Mac Compatibility Chart/Mac Compatibility Chart #2.odg",
+    "conflicts": []
+  },
+  {
+    "id": "compat-chart-applspec-sw",
+    "name": "applspec_sw.pdf",
+    "type": "pdf",
+    "archive_name": "applspec_sw.pdf",
+    "size_bytes": 91966,
+    "size_mb": 0.09,
+    "year": 1992,
+    "sources": [
+      "mac-compatibility-chart-1992"
+    ],
+    "location": "/Volumes/Emulation/Apple/1992 Mac Compatibility Chart/applspec_sw.pdf",
+    "conflicts": []
+  }
+]

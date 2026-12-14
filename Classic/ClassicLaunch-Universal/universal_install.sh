@@ -154,7 +154,7 @@ if [ "${1:-install}" = "install" ]; then
         echo "  DYLD_FORCE_FLAT_NAMESPACE=1 DYLD_INSERT_LIBRARIES=\"$INSTALL_LIB/ls_interpose.dylib\" killall Finder"
         echo ""
         echo "=== To test ==="
-        echo "  CLASSATTA_BACKEND=$BACKEND $INSTALL_BIN/classic_launcher /path/to/ClassicApp.bin"
+        echo "  CLASSIC_BACKEND=$BACKEND $INSTALL_BIN/classic_launcher /path/to/ClassicApp.bin"
 
     elif [ $is_leopard -eq 1 ] || [ $is_tiger -eq 1 ]; then
         echo ""
@@ -168,9 +168,9 @@ if [ "${1:-install}" = "install" ]; then
         echo ""
         echo "=== To configure network backend ==="
         echo "  Edit ~/.zshrc or ~/.profile and add:"
-        echo "    export CLASSATTA_BACKEND=host"
-        echo "    export CLASSATTA_BACKEND_HOST=<your-host-ip>"
-        echo "    export CLASSATTA_BACKEND_PORT=19842"
+        echo "    export CLASSIC_BACKEND=host"
+        echo "    export CLASSIC_BACKEND_HOST=<your-host-ip>"
+        echo "    export CLASSIC_BACKEND_PORT=19842"
         echo ""
         echo "=== To activate Finder integration ==="
         echo "  DYLD_FORCE_FLAT_NAMESPACE=1 DYLD_INSERT_LIBRARIES=\"$INSTALL_LIB/ls_interpose.dylib\" killall Finder"

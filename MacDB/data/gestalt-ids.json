@@ -1,0 +1,560 @@
+[
+  {
+    "constant": "gestaltClassic",
+    "gestalt_id": 1,
+    "model": "Macintosh",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacXL",
+    "gestalt_id": 2,
+    "model": "Macintosh XL",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMac512ke",
+    "gestalt_id": 3,
+    "model": "Macintosh 512Ke",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacPlus",
+    "gestalt_id": 4,
+    "model": "Macintosh Plus",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacSE",
+    "gestalt_id": 5,
+    "model": "Macintosh SE",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacII",
+    "gestalt_id": 6,
+    "model": "Macintosh II",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacIIx",
+    "gestalt_id": 7,
+    "model": "Macintosh IIx",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacIIcx",
+    "gestalt_id": 8,
+    "model": "Macintosh IIcx",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacSE30",
+    "gestalt_id": 9,
+    "model": "Macintosh SE/30",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacPortable",
+    "gestalt_id": 10,
+    "model": "Macintosh Portable",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacIIci",
+    "gestalt_id": 11,
+    "model": "Macintosh IIci",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacIIfx",
+    "gestalt_id": 13,
+    "model": "Macintosh IIfx",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacClassic",
+    "gestalt_id": 17,
+    "model": "Macintosh Classic",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacIIsi",
+    "gestalt_id": 18,
+    "model": "Macintosh IIsi",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacLC",
+    "gestalt_id": 19,
+    "model": "Macintosh LC",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltQuadra900",
+    "gestalt_id": 20,
+    "model": "Macintosh Quadra 900",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook170",
+    "gestalt_id": 21,
+    "model": "Macintosh PowerBook 170",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltQuadra700",
+    "gestalt_id": 22,
+    "model": "Macintosh Quadra 700",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltClassicII",
+    "gestalt_id": 23,
+    "model": "Macintosh Classic II",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook100",
+    "gestalt_id": 24,
+    "model": "Macintosh PowerBook 100",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook140",
+    "gestalt_id": 25,
+    "model": "Macintosh PowerBook 140",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacLCIII",
+    "gestalt_id": 27,
+    "model": "Macintosh LC III",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBookDuo210",
+    "gestalt_id": 29,
+    "model": "Macintosh PowerBook Duo 210",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacCentris650",
+    "gestalt_id": 30,
+    "model": "Macintosh Centris 650",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBookDuo230",
+    "gestalt_id": 32,
+    "model": "Macintosh PowerBook Duo 230",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook180",
+    "gestalt_id": 33,
+    "model": "Macintosh PowerBook 180",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook160",
+    "gestalt_id": 34,
+    "model": "Macintosh PowerBook 160",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacQuadra800",
+    "gestalt_id": 35,
+    "model": "Macintosh Quadra 800",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacQuadra650",
+    "gestalt_id": 36,
+    "model": "Macintosh Quadra 650",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacLCII",
+    "gestalt_id": 37,
+    "model": "Macintosh LC II",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBookDuo250",
+    "gestalt_id": 38,
+    "model": "Macintosh PowerBook Duo 250",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltAWS9150_80",
+    "gestalt_id": 39,
+    "model": "Workgroup Server 9150",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac8100_110",
+    "gestalt_id": 40,
+    "model": "Power Macintosh 8100/110",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac5200_75",
+    "gestalt_id": 41,
+    "model": "Power Macintosh 5200/75",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac6200_75",
+    "gestalt_id": 42,
+    "model": "Power Macintosh 6200/75",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacIIvi",
+    "gestalt_id": 44,
+    "model": "Macintosh IIvi",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPerforma600",
+    "gestalt_id": 45,
+    "model": "Macintosh Performa 600",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac7100_80",
+    "gestalt_id": 47,
+    "model": "Power Macintosh 7100/80",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacIIvx",
+    "gestalt_id": 48,
+    "model": "Macintosh IIvx",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacColorClassic",
+    "gestalt_id": 49,
+    "model": "Macintosh Color Classic",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook165c",
+    "gestalt_id": 50,
+    "model": "Macintosh PowerBook 165c",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacCentris610",
+    "gestalt_id": 52,
+    "model": "Macintosh Centris 610",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacQuadra610",
+    "gestalt_id": 53,
+    "model": "Macintosh Quadra 610",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac8100_100",
+    "gestalt_id": 55,
+    "model": "Power Macintosh 8100/100",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacLC520",
+    "gestalt_id": 56,
+    "model": "Macintosh LC 520",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltAWS9150_120",
+    "gestalt_id": 57,
+    "model": "Workgroup Server 9150/120",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPerforma6400",
+    "gestalt_id": 58,
+    "model": "Macintosh Performa 6400/180, 6400/200",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPerforma6360",
+    "gestalt_id": 58,
+    "model": "Macintosh Performa 6360/160",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacCentris660AV",
+    "gestalt_id": 60,
+    "model": "Macintosh Centris 660AV",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPerforma460",
+    "gestalt_id": 62,
+    "model": "Macintosh Performa 460",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac8100_80",
+    "gestalt_id": 65,
+    "model": "Power Macintosh 8100/80",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac9500_120",
+    "gestalt_id": 67,
+    "model": "Power Macintosh 9500/120",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac9600",
+    "gestalt_id": 67,
+    "model": "Power Macintosh 9600",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac7500_120",
+    "gestalt_id": 68,
+    "model": "Power Macintosh 7200/120",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac8500_120",
+    "gestalt_id": 68,
+    "model": "Power Macintosh 8500/120",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac8600",
+    "gestalt_id": 69,
+    "model": "Power Macintosh 8600",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook180c",
+    "gestalt_id": 71,
+    "model": "Macintosh PowerBook 180c",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook500",
+    "gestalt_id": 72,
+    "model": "Macintosh PowerBook 500 series",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac5400",
+    "gestalt_id": 74,
+    "model": "Power Macintosh 5400",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac6100_60",
+    "gestalt_id": 75,
+    "model": "Power Macintosh 6100/60",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBookDuo270c",
+    "gestalt_id": 77,
+    "model": "Macintosh PowerBook Duo 270c",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacQuadra840AV",
+    "gestalt_id": 78,
+    "model": "Macintosh Quadra 840AV",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacLC550",
+    "gestalt_id": 80,
+    "model": "Macintosh LC 550",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook165",
+    "gestalt_id": 84,
+    "model": "Macintosh PowerBook 165",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacTV",
+    "gestalt_id": 88,
+    "model": "Macintosh TV",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacLC475",
+    "gestalt_id": 89,
+    "model": "Macintosh LC 475",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacLC575",
+    "gestalt_id": 92,
+    "model": "Macintosh LC 575",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacQuadra605",
+    "gestalt_id": 94,
+    "model": "Macintosh Quadra 605",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMac630",
+    "gestalt_id": 98,
+    "model": "Macintosh 630 series",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltMacLC580",
+    "gestalt_id": 99,
+    "model": "Macintosh LC 580",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac6100_66",
+    "gestalt_id": 100,
+    "model": "Power Macintosh 6100/66",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBookDuo280",
+    "gestalt_id": 102,
+    "model": "Macintosh PowerBook Duo 280",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBookDuo280c",
+    "gestalt_id": 103,
+    "model": "Macintosh PowerBook Duo 280c",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac7200_90",
+    "gestalt_id": 108,
+    "model": "Power Macintosh 7200/90",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac7300",
+    "gestalt_id": 109,
+    "model": "Power Macintosh 7300",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac7100_66",
+    "gestalt_id": 112,
+    "model": "Power Macintosh 7100/66",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBookDuo2300",
+    "gestalt_id": 118,
+    "model": "Macintosh PowerBook Duo 2300",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook190",
+    "gestalt_id": 122,
+    "model": "Macintosh PowerBook 190",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook5300",
+    "gestalt_id": 128,
+    "model": "Macintosh PowerBook 5300",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerBook1400",
+    "gestalt_id": 310,
+    "model": "Macintosh PowerBook 1400",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMacG3",
+    "gestalt_id": 510,
+    "model": "Power Macintosh G3",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac475",
+    "gestalt_id": 104,
+    "model": "Power Macintosh 475/605",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac575",
+    "gestalt_id": 105,
+    "model": "Power Macintosh 575",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac630",
+    "gestalt_id": 106,
+    "model": "Power Macintosh 630",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac580",
+    "gestalt_id": 107,
+    "model": "Power Macintosh 580",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac700",
+    "gestalt_id": 116,
+    "model": "Power Macintosh 700",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac900",
+    "gestalt_id": 117,
+    "model": "Power Macintosh 900",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac950",
+    "gestalt_id": 118,
+    "model": "Power Macintosh 950",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMacC610",
+    "gestalt_id": 119,
+    "model": "Power Macintosh C610",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMacC650",
+    "gestalt_id": 120,
+    "model": "Power Macintosh C650",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMacQ610",
+    "gestalt_id": 121,
+    "model": "Power Macintosh Q610",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMacQ650",
+    "gestalt_id": 122,
+    "model": "Power Macintosh Q650",
+    "source": "Gestalt IDs.rtf"
+  },
+  {
+    "constant": "gestaltPowerMac800",
+    "gestalt_id": 123,
+    "model": "Power Macintosh 800",
+    "source": "Gestalt IDs.rtf"
+  }
+]
