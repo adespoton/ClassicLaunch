@@ -1,0 +1,297 @@
+/*
+ * classic_launcher.c — Launch a Classic Mac app via any supported backend.
+ *
+ * Usage: classic_launcher <path-to-classic-app>
+ *
+ * Called by ls_interpose after fork(). Spawns the emulator backend to run
+ * the app, waits for it to finish, then exits. The parent (ls_interpose)
+ * has already returned to Finder, so Finder doesn't wait.
+ *
+ * Backend selection (via CLASSATTA_BACKEND env var):
+ *   "classetta"  — Python macrt (68K + PPC emulation)
+ *   "systemless" — Rust HLE (native PPC slice on PPC hosts)
+ *   "host"       — connect to CLASSATTA_BACKEND_HOST:PORT (remote emulator)
+ *   auto         — prefer systemless if available, else classetta
+ *
+ * Desktopless mode (via CLASSATTA_DESKTOPLESS=1):
+ *   Runs the emulator without a GUI window.
+ *
+ * Built with stock Leopard/Xcode tools (gcc, no C++ required).
+ * Compatible with macOS 10.4 (Tiger) through modern macOS.
+ */
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <unistd.h>
+#include <sys/wait.h>
+#include <sys/socket.h>
+#include <netinet/in.h>
+#include <arpa/inet.h>
+#include <netdb.h>
+#include <stdint.h>
+
+#define CLASSATTA_PYTHON "/opt/homebrew/opt/python@3.14/bin/python3.14"
+#define CLASSATTA_MODULE "macrt"
+#define SYSTEMLESS_BIN   "/opt/homebrew/bin/systemless"
+#define DEFAULT_HOST     "127.0.0.1"
+#define DEFAULT_PORT     19842
+
+/* Backend function type: returns 0 on success, -1 on failure */
+typedef int (*backend_run_fn)(const char *app_path, int desktopless);
+
+static int backend_available(const char *bin) {
+    return access(bin, X_OK) == 0;
+}
+
+/* ----- Classetta backend ----- */
+
+static int run_classetta(const char *app_path, int desktopless) {
+    const char *argv[8];
+    int argc = 0;
+    argv[argc++] = CLASSATTA_PYTHON;
+    argv[argc++] = "-m";
+    argv[argc++] = CLASSATTA_MODULE;
+    if (desktopless) {
+        argv[argc++] = "--headless";
+    }
+    argv[argc++] = "--single";
+    argv[argc++] = app_path;
+    argv[argc] = NULL;
+
+    pid_t pid = fork();
+    if (pid == 0) {
+        /* Child */
+        execv(CLASSATTA_PYTHON, (char * const *)argv);
+        _exit(127);
+    } else if (pid < 0) {
+        fprintf(stderr, "classic_launcher: fork failed\n");
+        return -1;
+    }
+    int status;
+    waitpid(pid, &status, 0);
+    return WEXITSTATUS(status);
+}
+
+/* ----- Systemless backend ----- */
+
+static int run_systemless(const char *app_path, int desktopless) {
+    const char *argv[6];
+    int argc = 0;
+    argv[argc++] = SYSTEMLESS_BIN;
+    if (desktopless) {
+        argv[argc++] = "--headless";
+    }
+    argv[argc++] = app_path;
+    argv[argc] = NULL;
+
+    pid_t pid = fork();
+    if (pid == 0) {
+        execv(SYSTEMLESS_BIN, (char * const *)argv);
+        _exit(127);
+    } else if (pid < 0) {
+        fprintf(stderr, "classic_launcher: fork failed\n");
+        return -1;
+    }
+    int status;
+    waitpid(pid, &status, 0);
+    return WEXITSTATUS(status);
+}
+
+/* ----- Host (network) backend ----- */
+
+static int run_host(const char *app_path, int desktopless) {
+    (void)desktopless;
+
+    const char *host = getenv("CLASSATTA_BACKEND_HOST");
+    const char *port_str = getenv("CLASSATTA_BACKEND_PORT");
+    const char *token = getenv("CLASSATTA_BACKEND_TOKEN");
+    if (!host) host = DEFAULT_HOST;
+    if (!port_str) port_str = "19842";
+    int port = atoi(port_str);
+
+    /* Read the app file into memory */
+    FILE *f = fopen(app_path, "rb");
+    if (!f) {
+        fprintf(stderr, "classic_launcher: cannot open %s\n", app_path);
+        return -1;
+    }
+    fseek(f, 0, SEEK_END);
+    long file_size = ftell(f);
+    fseek(f, 0, SEEK_SET);
+    char *file_data = malloc(file_size > 0 ? file_size : 1);
+    if (!file_data) {
+        fclose(f);
+        fprintf(stderr, "classic_launcher: out of memory\n");
+        return -1;
+    }
+    fread(file_data, 1, file_size, f);
+    fclose(f);
+
+    size_t token_len = token ? strlen(token) : 0;
+    size_t path_len = strlen(app_path);
+
+    struct sockaddr_in addr;
+    memset(&addr, 0, sizeof(addr));
+    addr.sin_family = AF_INET;
+    addr.sin_port = htons(port);
+
+    if (inet_pton(AF_INET, host, &addr.sin_addr) <= 0) {
+        struct hostent *he = gethostbyname(host);
+        if (!he) {
+            free(file_data);
+            fprintf(stderr, "classic_launcher: cannot resolve host %s\n", host);
+            return -1;
+        }
+        memcpy(&addr.sin_addr, he->h_addr, he->h_length);
+    }
+
+    int sock = socket(AF_INET, SOCK_STREAM, 0);
+    if (sock < 0) {
+        free(file_data);
+        fprintf(stderr, "classic_launcher: socket() failed\n");
+        return -1;
+    }
+
+    struct timeval tv = {10, 0};
+    setsockopt(sock, SOL_SOCKET, SO_SNDTIMEO, &tv, sizeof(tv));
+    setsockopt(sock, SOL_SOCKET, SO_RCVTIMEO, &tv, sizeof(tv));
+
+    if (connect(sock, (struct sockaddr *)&addr, sizeof(addr)) < 0) {
+        free(file_data);
+        close(sock);
+        fprintf(stderr, "classic_launcher: connect to %s:%d failed\n", host, port);
+        return -1;
+    }
+
+    /* Protocol: token_len(4) + token + path_len(4) + path + file_data */
+    uint32_t token_len_net = htonl((uint32_t)token_len);
+    uint32_t path_len_net = htonl((uint32_t)path_len);
+    size_t total = 4 + token_len + 4 + path_len + file_size;
+    char *buffer = malloc(total);
+    if (!buffer) {
+        free(file_data);
+        close(sock);
+        fprintf(stderr, "classic_launcher: out of memory\n");
+        return -1;
+    }
+
+    size_t off = 0;
+    memcpy(buffer + off, &token_len_net, 4); off += 4;
+    if (token_len > 0) {
+        memcpy(buffer + off, token, token_len); off += token_len;
+    }
+    memcpy(buffer + off, &path_len_net, 4); off += 4;
+    memcpy(buffer + off, app_path, path_len); off += path_len;
+    memcpy(buffer + off, file_data, file_size); off += file_size;
+
+    ssize_t sent = send(sock, buffer, total, 0);
+    free(buffer);
+    free(file_data);
+
+    if (sent != (ssize_t)total) {
+        fprintf(stderr, "classic_launcher: send() failed (%zd of %zu bytes)\n", sent, total);
+        close(sock);
+        return -1;
+    }
+
+    /* Signal end of file data */
+    shutdown(sock, SHUT_WR);
+
+    /* Wait for response (OK or ERR) */
+    char resp[8] = {0};
+    ssize_t got = recv(sock, resp, sizeof(resp) - 1, 0);
+    close(sock);
+
+    if (got > 0 && memcmp(resp, "OK", 2) == 0) {
+        return 0;
+    }
+    fprintf(stderr, "classic_launcher: host rejected launch request\n");
+    return -1;
+}
+
+/* ----- Backend table ----- */
+
+typedef struct {
+    const char *name;
+    backend_run_fn run;
+    int available;
+} backend_t;
+
+static backend_t backends[] = {
+    { "classetta",  run_classetta,  0 },
+    { "systemless", run_systemless, 0 },
+    { "host",       run_host,       1 },
+};
+
+#define NUM_BACKENDS (sizeof(backends) / sizeof(backends[0]))
+
+static backend_t *find_backend(const char *name) {
+    size_t i;
+    for (i = 0; i < NUM_BACKENDS; i++) {
+        if (strcmp(backends[i].name, name) == 0) {
+            return &backends[i];
+        }
+    }
+    return NULL;
+}
+
+int main(int argc, char *argv[])
+{
+    if (argc < 2) {
+        fprintf(stderr, "Usage: %s <path-to-classic-app>\n", argv[0]);
+        return 1;
+    }
+
+    char abs_path[4096];
+    if (realpath(argv[1], abs_path) == NULL) {
+        fprintf(stderr, "classic_launcher: cannot resolve path: %s\n", argv[1]);
+        return 1;
+    }
+
+    int desktopless = 0;
+    const char *dl = getenv("CLASSATTA_DESKTOPLESS");
+    if (dl && (strcmp(dl, "1") == 0 || strcmp(dl, "true") == 0 ||
+               strcmp(dl, "yes") == 0 || strcmp(dl, "on") == 0)) {
+        desktopless = 1;
+    }
+
+    backends[0].available = backend_available(CLASSATTA_PYTHON);
+    backends[1].available = backend_available(SYSTEMLESS_BIN);
+
+    const char *backend_name = getenv("CLASSATTA_BACKEND");
+    backend_t *chosen = NULL;
+
+    if (backend_name) {
+        if (strcmp(backend_name, "auto") == 0) {
+            chosen = NULL;
+        } else {
+            chosen = find_backend(backend_name);
+            if (!chosen) {
+                fprintf(stderr, "classic_launcher: unknown backend '%s'\n", backend_name);
+                fprintf(stderr, "  available backends: classetta, systemless, host\n");
+                return 1;
+            }
+            if (!chosen->available && strcmp(backend_name, "host") != 0) {
+                fprintf(stderr, "classic_launcher: backend '%s' is not available on this machine\n", backend_name);
+                return 1;
+            }
+        }
+    }
+
+    if (!chosen) {
+        if (backends[1].available) {
+            chosen = &backends[1];
+        } else if (backends[0].available) {
+            chosen = &backends[0];
+        } else {
+            chosen = &backends[2];
+        }
+    }
+
+    fprintf(stderr, "classic_launcher: launching %s via %s backend%s\n",
+            abs_path, chosen->name, desktopless ? " (desktopless)" : "");
+
+    int rc = chosen->run(abs_path, desktopless);
+    return rc != 0 ? 1 : 0;
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.classetta.classicfinder</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/sh</string>
+        <string>-c</string>
+        <string>
+            # Wait for Finder to be running, then relaunch it with the interposer
+            while ! pgrep -q Finder; do sleep 1; done
+            killall Finder 2>/dev/null
+            sleep 1
+            DYLD_FORCE_FLAT_NAMESPACE=1 DYLD_INSERT_LIBRARIES="/Users/ludgates/Projects/Classic/ls_interpose.dylib" /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder &
+        </string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <false/>
+</dict>
+</plist>
