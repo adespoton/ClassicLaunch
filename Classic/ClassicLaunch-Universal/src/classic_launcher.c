@@ -32,6 +32,8 @@
 #include <arpa/inet.h>
 #include <netdb.h>
 #include <stdint.h>
+#include <dirent.h>
+#include <sys/stat.h>
 
 #define CLASSIC_PYTHON   "/opt/homebrew/opt/python@3.14/bin/python3.14"
 #define CLASSIC_MODULE   "macrt"
@@ -147,22 +149,22 @@ static int run_sheepshaver(const char *app_path, int desktopless) {
     snprintf(dest_path, sizeof(dest_path), "%s/%s", SHEEPSHAVER_SHARED, app_name);
 
     /* Copy the app to SheepShaver's shared folder so it's visible inside */
-    FILE *f = fopen(app_path, "rb");
-    if (!f) {
+    FILE *src = fopen(app_path, "rb");
+    if (!src) {
         fprintf(stderr, "classic_launcher: cannot open %s\n", app_path);
         return -1;
     }
-    fseek(f, 0, SEEK_END);
-    long file_size = ftell(f);
-    fseek(f, 0, SEEK_SET);
+    fseek(src, 0, SEEK_END);
+    long file_size = ftell(src);
+    fseek(src, 0, SEEK_SET);
     char *file_data = malloc(file_size > 0 ? file_size : 1);
     if (!file_data) {
-        fclose(f);
+        fclose(src);
         fprintf(stderr, "classic_launcher: out of memory\n");
         return -1;
     }
-    fread(file_data, 1, file_size, f);
-    fclose(f);
+    fread(file_data, 1, file_size, src);
+    fclose(src);
 
     FILE *dst = fopen(dest_path, "wb");
     if (!dst) {
@@ -405,6 +407,91 @@ static int resolve_app_path(const char *input_path, char *out_path, size_t out_s
         }
         return 0;
     }
+}
+
+/* ----- Proxy creation & scanning ----- */
+
+/* Check if a path is a Classic app bundle (ends with .app) */
+static int is_classic_app(const char *path) {
+    size_t len = strlen(path);
+    if (len > 4 && strcmp(path + len - 4, ".app") == 0)
+        return 1;
+    return 0;
+}
+
+/* Create a .classic proxy file for a Classic app */
+static int create_proxy(const char *app_path, const char *proxy_path) {
+    FILE *f = fopen(app_path, "rb");
+    if (!f) {
+        fprintf(stderr, "classic_launcher: cannot open %s\n", app_path);
+        return -1;
+    }
+    fseek(f, 0, SEEK_END);
+    long file_size = ftell(f);
+    fseek(f, 0, SEEK_SET);
+    char *file_data = malloc(file_size > 0 ? file_size : 1);
+    if (!file_data) {
+        fclose(f);
+        fprintf(stderr, "classic_launcher: out of memory\n");
+        return -1;
+    }
+    fread(file_data, 1, file_size, f);
+    fclose(f);
+
+    FILE *pf = fopen(proxy_path, "wb");
+    if (!pf) {
+        fprintf(stderr, "classic_launcher: cannot write %s\n", proxy_path);
+        free(file_data);
+        return -1;
+    }
+
+    fprintf(pf, "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n");
+    fprintf(pf, "<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n");
+    fprintf(pf, "<plist version=\"1.0\">\n");
+    fprintf(pf, "<dict>\n");
+    fprintf(pf, "    <key>ClassicLaunchProxy</key>\n");
+    fprintf(pf, "    <true/>\n");
+    fprintf(pf, "    <key>ClassicAppPath</key>\n");
+    fprintf(pf, "    <string>%s</string>\n", app_path);
+    fprintf(pf, "    <key>Launcher</key>\n");
+    fprintf(pf, "    <string>/usr/bin/classic-launcher</string>\n");
+    fprintf(pf, "</dict>\n");
+    fprintf(pf, "</plist>\n");
+    fclose(pf);
+
+    fprintf(stderr, "classic_launcher: created proxy %s -> %s\n", proxy_path, app_path);
+    return 0;
+}
+
+/* Scan a directory for Classic applications (.app bundles) and create proxies */
+static int scan_directory(const char *dir_path) {
+    DIR *d = opendir(dir_path);
+    if (!d) {
+        fprintf(stderr, "classic_launcher: cannot open directory %s\n", dir_path);
+        return -1;
+    }
+
+    int count = 0;
+    struct dirent *entry;
+    while ((entry = readdir(d)) != NULL) {
+        if (strcmp(entry->d_name, ".") == 0 || strcmp(entry->d_name, "..") == 0)
+            continue;
+
+        char path[4096];
+        snprintf(path, sizeof(path), "%s/%s", dir_path, entry->d_name);
+
+        if (is_classic_app(path)) {
+            char proxy_path[4096];
+            snprintf(proxy_path, sizeof(proxy_path), "%s.classic", path);
+            if (create_proxy(path, proxy_path) == 0) {
+                count++;
+                fprintf(stderr, "Created proxy: %s\n", proxy_path);
+            }
+        }
+    }
+
+    closedir(d);
+    return count;
 }
 
 int main(int argc, char *argv[])
