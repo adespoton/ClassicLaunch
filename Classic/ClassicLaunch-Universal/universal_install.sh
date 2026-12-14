@@ -109,6 +109,8 @@ if [ "${1:-install}" = "install" ]; then
         cp "$SRC_DIR/lib/$PKG_ARCH/ls_interpose.dylib" "$INSTALL_LIB/ls_interpose.dylib"
         chmod 755 "$INSTALL_LIB/ls_interpose.dylib"
         echo "  Installed: $INSTALL_LIB/ls_interpose.dylib"
+        echo "  Relaunching Finder with interposer..."
+        DYLD_FORCE_FLAT_NAMESPACE=1 DYLD_INSERT_LIBRARIES="/ls_interpose.dylib" killall Finder 2>/dev/null || true
     else
         echo "  Skipping ls_interpose.dylib (not supported on this OS — Leopard PPC or Intel 10.6-10.10 only)"
     fi
@@ -177,7 +179,7 @@ if [ "${1:-install}" = "install" ]; then
         echo "    export CLASSIC_BACKEND_HOST=<your-host-ip>"
         echo "    export CLASSIC_BACKEND_PORT=19842"
         echo ""
-        echo "=== To activate Finder integration ==="
+        echo "=== Activating Finder integration ==="
         echo "  DYLD_FORCE_FLAT_NAMESPACE=1 DYLD_INSERT_LIBRARIES=\"$INSTALL_LIB/ls_interpose.dylib\" killall Finder"
     fi
 
