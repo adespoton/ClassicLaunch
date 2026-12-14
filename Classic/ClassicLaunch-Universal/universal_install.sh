@@ -45,11 +45,16 @@ SRC_DIR="$SCRIPT_DIR"
 is_leopard=0
 is_tiger=0
 is_modern=0
+is_intel_classic=0
 if echo "$OS_REL" | grep -q "^9\."; then
     is_leopard=1
 elif echo "$OS_REL" | grep -q "^8\."; then
     is_tiger=1
-elif echo "$OS_REL" | grep -Eq "^(2[0-9]|1[0-9])\."; then
+elif echo "$OS_REL" | grep -Eq "^(1[0-4])\."; then
+    # Darwin 10-14 = macOS 10.6-10.10 (Intel, pre-SIP)
+    is_modern=1
+    is_intel_classic=1
+elif echo "$OS_REL" | grep -Eq "^(2[0-9]|1[5-9])\."; then
     is_modern=1
 fi
 
@@ -98,14 +103,14 @@ if [ "${1:-install}" = "install" ]; then
     chmod 755 "$INSTALL_BIN/classic_launcher_host"
     echo "  Installed: $INSTALL_BIN/classic_launcher_host"
 
-    # --- Copy ls_interpose.dylib (only on Leopard PPC, where it works) ---
+    # --- Copy ls_interpose.dylib (Leopard PPC and Intel macOS 10.6-10.10, where SIP is not present) ---
     echo "=== Installing Launch Services interposer ==="
-    if [ $is_leopard -eq 1 ]; then
+    if [ $is_leopard -eq 1 ] || [ $is_intel_classic -eq 1 ]; then
         cp "$SRC_DIR/lib/$PKG_ARCH/ls_interpose.dylib" "$INSTALL_LIB/ls_interpose.dylib"
         chmod 755 "$INSTALL_LIB/ls_interpose.dylib"
         echo "  Installed: $INSTALL_LIB/ls_interpose.dylib"
     else
-        echo "  Skipping ls_interpose.dylib (not supported on this OS — Leopard PPC only)"
+        echo "  Skipping ls_interpose.dylib (not supported on this OS — Leopard PPC or Intel 10.6-10.10 only)"
     fi
 
     # --- Copy host listener script ---
