@@ -1,24 +1,23 @@
 /*
  * classic_launcher_host.c — Host-side listener for Classic app launch requests.
  *
- * Listens on a TCP port for launch requests from Leopard PPC guests or other
- * clients. Receives the app file over the socket, saves it to a temp location,
- * and launches it via the `open` command (works for Classic and PPC apps on
- * macOS/Tiger/Leopard).
+ * Listens on a TCP port for launch requests from Leopard PPC guests.
+ * Receives the app file over the socket, saves it to a temp location,
+ * and launches it via the systemless emulator core.
  *
  * Protocol (all multi-byte integers big-endian):
  *    1. Client connects
  *    2. Client sends: token_len(4) + token + path_len(4) + path + file_data
- *    3. Server validates token, saves file, launches via `open`
+ *    3. Server validates token, saves file, launches via Systemless
  *    4. Server replies: "OK\0" or "ERR\0"
  *
  * Security:
- *    Set CLASSIC_HOST_TOKEN environment variable to a shared secret.
- *    Clients must send CLASSIC_BACKEND_TOKEN with the same value.
- *    If no token is set on the server, all connections are rejected.
+ *   Set CLASSIC_HOST_TOKEN environment variable to a shared secret.
+ *   Clients must send CLASSIC_BACKEND_TOKEN with the same value.
+ *   If no token is set on the server, all connections are rejected.
  *
  * Build:
- *    gcc -o classic_launcher_host classic_launcher_host.c
+ *   gcc -arch arm64e -framework Cocoa -framework Foundation -o classic_launcher_host classic_launcher_host.c
  *
  * Usage: ./classic_launcher_host [--port PORT] [--desktopless]
  */
@@ -31,7 +30,6 @@
 #include <netinet/in.h>
 #include <arpa/inet.h>
 #include <signal.h>
-#include <sys/wait.h>
 #include <stdint.h>
 
 #define DEFAULT_PORT 19842
@@ -57,7 +55,6 @@ static int recv_exact(int sock, void *buf, size_t n) {
 }
 
 static int recv_all(int sock, void **out_data, size_t *out_len) {
-    /* Read until peer shuts down writing */
     size_t cap = BUF_SIZE;
     size_t len = 0;
     uint8_t *data = malloc(cap);
@@ -80,7 +77,7 @@ static int recv_all(int sock, void **out_data, size_t *out_len) {
 
 static uint32_t read_u32_be(const uint8_t *p) {
     return ((uint32_t)p[0] << 24) | ((uint32_t)p[1] << 16) |
-           ((uint32_t)p[2] << 8)  | ((uint32_t)p[3]);
+           ((uint32_t)p[2] << 8) | ((uint32_t)p[3]);
 }
 
 static void write_u32_be(uint8_t *p, uint32_t v) {
@@ -123,7 +120,7 @@ int main(int argc, char *argv[]) {
     server_token = getenv("CLASSIC_HOST_TOKEN");
     if (!server_token) {
         fprintf(stderr, "WARNING: CLASSIC_HOST_TOKEN not set — rejecting all\n"
-                        "             connections\n");
+                "             connections\n");
     }
 
     fprintf(stderr, "Classic launcher host listening on port %d\n", port);
@@ -168,12 +165,10 @@ int main(int argc, char *argv[]) {
             continue;
         }
 
-        /* Set 10-second timeout */
         struct timeval tv = {10, 0};
         setsockopt(client_fd, SOL_SOCKET, SO_RCVTIMEO, &tv, sizeof(tv));
         setsockopt(client_fd, SOL_SOCKET, SO_SNDTIMEO, &tv, sizeof(tv));
 
-        /* Read token_len (4 bytes BE) */
         uint8_t header[4];
         int got = recv_exact(client_fd, header, 4);
         if (got < 4) {
@@ -189,7 +184,6 @@ int main(int argc, char *argv[]) {
             continue;
         }
 
-        /* Read token */
         uint8_t *token_data = NULL;
         if (token_len > 0) {
             token_data = malloc(token_len);
@@ -287,7 +281,6 @@ int main(int argc, char *argv[]) {
 
         fprintf(stderr, "Launch request: %s (%zu bytes) -> %s\n",
                 (char *)path_data, file_len, tmp_path);
-        fflush(stderr);
 
         /* Launch via `open` */
         launch_app(tmp_path);

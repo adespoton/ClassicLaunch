@@ -2,22 +2,23 @@
  * classic_launcher.c — Launch a Classic Mac app via any supported backend.
  *
  * Usage: classic_launcher <path-to-classic-app>
+ *        classic-launcher <path-to-.classic-proxy>
  *
  * Called by ls_interpose after fork(). Spawns the emulator backend to run
  * the app, waits for it to finish, then exits. The parent (ls_interpose)
  * has already returned to Finder, so Finder doesn't wait.
  *
  * Backend selection (via CLASSIC_BACKEND env var):
- *   "classetta"  — Python macrt (68K + PPC emulation)
- *   "systemless" — Rust HLE (native PPC slice on PPC hosts)
- *   "host"       — connect to CLASSIC_BACKEND_HOST:PORT (remote emulator)
- *   auto         — prefer systemless if available, else classetta
+ *   "classetta"   — Python macrt (68K + PPC emulation)
+ *   "systemless"  — Rust HLE (native PPC slice on PPC hosts)
+ *   "host"        — connect to CLASSIC_BACKEND_HOST:PORT (remote emulator)
+ *   auto          — prefer systemless if available, else classetta
  *
  * Desktopless mode (via CLASSIC_DESKTOPLESS=1):
  *   Runs the emulator without a GUI window.
  *
  * Built with stock Leopard/Xcode tools (gcc, no C++ required).
- * Compatible with macOS 10.4 (Tiger) through modern macOS.
+ * Compatible with Mac OS X 10.4 (Tiger) through modern macOS.
  */
 
 #include <stdio.h>
@@ -107,11 +108,11 @@ static int run_classetta(const char *app_path, int desktopless) {
     waitpid(pid, &status, 0);
     return WEXITSTATUS(status);
 }
-}
 
 /* ----- Systemless backend ----- */
 
 static int run_systemless(const char *app_path, int desktopless) {
+    /* Build argv: systemless [--headless] <app> */
     const char *argv[6];
     int argc = 0;
     argv[argc++] = SYSTEMLESS_BIN;
@@ -257,7 +258,7 @@ typedef struct {
 static backend_t backends[] = {
     { "classetta",  run_classetta,  0 },
     { "systemless", run_systemless, 0 },
-    { "host",       run_host,       1 },
+    { "host",       run_host,       1 },   /* host always available if network works */
 };
 
 #define NUM_BACKENDS (sizeof(backends) / sizeof(backends[0]))
@@ -272,6 +273,75 @@ static backend_t *find_backend(const char *name) {
     return NULL;
 }
 
+/* ----- .classic proxy file parsing ----- */
+
+#define CLASSIC_EXT ".classic"
+
+/* Extract the value of a <key>NAME</key>...</string>VALUE</string> pair
+   from a plist XML file. Returns a malloc'd string (caller frees) or NULL. */
+static char *plist_string_value(const char *path, const char *key) {
+    FILE *f = fopen(path, "r");
+    if (!f) return NULL;
+
+    /* Read entire file */
+    fseek(f, 0, SEEK_END);
+    long flen = ftell(f);
+    fseek(f, 0, SEEK_SET);
+    char *data = malloc(flen + 1);
+    if (!data) { fclose(f); return NULL; }
+    fread(data, 1, flen, f);
+    fclose(f);
+    data[flen] = '\0';
+
+    /* Search for <key>KEY</key> followed by <string>VALUE</string> */
+    char key_tag[256];
+    snprintf(key_tag, sizeof(key_tag), "<key>%s</key>", key);
+
+    char *key_pos = strstr(data, key_tag);
+    if (!key_pos) { free(data); return NULL; }
+
+    char *str_tag = strstr(key_pos, "<string>");
+    if (!str_tag) { free(data); return NULL; }
+    str_tag += 8; /* skip "<string>" */
+    char *end_tag = strstr(str_tag, "</string>");
+    if (!end_tag) { free(data); return NULL; }
+
+    size_t val_len = end_tag - str_tag;
+    char *value = malloc(val_len + 1);
+    if (!value) { free(data); return NULL; }
+    memcpy(value, str_tag, val_len);
+    value[val_len] = '\0';
+
+    free(data);
+    return value;
+}
+
+/* Resolve the app path. If the given path ends with .classic,
+   read the plist proxy file to find the real application path. */
+static int resolve_app_path(const char *input_path, char *out_path, size_t out_size) {
+    size_t in_len = strlen(input_path);
+    if (in_len >= strlen(CLASSIC_EXT) &&
+        strcmp(input_path + in_len - strlen(CLASSIC_EXT), CLASSIC_EXT) == 0) {
+        /* It's a .classic proxy file — read the original path from it */
+        char *app_path = plist_string_value(input_path, "originalPath");
+        if (!app_path) {
+            fprintf(stderr, "classic_launcher: cannot read app path from %s\n", input_path);
+            return -1;
+        }
+        strncpy(out_path, app_path, out_size - 1);
+        out_path[out_size - 1] = '\0';
+        free(app_path);
+        return 0;
+    } else {
+        /* Regular application path — resolve to absolute */
+        if (realpath(input_path, out_path) == NULL) {
+            fprintf(stderr, "classic_launcher: cannot resolve path: %s\n", input_path);
+            return -1;
+        }
+        return 0;
+    }
+}
+
 int main(int argc, char *argv[])
 {
     if (argc < 2) {
@@ -279,12 +349,13 @@ int main(int argc, char *argv[])
         return 1;
     }
 
+    /* Resolve the app path to absolute, following .classic proxy files */
     char abs_path[4096];
-    if (realpath(argv[1], abs_path) == NULL) {
-        fprintf(stderr, "classic_launcher: cannot resolve path: %s\n", argv[1]);
+    if (resolve_app_path(argv[1], abs_path, sizeof(abs_path)) != 0) {
         return 1;
     }
 
+    /* Detect desktopless mode */
     int desktopless = 0;
     const char *dl = getenv("CLASSIC_DESKTOPLESS");
     if (dl && (strcmp(dl, "1") == 0 || strcmp(dl, "true") == 0 ||
@@ -292,6 +363,7 @@ int main(int argc, char *argv[])
         desktopless = 1;
     }
 
+    /* Probe backend availability */
     backends[0].available = backend_available(CLASSIC_PYTHON);
     backends[1].available = backend_available(SYSTEMLESS_BIN);
 
@@ -300,7 +372,7 @@ int main(int argc, char *argv[])
 
     if (backend_name) {
         if (strcmp(backend_name, "auto") == 0) {
-            chosen = NULL;
+            chosen = NULL;  /* fall through to auto-select */
         } else {
             chosen = find_backend(backend_name);
             if (!chosen) {
@@ -315,13 +387,15 @@ int main(int argc, char *argv[])
         }
     }
 
+    /* Auto-select: prefer systemless (native PPC on PPC hosts), else classetta,
+       else host */
     if (!chosen) {
         if (backends[1].available) {
-            chosen = &backends[1];
+            chosen = &backends[1];  /* systemless */
         } else if (backends[0].available) {
-            chosen = &backends[0];
+            chosen = &backends[0];  /* classetta */
         } else {
-            chosen = &backends[2];
+            chosen = &backends[2];  /* host (fallback) */
         }
     }
 
