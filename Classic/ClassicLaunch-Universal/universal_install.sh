@@ -98,11 +98,15 @@ if [ "${1:-install}" = "install" ]; then
     chmod 755 "$INSTALL_BIN/classic_launcher_host"
     echo "  Installed: $INSTALL_BIN/classic_launcher_host"
 
-    # --- Copy ls_interpose.dylib ---
+    # --- Copy ls_interpose.dylib (only on Leopard PPC, where it works) ---
     echo "=== Installing Launch Services interposer ==="
-    cp "$SRC_DIR/lib/$PKG_ARCH/ls_interpose.dylib" "$INSTALL_LIB/ls_interpose.dylib"
-    chmod 755 "$INSTALL_LIB/ls_interpose.dylib"
-    echo "  Installed: $INSTALL_LIB/ls_interpose.dylib"
+    if [ $is_leopard -eq 1 ]; then
+        cp "$SRC_DIR/lib/$PKG_ARCH/ls_interpose.dylib" "$INSTALL_LIB/ls_interpose.dylib"
+        chmod 755 "$INSTALL_LIB/ls_interpose.dylib"
+        echo "  Installed: $INSTALL_LIB/ls_interpose.dylib"
+    else
+        echo "  Skipping ls_interpose.dylib (not supported on this OS — Leopard PPC only)"
+    fi
 
     # --- Copy host listener script ---
     echo "=== Installing host listener script ==="
@@ -137,10 +141,6 @@ if [ "${1:-install}" = "install" ]; then
         echo ""
         echo "=== Installing launchd agents ==="
 
-        # Finder interposer agent
-        install_plist "$SRC_DIR/LaunchAgents/com.classetta.classicfinder.plist" "$INSTALL_AGENTS/com.classetta.classicfinder.plist"
-        echo "  Installed: com.classetta.classicfinder.plist"
-
         # Host listener agent (KeepAlive — receives requests from Leopard guests)
         install_plist "$SRC_DIR/LaunchAgents/com.classetta.launcherhost.plist" "$INSTALL_AGENTS/com.classetta.launcherhost.plist"
         echo "  Installed: com.classetta.launcherhost.plist"
@@ -150,10 +150,10 @@ if [ "${1:-install}" = "install" ]; then
         echo "  Host listener loaded (port 19842)"
 
         echo ""
-        echo "=== To activate Finder integration ==="
-        echo "  DYLD_FORCE_FLAT_NAMESPACE=1 DYLD_INSERT_LIBRARIES=\"$INSTALL_LIB/ls_interpose.dylib\" killall Finder"
+        echo "=== To launch Classic apps ==="
+        echo "  CLASSIC_BACKEND=systemless $INSTALL_BIN/classic_launcher /path/to/ClassicApp.bin"
         echo ""
-        echo "=== To test ==="
+        echo "=== Test ==="
         echo "  CLASSIC_BACKEND=$BACKEND $INSTALL_BIN/classic_launcher /path/to/ClassicApp.bin"
 
     elif [ $is_leopard -eq 1 ] || [ $is_tiger -eq 1 ]; then
