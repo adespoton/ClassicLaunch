@@ -47,16 +47,51 @@ static int backend_available(const char *bin) {
 /* ----- Classetta backend ----- */
 
 static int run_classetta(const char *app_path, int desktopless) {
-    const char *argv[8];
+    /* Build argv: python3.14 -m macrt [--headless] --model ppc --single <app> [extra args]
+       If CLASSIC_LAUNCHER_ARGS contains --model, don't add --model ppc (user override). */
+    const char *argv[16];
     int argc = 0;
     argv[argc++] = CLASSIC_PYTHON;
     argv[argc++] = "-m";
     argv[argc++] = CLASSIC_MODULE;
+
+    const char *extra_args = getenv("CLASSIC_LAUNCHER_ARGS");
+    int user_model = 0;
+    if (extra_args) {
+        char *tmp = strdup(extra_args);
+        if (tmp) {
+            char *token = strtok(tmp, " \t");
+            while (token) {
+                if (strcmp(token, "--model") == 0) user_model = 1;
+                token = strtok(NULL, " \t");
+            }
+            free(tmp);
+        }
+    }
+
+    if (!user_model) {
+        argv[argc++] = "--model";
+        argv[argc++] = "ppc";
+    }
+
     if (desktopless) {
         argv[argc++] = "--headless";
     }
     argv[argc++] = "--single";
     argv[argc++] = app_path;
+
+    if (extra_args) {
+        char *extra_copy = strdup(extra_args);
+        if (extra_copy) {
+            char *token = strtok(extra_copy, " \t");
+            while (token) {
+                argv[argc++] = token;
+                token = strtok(NULL, " \t");
+            }
+            free(extra_copy);
+        }
+    }
+
     argv[argc] = NULL;
 
     pid_t pid = fork();
@@ -71,6 +106,7 @@ static int run_classetta(const char *app_path, int desktopless) {
     int status;
     waitpid(pid, &status, 0);
     return WEXITSTATUS(status);
+}
 }
 
 /* ----- Systemless backend ----- */
